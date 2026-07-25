@@ -664,11 +664,22 @@
   }
 
   async function publishForm(schema) {
-    return fetchFormBridgeJson('/forms/publish', { schema });
+    return fetchFormBridgeJson('/v1/forms/publish', { schema });
   }
 
-  async function updateForm(formId, mgmtToken, schema) {
-    return fetchFormBridgeJson('/forms/update', { formId, mgmtToken, schema });
+  async function updateForm(formId, mgmtToken, schema, expectedRevision) {
+    const payload = { formId, mgmtToken, schema };
+    if (expectedRevision !== undefined && expectedRevision !== null) payload.expectedRevision = expectedRevision;
+    return fetchFormBridgeJson('/v1/forms/update', payload);
+  }
+
+  async function getForm(formId, mgmtToken) {
+    return fetchFormBridgeJson('/v1/forms/get', { formId, mgmtToken });
+  }
+
+  async function listForms(options) {
+    const opts = options || {};
+    return fetchFormBridgeJson('/v1/forms/list', { limit: opts.limit, cursor: opts.cursor });
   }
 
   async function pauseForm(formId, mgmtToken, resume) {
@@ -681,7 +692,7 @@
 
   async function listResponses(formId, mgmtToken, options) {
     const opts = options || {};
-    return fetchFormBridgeJson('/forms/responses/list', {
+    return fetchFormBridgeJson('/v1/forms/responses/list', {
       formId, mgmtToken,
       limit: opts.limit,
       cursor: opts.cursor
@@ -693,10 +704,10 @@
   }
 
   async function exportResponsesCsv(formId, mgmtToken) {
-    const response = await fetchFormBridgeResponse('/forms/responses/export', { formId, mgmtToken });
+    const response = await fetchFormBridgeResponse('/v1/forms/responses/export', { formId, mgmtToken });
     if (!response.ok) {
       const text = await response.text().catch(() => '');
-      const data = text ? parseJsonResponse(text, '/forms/responses/export') : {};
+      const data = text ? parseJsonResponse(text, '/v1/forms/responses/export') : {};
       const err = new Error((data && data.error) || `Export failed (${response.status})`);
       err.status = response.status;
       throw err;
@@ -738,6 +749,8 @@
     openStripePortal,
     publishForm,
     updateForm,
+    getForm,
+    listForms,
     pauseForm,
     deletePublishedForm,
     listResponses,

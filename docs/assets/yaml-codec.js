@@ -11,8 +11,10 @@
     { value: 'geotrace', label: 'Geo Trace' },
     { value: 'image', label: 'Image' },
     { value: 'integer', label: 'Integer' },
+    { value: 'rating', label: 'Rating' },
     { value: 'select_multiple', label: 'Select Multiple' },
     { value: 'select_one', label: 'Select One' },
+    { value: 'signature', label: 'Signature' },
     { value: 'text', label: 'Text' },
     { value: 'trigger', label: 'Trigger' },
     { value: 'video', label: 'Video' }
