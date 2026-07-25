@@ -1196,6 +1196,7 @@
       ? {
         formId: existingRecord.formId,
         mgmtToken: existingRecord.mgmtToken,
+        revision: existingRecord.revision,
         publishUrl: existingRecord.publishUrl,
         publishStatus: existingRecord.publishStatus,
         lastPublishedAt: existingRecord.lastPublishedAt
@@ -1359,16 +1360,49 @@
     try {
       const record = findMyForm(currentLocalFormId);
       if (record && record.formId && record.mgmtToken) {
-        await window.GICDeployIntegrations.updateForm(record.formId, record.mgmtToken, form);
-        persistPublishState(currentLocalFormId, { publishStatus: 'live', lastPublishedAt: new Date().toISOString() });
+        const result = await window.GICDeployIntegrations.updateForm(record.formId, record.mgmtToken, form, record.revision);
+        const revision = result && (result.revision ?? result.document?.revision);
+        persistPublishState(currentLocalFormId, {
+          publishStatus: 'live',
+          lastPublishedAt: new Date().toISOString(),
+          ...(revision !== undefined && revision !== null ? { revision } : {})
+        });
       } else {
         const result = await window.GICDeployIntegrations.publishForm(form);
-        persistPublishState(currentLocalFormId, { formId: result.formId, mgmtToken: result.mgmtToken, publishUrl: result.url, publishStatus: 'live', lastPublishedAt: new Date().toISOString() });
+        const revision = result && (result.revision ?? result.document?.revision);
+        persistPublishState(currentLocalFormId, {
+          formId: result.formId,
+          mgmtToken: result.mgmtToken,
+          publishUrl: result.url,
+          publishStatus: 'live',
+          lastPublishedAt: new Date().toISOString(),
+          ...(revision !== undefined && revision !== null ? { revision } : {})
+        });
       }
       updateResponsesButtonState();
       renderSharePublishSuccess(findMyForm(currentLocalFormId));
       renderMyForms();
     } catch (error) {
+      if (error && error.status === 409 && error.body && error.body.error === 'revision_conflict') {
+        if (errorEl) {
+          errorEl.innerHTML = escapeHtml('This form was changed elsewhere — reloading the latest version.');
+          errorEl.classList.remove('hidden');
+        }
+        const record = findMyForm(currentLocalFormId);
+        try {
+          const result = await window.GICDeployIntegrations.getForm(record.formId, record.mgmtToken);
+          const document = result && result.document;
+          persistPublishState(currentLocalFormId, {
+            revision: (document && document.revision) ?? error.body.currentRevision,
+            ...(document && document.title ? { title: document.title } : {})
+          });
+        } catch (_) {
+          persistPublishState(currentLocalFormId, { revision: error.body.currentRevision });
+        }
+        renderMyForms();
+        setSharePublishUiState('idle');
+        return;
+      }
       if (errorEl) {
         errorEl.innerHTML = escapeHtml(friendlyPublishError(error));
         errorEl.classList.remove('hidden');
