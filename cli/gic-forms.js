@@ -27,6 +27,7 @@ const dns   = require('dns');
 const net   = require('net');
 const fs    = require('fs');
 const path  = require('path');
+const childProcess = require('child_process');
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Configuration
@@ -38,17 +39,35 @@ function getBridgeUrl() {
   return (process.env.GIC_BRIDGE_URL || DEFAULT_BRIDGE_URL).replace(/\/$/, '');
 }
 
-const CREDS_FILE = path.join(
-  process.env.HOME || process.env.USERPROFILE || '',
-  '.config', 'gic', 'credentials.json'
-);
+function getCredsFile() {
+  return path.join(process.env.HOME || process.env.USERPROFILE || '', '.config', 'gic', 'credentials.json');
+}
 
 function readCredsFile() {
   try {
-    return JSON.parse(fs.readFileSync(CREDS_FILE, 'utf8'));
+    return JSON.parse(fs.readFileSync(getCredsFile(), 'utf8'));
   } catch {
     return null;
   }
+}
+
+function writeCredsFile(creds) {
+  const file = getCredsFile();
+  fs.mkdirSync(path.dirname(file), { recursive: true, mode: 0o700 });
+  fs.writeFileSync(file, `${JSON.stringify(creds || {}, null, 2)}\n`, { mode: 0o600 });
+  try { fs.chmodSync(file, 0o600); } catch (_) {}
+}
+
+function getMgmtToken(formId) {
+  const creds = readCredsFile();
+  return (creds && creds.mgmtTokens && creds.mgmtTokens[formId]) || '';
+}
+
+function storeMgmtToken(formId, mgmtToken) {
+  if (!formId || !mgmtToken) return;
+  const creds = readCredsFile() || {};
+  creds.mgmtTokens = { ...(creds.mgmtTokens || {}), [formId]: mgmtToken };
+  writeCredsFile(creds);
 }
 
 function getApiKey() {
@@ -146,6 +165,11 @@ function bridgeRequest(method, route, body, apiKey) {
   const key = apiKey || getApiKey();
   if (!key) return Promise.reject(new Error('No GIC API key found. Set GIC_API_KEY or configure ~/.config/gic/credentials.json.'));
   return request(`${getBridgeUrl()}${route}`, method, body, { 'X-GIC-API-Key': key });
+}
+
+function bridgePostOptionalAuth(route, body, apiKey) {
+  const key = apiKey || getApiKey();
+  return post(`${getBridgeUrl()}${route}`, body, key ? { 'X-GIC-API-Key': key } : undefined);
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -590,6 +614,132 @@ async function exportResponses(id, options = {}, apiKey) {
   return result.raw != null ? result.raw : result;
 }
 
+// V1 management API ---------------------------------------------------------
+function resolveMgmtToken(formId, options = {}) {
+  return options.mgmtToken || options['mgmt-token'] || getMgmtToken(formId) || '';
+}
+function requireManagementAuth(formId, options = {}, apiKey) {
+  const mgmtToken = resolveMgmtToken(formId, options);
+  if (!mgmtToken && !(apiKey || getApiKey())) {
+    throw new Error('Management access requires --mgmt-token <token> or an API key; pass --mgmt-token or run login.');
+  }
+  return mgmtToken;
+}
+async function getForm(formId, options = {}, apiKey) {
+  if (!formId) throw new Error('Missing form id');
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  return bridgePostOptionalAuth('/v1/forms/get', { formId, ...(mgmtToken ? { mgmtToken } : {}) }, apiKey);
+}
+async function updateFormV1(formId, yamlOrPath, options = {}, apiKey) {
+  if (!formId) throw new Error('Missing form id');
+  const yaml = await resolveYamlInput(yamlOrPath);
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  try {
+    return await bridgePostOptionalAuth('/v1/forms/update', {
+      formId, schema: parseYamlToForm(yaml), ...(mgmtToken ? { mgmtToken } : {}),
+      ...(options.expectedRevision != null ? { expectedRevision: options.expectedRevision } : {})
+    }, apiKey);
+  } catch (err) {
+    if (err.status === 409) {
+      const revision = err.response && err.response.currentRevision;
+      err.message = `Revision conflict${revision != null ? ` (current revision: ${revision})` : ''}. Re-fetch the form and try again.`;
+    }
+    throw err;
+  }
+}
+async function listResponsesV1(formId, options = {}, apiKey) {
+  if (!formId) throw new Error('Missing form id');
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  return bridgePostOptionalAuth('/v1/forms/responses/list', { formId, ...(mgmtToken ? { mgmtToken } : {}), limit: options.limit, cursor: options.cursor }, apiKey);
+}
+// Matches each connector's manifest `auth.field` (see /v1/connectors/list on the worker) —
+// the backend adapters read the credential from this specific body key, not a generic name.
+const CONNECTOR_CREDENTIAL_FIELD = {
+  surveymonkey: 'smToken', tally: 'tallyToken', formbricks: 'formbricksKey', ona: 'onaToken', kobo: 'koboToken'
+};
+function buildConnectorCredentials(connectorId, token) {
+  const field = CONNECTOR_CREDENTIAL_FIELD[connectorId];
+  if (!field || !token) return {};
+  return { [field]: token };
+}
+async function listConnectors(apiKey) { return bridgePostOptionalAuth('/v1/connectors/list', {}, apiKey); }
+async function connectorImport(connectorId, credentials, sourceId, apiKey) {
+  if (!connectorId || !sourceId) throw new Error('Missing connectorId or sourceId');
+  return bridgePostOptionalAuth('/v1/connectors/import', { connectorId, credentials: credentials || {}, sourceId }, apiKey);
+}
+async function connectorExport(connectorId, credentials, formId, options = {}, apiKey) {
+  if (!connectorId || !formId) throw new Error('Missing connectorId or formId');
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  return bridgePostOptionalAuth('/v1/connectors/export', { connectorId, credentials: credentials || {}, formId, ...(mgmtToken ? { mgmtToken } : {}), includeResponses: Boolean(options.includeResponses) }, apiKey);
+}
+async function getMe(apiKey) {
+  const key = apiKey || getApiKey();
+  if (!key) throw new Error('No GIC API key found. Run login --key <your-key>.');
+  return bridgePostOptionalAuth('/v1/me', {}, key);
+}
+
+function yamlValue(value) { return JSON.stringify(String(value == null ? '' : value)); }
+function documentToYaml(document = {}) {
+  const questions = Array.isArray(document.questions) ? document.questions : [];
+  const lines = [`title: ${yamlValue(document.title || 'Untitled Survey')}`, 'pages:'];
+  questions.forEach((question, index) => {
+    lines.push(`  - id: ${question.id != null ? question.id : question.qid != null ? question.qid : index + 1}`);
+    lines.push(`    name: ${yamlValue(question.name || question.key || slugify(question.label || `question_${index + 1}`))}`);
+    lines.push(`    label: ${yamlValue(question.label || question.name || question.key || `Question ${index + 1}`)}`);
+    lines.push(`    type: ${yamlValue(question.type || 'text')}`);
+    if (question.hint != null) lines.push(`    hint: ${yamlValue(question.hint)}`);
+    lines.push(`    required: ${Boolean(question.required)}`);
+    const options = Array.isArray(question.options) ? question.options : [];
+    if (options.length) {
+      lines.push('    options:');
+      options.forEach((option, optionIndex) => {
+        const normalized = normalizeOption(option, optionIndex);
+        lines.push(`      - name: ${yamlValue(normalized.name)}`);
+        lines.push(`        label: ${yamlValue(normalized.label)}`);
+      });
+    } else lines.push('    options: []');
+  });
+  return `${lines.join('\n')}\n`;
+}
+
+async function highLevelCreate(idea, options = {}, apiKey) {
+  const created = await createForm(idea, apiKey);
+  const yaml = created.yaml || '';
+  const form = parseYamlToForm(yaml);
+  const result = { ...created, summary: { title: options.title || form.title, questionCount: form.questions.length } };
+  if (options.publish) {
+    const published = await publishForm(yaml, { title: options.title }, apiKey);
+    result.publish = published;
+  }
+  return result;
+}
+async function highLevelRevise(formId, instruction, options = {}, apiKey) {
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  const current = await getForm(formId, { mgmtToken }, apiKey);
+  const document = current.document || current;
+  const edited = await editForm(documentToYaml(document), instruction, apiKey);
+  try {
+    const updated = await updateFormV1(formId, edited.yaml, { mgmtToken, expectedRevision: document.revision }, apiKey);
+    return { ...updated, revision: updated.revision != null ? updated.revision : document.revision, yaml: edited.yaml };
+  } catch (err) {
+    if (err.status === 409) throw new Error('Revision conflict: the form changed since it was fetched. Re-run revise without a stale local copy.');
+    throw err;
+  }
+}
+async function highLevelResults(formId, options = {}, apiKey) {
+  const mgmtToken = requireManagementAuth(formId, options, apiKey);
+  const result = await listResponsesV1(formId, { ...options, mgmtToken }, apiKey);
+  return { ...result, summary: { responseCount: Array.isArray(result.responses) ? result.responses.length : 0, submittedAt: (result.responses || []).slice(0, 5).map(response => response.submittedAt).filter(Boolean) } };
+}
+async function login(key, options = {}) {
+  if (!key) return { instructions: 'Get an API key from GIC Forms → Settings → API Keys, then run gic-forms login --key <your-key>.' };
+  const me = await getMe(key);
+  const creds = readCredsFile() || {};
+  creds.gicApiKey = { ...(creds.gicApiKey || {}), forms: key };
+  writeCredsFile(creds);
+  return { ...me, loggedIn: true };
+}
+
 function escapeHtml(value) {
   return String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 }
@@ -802,6 +952,12 @@ Environment variables:
   GIC_BRIDGE_URL  Optional. Override bridge URL.
 
   Commands (user):
+  create       "<idea>" [--publish] [--title <title>]
+  revise       <formId> "<instruction>" [--mgmt-token <token>]
+  results      <formId> [--mgmt-token <token>]
+  login        [--key <key>]
+  connectors
+  send         --to <connector> <formId> [--credential <token>] [--mgmt-token <token>] [--include-responses]
   createForm   "<prompt>" [--output yaml|json]
   editForm     <yaml|file|-> "<instruction>" [--output yaml|json]
   validateForm <yaml|file|->
@@ -821,7 +977,7 @@ Environment variables:
   responses-export <formId> [--out responses.csv]
   embed        <formId|url> --mode link|button|iframe [--label <text>]
   site-inspect|site-install|site-remove|site-verify --file <path> [--dry-run]
-  import       <file|url> [--authorize-remote]
+  import       <file|url> [--authorize-remote] | --from <connector> --id <sourceId> [--credential <token>]
 
 Commands (admin — requires gic_admin_* key):
   adminCreateKey --label "<name>" --plan <pro|business> [--note "<note>"]
@@ -834,6 +990,34 @@ Commands (admin — requires gic_admin_* key):
   let result;
 
   switch (command) {
+    case 'create':
+      result = await highLevelCreate(positional[0], { publish: Boolean(flags.publish), title: flags.title });
+      if (result.publish && result.publish.formId && result.publish.mgmtToken) storeMgmtToken(result.publish.formId, result.publish.mgmtToken);
+      break;
+    case 'revise':
+      result = await highLevelRevise(positional[0], positional[1], { mgmtToken: flags['mgmt-token'] });
+      break;
+    case 'results':
+      result = await highLevelResults(positional[0], { mgmtToken: flags['mgmt-token'], limit: flags.limit, cursor: flags.cursor });
+      break;
+    case 'login':
+      if (!flags.key) {
+        console.log('Get an API key from GIC Forms → Settings → API Keys, then run gic-forms login --key <your-key>.');
+        try {
+          const opener = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'start' : 'xdg-open';
+          const child = childProcess.spawn(opener, ['https://f.gic.mx'], { detached: true, stdio: 'ignore', shell: process.platform === 'win32' });
+          child.unref();
+        } catch (_) {}
+        return;
+      }
+      result = await login(flags.key);
+      break;
+    case 'connectors':
+      result = await listConnectors();
+      break;
+    case 'send':
+      result = await connectorExport(flags.to, buildConnectorCredentials(flags.to, flags.credential || flags.token || flags['tally-token']), positional[0], { mgmtToken: flags['mgmt-token'], includeResponses: Boolean(flags['include-responses']) });
+      break;
     case 'createForm':
       result = await createForm(positional[0]);
       break;
@@ -877,6 +1061,7 @@ Commands (admin — requires gic_admin_* key):
 
     case 'publish': case 'publishForm':
       result = await publishForm(positional[0], { slug: flags.slug, title: flags.title });
+      if (result && result.formId && result.mgmtToken) storeMgmtToken(result.formId, result.mgmtToken);
       break;
     case 'forms-list': case 'formsList':
       result = await listForms({ status: flags.status, limit: flags.limit });
@@ -911,7 +1096,9 @@ Commands (admin — requires gic_admin_* key):
     case 'site-verify':
       result = verifySite(flags.file); break;
     case 'import':
-      result = await importForm(positional[0], { authorizeRemote: Boolean(flags['authorize-remote']) }); break;
+      result = flags.from
+        ? await connectorImport(flags.from, buildConnectorCredentials(flags.from, flags.credential || flags.token || flags['sm-token']), flags.id || positional[0])
+        : await importForm(positional[0], { authorizeRemote: Boolean(flags['authorize-remote']) }); break;
 
     case 'adminCreateKey':
       result = await adminCreateKey(flags.label, flags.plan, flags.note);
@@ -985,11 +1172,30 @@ module.exports = {
   verifySite,
   normalizeImported,
   importForm,
+  // V1 management and connectors
+  getForm,
+  updateFormV1,
+  listResponsesV1,
+  listConnectors,
+  connectorImport,
+  connectorExport,
+  buildConnectorCredentials,
+  getMe,
+  documentToYaml,
+  highLevelCreate,
+  highLevelRevise,
+  highLevelResults,
+  login,
+  getMgmtToken,
+  storeMgmtToken,
+  readCredsFile,
+  writeCredsFile,
   // Internals (useful for custom integrations)
   bridgePost,
   bridgeRequest,
   parseCliArgs,
   resolveYamlInput,
   parseYamlToForm,
-  getBridgeUrl
+  getBridgeUrl,
+  getCredsFile
 };
