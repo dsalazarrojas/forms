@@ -484,34 +484,36 @@
 
     const fieldsHtml = pages.map((page, index) => {
       const type = String(page.type || 'text');
-      const label = escapeHtml((page.label || page.name || `Question ${index + 1}`).replace(/_/g, ' '));
-      const hint = escapeHtml(page.hint || '');
+      const label = String(page.label || page.name || `Question ${index + 1}`).replace(/_/g, ' ');
+      const hint = String(page.hint || '');
       const required = Boolean(page.required);
       const reqStar = required ? '<span class="required-star">*</span>' : '';
+      const smartAttrs = `data-smart-section data-question-index="${index}" data-question-name="${escapeHtml(page.name || `question_${index + 1}`)}" data-label-template="${escapeHtml(label)}" data-hint-template="${escapeHtml(hint)}"`;
+      const readOnly = page.calculate ? ' readonly aria-readonly="true"' : '';
       let inputHtml = '';
 
       switch (type) {
         case 'text':
-          inputHtml = `<input type="text" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="text" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'email':
-          inputHtml = `<input type="email" class="preview-input" data-testid="question-input" data-question-index="${index}" placeholder="name@example.com" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="email" class="preview-input" data-testid="question-input" data-question-index="${index}" placeholder="name@example.com" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'integer':
         case 'number':
-          inputHtml = `<input type="number" step="1" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="number" step="1" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'decimal':
-          inputHtml = `<input type="number" step="0.01" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="number" step="0.01" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'date':
-          inputHtml = `<input type="date" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="date" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'time':
-          inputHtml = `<input type="time" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="time" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'datetime':
-          inputHtml = `<input type="datetime-local" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="datetime-local" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
           break;
         case 'audio':
           inputHtml = `<input type="file" accept="audio/*" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
@@ -527,7 +529,7 @@
           break;
         case 'select_one': {
           const options = Array.isArray(page.options) ? page.options : [];
-          inputHtml = `<select class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}><option value="">Select an option…</option>${options.map(option => {
+          inputHtml = `<select class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${page.calculate ? ' disabled' : ''}><option value="">Select an option…</option>${options.map(option => {
             const labelValue = escapeHtml(normalizeOptionLabel(option));
             return `<option value="${labelValue}">${labelValue}</option>`;
           }).join('')}</select>`;
@@ -539,7 +541,7 @@
             const labelValue = escapeHtml(normalizeOptionLabel(option));
             return `
               <label class="flex items-center gap-2 text-sm cursor-pointer">
-                <input type="checkbox" value="${labelValue}" style="accent-color:#ec5b13;" class="rounded border-slate-300 dark:border-slate-600 text-primary focus:ring-primary">
+                <input type="checkbox" data-question-index="${index}" value="${labelValue}" style="accent-color:#ec5b13;" class="rounded border-slate-300 dark:border-slate-600 text-primary focus:ring-primary"${page.calculate ? ' disabled' : ''}>
                 <span class="text-slate-700 dark:text-slate-300">${labelValue}</span>
               </label>`;
           }).join('')}</div>`;
@@ -568,19 +570,19 @@
           break;
         case 'note':
           return `
-            <div class="mb-5 rounded-xl border-l-4 border-primary bg-slate-50 px-4 py-4 dark:bg-slate-800">
-              <p class="text-sm font-medium text-slate-800 dark:text-slate-200">${label}</p>
-              ${hint ? `<p class="preview-hint">${hint}</p>` : ''}
+            <div class="mb-5 rounded-xl border-l-4 border-primary bg-slate-50 px-4 py-4 dark:bg-slate-800" ${smartAttrs}>
+              <p class="text-sm font-medium text-slate-800 dark:text-slate-200" data-smart-label>${escapeHtml(label)}</p>
+              ${hint ? `<p class="preview-hint" data-smart-hint>${escapeHtml(hint)}</p>` : ''}
             </div>`;
         default:
-          inputHtml = `<input type="text" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}>`;
+          inputHtml = `<input type="text" class="preview-input" data-testid="question-input" data-question-index="${index}" ${required ? 'required' : ''}${readOnly}>`;
       }
 
       return `
-        <div class="mb-5">
-          <label class="preview-label">${label}${reqStar}</label>
+        <div class="mb-5" ${smartAttrs}>
+          <label class="preview-label"><span data-smart-label>${escapeHtml(label)}</span>${reqStar}</label>
           ${inputHtml}
-          ${hint ? `<p class="preview-hint">${hint}</p>` : ''}
+          ${hint ? `<p class="preview-hint" data-smart-hint>${escapeHtml(hint)}</p>` : ''}
         </div>`;
     }).join('');
 
@@ -591,7 +593,138 @@
           <button type="submit" class="rounded-lg px-6 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90" style="background:#ec5b13;">Submit Form</button>
         </div>
       </form>`;
+    installPreviewSmartPack(container, pages);
     container.setAttribute('data-testid', 'form-renderer-ready');
+  }
+
+  function installPreviewSmartPack(container, questions) {
+    const form = container.querySelector('form');
+    const engine = window.GICExpr;
+    if (!form || !engine) return;
+
+    const asts = new Map();
+    const runtimeByQuestion = new WeakMap();
+    const dependencies = new Map();
+    const downstream = new Map();
+    questions.forEach((question, index) => {
+      const name = String(question.name || `question_${index + 1}`);
+      const entry = { name, index, visible: null, calculate: null };
+      for (const property of ['visible_when', 'calculate']) {
+        if (!question[property]) continue;
+        try {
+          const ast = engine.compile(String(question[property]));
+          entry[property === 'visible_when' ? 'visible' : 'calculate'] = ast;
+          asts.set(`${name}:${property}`, ast);
+          for (const dependency of engine.dependencies(ast)) {
+            if (!dependencies.has(name)) dependencies.set(name, new Set());
+            dependencies.get(name).add(dependency);
+            if (!downstream.has(dependency)) downstream.set(dependency, new Set());
+            downstream.get(dependency).add(name);
+          }
+        } catch (error) {
+          console.warn(`Smart Pack expression ignored for ${name}.${property}: ${error.message}`);
+        }
+      }
+      runtimeByQuestion.set(question, entry);
+    });
+
+    function controlsFor(index) {
+      return Array.from(form.querySelectorAll(`[data-question-index="${index}"]`));
+    }
+
+    function readAnswers() {
+      const answers = {};
+      questions.forEach((question, index) => {
+        const name = String(question.name || `question_${index + 1}`);
+        const controls = controlsFor(index);
+        const checkboxes = controls.filter(control => control.type === 'checkbox');
+        if (checkboxes.length) answers[name] = checkboxes.filter(control => control.checked).map(control => control.value);
+        else if (controls[0]) answers[name] = controls[0].value || '';
+        else answers[name] = '';
+      });
+      return answers;
+    }
+
+    function setQuestionVisibility(question, index, answers) {
+      const section = form.querySelector(`[data-smart-section][data-question-index="${index}"]`);
+      if (!section) return true;
+      const runtime = runtimeByQuestion.get(question);
+      const visible = !runtime?.visible || Boolean(engine.evaluate(runtime.visible, answers));
+      section.hidden = !visible;
+      controlsFor(index).forEach(control => {
+        if (question.required && visible) control.setAttribute('required', 'required');
+        else control.removeAttribute('required');
+      });
+      return visible;
+    }
+
+    function applyPiping() {
+      const answers = readAnswers();
+      form.querySelectorAll('[data-smart-label], [data-smart-hint]').forEach(element => {
+        const template = element.closest('[data-smart-section]')?.dataset[element.dataset.smartLabel !== undefined ? 'labelTemplate' : 'hintTemplate'] || element.textContent;
+        element.textContent = template.replace(/\$\{([A-Za-z_][A-Za-z0-9_]*)\}/g, (_, name) => {
+          const value = answers[name];
+          return Array.isArray(value) ? value.join(', ') : value == null ? '' : String(value);
+        });
+      });
+    }
+
+    function recompute(changedName) {
+      const answers = readAnswers();
+      const affected = new Set();
+      if (changedName) {
+        const queue = [changedName];
+        while (queue.length) {
+          const current = queue.shift();
+          for (const next of downstream.get(current) || []) {
+            if (!affected.has(next)) { affected.add(next); queue.push(next); }
+          }
+        }
+      } else questions.forEach(question => affected.add(String(question.name || '')));
+
+      const pending = new Set([...affected].filter(name => questions.some(question => String(question.name || '') === name)));
+      while (pending.size) {
+        const next = questions.find(question => pending.has(String(question.name || '')) && [...(dependencies.get(String(question.name || '')) || [])].every(dep => !pending.has(dep)));
+        if (!next) break;
+        const name = String(next.name || '');
+        pending.delete(name);
+        const runtime = runtimeByQuestion.get(next);
+        if (runtime?.calculate) {
+          const value = engine.evaluate(runtime.calculate, answers);
+          const controls = controlsFor(runtime.index);
+          if (controls.length && !Array.isArray(value)) controls[0].value = value == null ? '' : String(value);
+          answers[name] = value == null ? '' : value;
+        }
+      }
+      questions.forEach((question, index) => setQuestionVisibility(question, index, answers));
+      applyPiping();
+    }
+
+    function collectVisibleAnswers() {
+      const answers = readAnswers();
+      questions.forEach((question, index) => {
+        const section = form.querySelector(`[data-smart-section][data-question-index="${index}"]`);
+        if (section?.hidden) delete answers[String(question.name || `question_${index + 1}`)];
+      });
+      return answers;
+    }
+
+    form.addEventListener('input', event => {
+      const index = Number(event.target?.dataset?.questionIndex);
+      const question = questions[index];
+      recompute(question ? String(question.name || `question_${index + 1}`) : '');
+    });
+    form.addEventListener('change', event => {
+      const index = Number(event.target?.dataset?.questionIndex);
+      const question = questions[index];
+      recompute(question ? String(question.name || `question_${index + 1}`) : '');
+    });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      form._gicSmartAnswers = collectVisibleAnswers();
+    });
+    form._gicSmartPack = { collectVisibleAnswers, recompute, asts };
+    recompute('');
   }
 
   function inferUseCase(categorySlug, pages) {

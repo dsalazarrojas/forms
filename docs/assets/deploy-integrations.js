@@ -241,7 +241,7 @@
         .replace(/_+/g, '_').replace(/^_+|_+$/g, '') || 'form';
     }
 
-    const surveyRows  = [['type', 'name', 'label::English', 'hint', 'required']];
+    const surveyRows  = [['type', 'name', 'label::English', 'hint', 'required', 'relevant', 'calculation']];
     const choicesRows = [['list_name', 'name', 'label::English']];
     const settingsRows = [
       ['form_title', 'form_id', 'version'],
@@ -269,7 +269,9 @@
         String(q.name || `q_${surveyRows.length}`),
         String(q.label || ''),
         String(q.hint || ''),
-        q.required ? 'yes' : 'no'
+        q.required ? 'yes' : 'no',
+        String(q.visible_when || ''),
+        String(q.calculate || '')
       ]);
     }
 
