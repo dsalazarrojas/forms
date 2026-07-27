@@ -179,7 +179,7 @@
         title: sanitized.title,
         questions: sanitized.questions.map((question, index) => {
           const generatedName = this.codec.generateSlug(question.label) || `question_${index + 1}`;
-          return {
+          const editorQuestion = {
             id: index + 1,
             label: question.label || '',
             name: question.name || generatedName,
@@ -192,8 +192,16 @@
             })),
             _manualName: Boolean(question._manualName || (question.name && question.name !== generatedName))
           };
+          for (const key of ['visible_when', 'calculate']) {
+            if (Object.prototype.hasOwnProperty.call(question, key)) editorQuestion[key] = question[key];
+          }
+          return editorQuestion;
         })
       };
+
+      if (Object.prototype.hasOwnProperty.call(sanitized, 'settings')) {
+        this.form.settings = sanitized.settings;
+      }
 
       if (config.documentMeta !== undefined) {
         this.setDocumentMeta(config.documentMeta);
@@ -233,7 +241,7 @@
     }
 
     getForm() {
-      return this.codec.sanitizeForm({
+      const form = {
         title: this.form.title,
         questions: this.form.questions.map(question => ({
           id: question.id,
@@ -242,9 +250,15 @@
           hint: question.hint,
           type: question.type,
           options: question.options,
-          required: question.required
+          required: question.required,
+          ...(Object.prototype.hasOwnProperty.call(question, 'visible_when') ? { visible_when: question.visible_when } : {}),
+          ...(Object.prototype.hasOwnProperty.call(question, 'calculate') ? { calculate: question.calculate } : {})
         }))
-      });
+      };
+      if (Object.prototype.hasOwnProperty.call(this.form, 'settings')) {
+        form.settings = this.form.settings;
+      }
+      return this.codec.sanitizeForm(form);
     }
 
     buildYaml() {
@@ -362,7 +376,8 @@
       const issues = [];
       const fieldErrors = {
         title: '',
-        questions: {}
+        questions: {},
+        settings: {}
       };
 
       if (!this.form.title.trim()) {
@@ -398,8 +413,61 @@
             issues.push(`Question ${index + 1} requires at least one option.`);
           }
         }
+        if (window.GICExpr) {
+          for (const property of ['visible_when', 'calculate']) {
+            if (!question[property]) continue;
+            try {
+              window.GICExpr.compile(String(question[property]));
+            } catch (error) {
+              questionErrors[property] = error.message || `Invalid ${property} expression.`;
+              issues.push(`Question ${index + 1} ${property}: ${questionErrors[property]}`);
+            }
+          }
+        }
         fieldErrors.questions[index] = questionErrors;
       });
+
+      if (window.GICExpr) {
+        const expressionValidation = window.GICExpr.validateExpressions(this.form.questions);
+        for (const error of expressionValidation.errors) {
+          if (!issues.includes(error)) issues.push(error);
+        }
+      }
+
+      const settings = this.form.settings || {};
+      if (settings.close_at) {
+        if (Number.isNaN(Date.parse(settings.close_at))) {
+          fieldErrors.settings.close_at = 'Use a valid ISO 8601 date and time.';
+          issues.push('Close date must be a valid ISO 8601 date and time.');
+        }
+      }
+      if (settings.response_limit !== undefined && settings.response_limit !== null && settings.response_limit !== '') {
+        const limit = Number(settings.response_limit);
+        if (!Number.isInteger(limit) || limit < 1) {
+          fieldErrors.settings.response_limit = 'Enter a positive whole number.';
+          issues.push('Response limit must be a positive whole number.');
+        }
+      }
+      if (settings.redirect_url) {
+        try {
+          const url = new URL(settings.redirect_url);
+          if (!/^https?:$/.test(url.protocol)) throw new Error('unsupported protocol');
+        } catch (_) {
+          fieldErrors.settings.redirect_url = 'Use an absolute http(s) URL.';
+          issues.push('Redirect URL must be an absolute http(s) URL.');
+        }
+      }
+      if (settings.redirect_delay_seconds !== undefined && settings.redirect_delay_seconds !== null && settings.redirect_delay_seconds !== '') {
+        const delay = Number(settings.redirect_delay_seconds);
+        if (!Number.isInteger(delay) || delay < 1 || delay > 30) {
+          fieldErrors.settings.redirect_delay_seconds = 'Enter a whole number from 1 to 30.';
+          issues.push('Redirect delay must be between 1 and 30 seconds.');
+        }
+      }
+      if (settings.notify_owner_email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(settings.notify_owner_email))) {
+        fieldErrors.settings.notify_owner_email = 'Enter a valid email address.';
+        issues.push('Owner notification email is invalid.');
+      }
 
       return { issues, fieldErrors };
     }
@@ -425,6 +493,8 @@
         const labelError = card.querySelector('[data-error-for="label"]');
         const nameError = card.querySelector('[data-error-for="name"]');
         const optionsError = card.querySelector('[data-error-for="options"]');
+        const visibleWhenError = card.querySelector('[data-error-for="visible_when"]');
+        const calculateError = card.querySelector('[data-error-for="calculate"]');
 
         if (labelError) {
           labelError.textContent = errors.label || '';
@@ -441,8 +511,25 @@
           optionsError.classList.toggle('hidden', !errors.options);
         }
 
-        card.classList.toggle('border-red-300', Boolean(errors.label || errors.name || errors.options));
-        card.classList.toggle('dark:border-red-700', Boolean(errors.label || errors.name || errors.options));
+        if (visibleWhenError) {
+          visibleWhenError.textContent = errors.visible_when || '';
+          visibleWhenError.classList.toggle('hidden', !errors.visible_when);
+        }
+        if (calculateError) {
+          calculateError.textContent = errors.calculate || '';
+          calculateError.classList.toggle('hidden', !errors.calculate);
+        }
+
+        card.classList.toggle('border-red-300', Boolean(errors.label || errors.name || errors.options || errors.visible_when || errors.calculate));
+        card.classList.toggle('dark:border-red-700', Boolean(errors.label || errors.name || errors.options || errors.visible_when || errors.calculate));
+      });
+
+      Object.entries(validation.fieldErrors.settings || {}).forEach(([key, message]) => {
+        const errorEl = this.container.querySelector(`[data-error-for="setting-${key}"]`);
+        if (errorEl) {
+          errorEl.textContent = message || '';
+          errorEl.classList.toggle('hidden', !message);
+        }
       });
 
       if (summary) {
@@ -717,6 +804,16 @@
                 <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Hint</label>
                 <input type="text" class="preview-input" data-role="question-hint" data-question-index="${index}" value="${escapeHtml(question.hint || '')}" placeholder="Optional helper text">
               </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Show when <span class="font-normal text-slate-500">(ODK expression)</span></label>
+                <input type="text" class="preview-input" data-role="question-visible-when" data-question-index="${index}" value="${escapeHtml(question.visible_when || '')}" placeholder="has_ein = 'Yes'">
+                <p data-error-for="visible_when" class="mt-1 text-xs text-red-500 ${errors.visible_when ? '' : 'hidden'}">${escapeHtml(errors.visible_when || '')}</p>
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Calculate <span class="font-normal text-slate-500">(read-only field)</span></label>
+                <input type="text" class="preview-input" data-role="question-calculate" data-question-index="${index}" value="${escapeHtml(question.calculate || '')}" placeholder="unit_price * quantity">
+                <p data-error-for="calculate" class="mt-1 text-xs text-red-500 ${errors.calculate ? '' : 'hidden'}">${escapeHtml(errors.calculate || '')}</p>
+              </div>
               <label class="inline-flex items-center gap-3 rounded-xl border border-slate-200 px-4 py-3 text-sm font-medium text-slate-700 dark:border-slate-700 dark:text-slate-200">
                 <input type="checkbox" data-role="question-required" data-question-index="${index}" ${question.required ? 'checked' : ''} style="accent-color:#ec5b13;">
                 Required response
@@ -763,6 +860,7 @@
 
     render() {
       const validation = this.validate();
+      const settings = this.form.settings || {};
       const emptyState = `
         <div class="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900">
           <span class="material-symbols-outlined mb-3 inline-flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary" style="font-size:28px;">quiz</span>
@@ -837,6 +935,50 @@
           </section>` : `
           <div data-validation-summary></div>
 
+          <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+            <div class="mb-4">
+              <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Form settings</h2>
+              <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">Control when the form closes and what respondents see after submitting.</p>
+            </div>
+            <div class="grid gap-4 md:grid-cols-2">
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Close accepting responses at</label>
+                <input type="text" class="preview-input" data-role="setting-close_at" value="${escapeHtml(settings.close_at || '')}" placeholder="2026-12-31T23:59:00Z">
+                <p data-error-for="setting-close_at" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.close_at ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.close_at || '')}</p>
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Response limit</label>
+                <input type="number" min="1" step="1" class="preview-input" data-role="setting-response_limit" value="${escapeHtml(settings.response_limit ?? '')}" placeholder="Unlimited unless set">
+                <p data-error-for="setting-response_limit" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.response_limit ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.response_limit || '')}</p>
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Duplicate prevention</label>
+                <select class="preview-input" data-role="setting-duplicate_prevention">
+                  ${[['off', 'Off'], ['one_per_browser', 'One per browser'], ['one_per_email', 'One per email']].map(([value, label]) => `<option value="${value}" ${settings.duplicate_prevention === value ? 'selected' : ''}>${label}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Redirect URL</label>
+                <input type="url" class="preview-input" data-role="setting-redirect_url" value="${escapeHtml(settings.redirect_url || '')}" placeholder="https://example.com/thanks">
+                <p data-error-for="setting-redirect_url" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.redirect_url ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.redirect_url || '')}</p>
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Redirect delay (seconds)</label>
+                <input type="number" min="1" max="30" step="1" class="preview-input" data-role="setting-redirect_delay_seconds" value="${escapeHtml(settings.redirect_delay_seconds ?? 3)}">
+                <p data-error-for="setting-redirect_delay_seconds" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.redirect_delay_seconds ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.redirect_delay_seconds || '')}</p>
+              </div>
+              <div>
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Owner notification email</label>
+                <input type="email" class="preview-input" data-role="setting-notify_owner_email" value="${escapeHtml(settings.notify_owner_email || '')}" placeholder="owner@example.com">
+                <p data-error-for="setting-notify_owner_email" class="mt-1 text-xs text-red-500 ${validation.fieldErrors.settings.notify_owner_email ? '' : 'hidden'}">${escapeHtml(validation.fieldErrors.settings.notify_owner_email || '')}</p>
+              </div>
+              <div class="md:col-span-2">
+                <label class="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">Thank-you message</label>
+                <textarea class="preview-input min-h-24" data-role="setting-thank_you_message" placeholder="Optional message shown after submission">${escapeHtml(settings.thank_you_message || '')}</textarea>
+              </div>
+            </div>
+          </section>
+
           <section class="space-y-4">
             ${this.form.questions.length ? this.form.questions.map((question, index) => this.renderQuestion(question, index, validation)).join('') : emptyState}
           </section>`}
@@ -855,6 +997,17 @@
 
       if (role === 'title') {
         this.form.title = target.value;
+        this.setDirty(true);
+        this.notifyStateChange();
+        this.debouncedApplyText();
+        this.showSavingIndicator();
+        return;
+      }
+
+      if (role.startsWith('setting-')) {
+        const key = role.slice('setting-'.length);
+        this.form.settings = this.form.settings || {};
+        this.form.settings[key] = target.value;
         this.setDirty(true);
         this.notifyStateChange();
         this.debouncedApplyText();
@@ -888,6 +1041,12 @@
         case 'question-hint':
           question.hint = target.value;
           break;
+        case 'question-visible-when':
+          question.visible_when = target.value;
+          break;
+        case 'question-calculate':
+          question.calculate = target.value;
+          break;
         case 'option-label': {
           const optionIndex = Number(target.dataset.optionIndex);
           const option = question.options[optionIndex];
@@ -912,6 +1071,16 @@
       const target = event.target;
       const role = target.dataset.role;
       if (!role) {
+        return;
+      }
+
+      if (role === 'setting-duplicate_prevention') {
+        this.form.settings = this.form.settings || {};
+        this.form.settings.duplicate_prevention = target.value;
+        this.setDirty(true);
+        this.notifyStateChange();
+        this.debouncedApplyStructural();
+        this.showSavingIndicator();
         return;
       }
 

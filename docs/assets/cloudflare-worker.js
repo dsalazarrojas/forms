@@ -36,10 +36,14 @@
     const webhooksLiteral = JSON.stringify(sanitizeWebhooks(options?.webhooks));
     const payload = JSON.stringify(safeForm);
     const yamlLiteral = JSON.stringify(yaml);
+    const expressionScript = window.GICExpr && typeof window.GICExpr.toBrowserScript === 'function'
+      ? window.GICExpr.toBrowserScript()
+      : '';
 
     return `const SURVEY = ${payload};
 const YAML_SOURCE = ${yamlLiteral};
 const WEBHOOKS = ${webhooksLiteral};
+const GIC_EXPR_SCRIPT = ${JSON.stringify(expressionScript)};
 
 export default {
   async fetch(request) {
@@ -146,51 +150,53 @@ function renderQuestion(question, index) {
   const label = escapeHtml(question.label || question.name || ('Question ' + (index + 1)));
   const name = escapeHtml(question.name || ('question_' + (index + 1)));
   const hint = question.hint ? '<p class="hint">' + escapeHtml(question.hint) + '</p>' : '';
-  const required = question.required ? 'required' : '';
+  const required = question.required && !question.calculate ? 'required' : '';
   const requiredLabel = question.required ? '<span class="required">*</span>' : '';
+  const smartAttrs = 'data-smart-section data-question-index="' + index + '" data-question-name="' + name + '" data-label-template="' + escapeHtml(question.label || question.name || ('Question ' + (index + 1))) + '" data-hint-template="' + escapeHtml(question.hint || '') + '"';
+  const readOnly = question.calculate ? ' readonly aria-readonly="true"' : '';
 
   if (type === 'note') {
-    return '<section class="note-card"><h3>' + label + '</h3>' + hint + '</section>';
+    return '<section class="note-card" ' + smartAttrs + '><h3 data-smart-label>' + label + '</h3>' + (question.hint ? '<p class="hint" data-smart-hint>' + escapeHtml(question.hint) + '</p>' : '') + '</section>';
   }
 
   let control = '';
   if (type === 'select_one') {
-    control = '<select name="' + name + '" ' + required + '><option value="">Select an option</option>' +
+    control = '<select data-question-index="' + index + '" name="' + name + '" ' + required + (question.calculate ? ' disabled' : '') + '><option value="">Select an option</option>' +
       question.options.map(option => '<option value="' + escapeHtml(option.label) + '">' + escapeHtml(option.label) + '</option>').join('') +
       '</select>';
   } else if (type === 'select_multiple') {
     control = '<div class="choice-list">' + question.options.map((option, optionIndex) =>
-      '<label class="choice-item"><input type="checkbox" name="' + name + '" value="' + escapeHtml(option.label) + '"><span>' + escapeHtml(option.label) + '</span></label>'
+      '<label class="choice-item"><input data-question-index="' + index + '" type="checkbox" name="' + name + '" value="' + escapeHtml(option.label) + '"' + (question.calculate ? ' disabled' : '') + '><span>' + escapeHtml(option.label) + '</span></label>'
     ).join('') + '</div>';
   } else if (type === 'date') {
-    control = '<input type="date" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="date" name="' + name + '" ' + required + readOnly + '>';
   } else if (type === 'time') {
-    control = '<input type="time" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="time" name="' + name + '" ' + required + readOnly + '>';
   } else if (type === 'datetime') {
-    control = '<input type="datetime-local" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="datetime-local" name="' + name + '" ' + required + readOnly + '>';
   } else if (type === 'decimal') {
-    control = '<input type="number" step="0.01" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="number" step="0.01" name="' + name + '" ' + required + readOnly + '>';
   } else if (type === 'integer' || type === 'number') {
-    control = '<input type="number" step="1" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="number" step="1" name="' + name + '" ' + required + readOnly + '>';
   } else if (type === 'email') {
-    control = '<input type="email" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="email" name="' + name + '" ' + required + readOnly + '>';
   } else if (type === 'audio') {
-    control = '<input type="file" accept="audio/*" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="file" accept="audio/*" name="' + name + '" ' + required + '>';
   } else if (type === 'image') {
-    control = '<input type="file" accept="image/*" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="file" accept="image/*" name="' + name + '" ' + required + '>';
   } else if (type === 'video') {
-    control = '<input type="file" accept="video/*" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="file" accept="video/*" name="' + name + '" ' + required + '>';
   } else if (type === 'file') {
-    control = '<input type="file" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="file" name="' + name + '" ' + required + '>';
   } else if (type === 'geopoint' || type === 'geoshape' || type === 'geotrace') {
-    control = '<textarea name="' + name + '" rows="3" ' + required + ' placeholder="Enter coordinates or a location description"></textarea>';
+    control = '<textarea data-question-index="' + index + '" name="' + name + '" rows="3" ' + required + ' placeholder="Enter coordinates or a location description"></textarea>';
   } else if (type === 'trigger') {
-    control = '<button type="button" class="secondary-button" data-trigger-toggle="1">Trigger action</button>';
+    control = '<button type="button" class="secondary-button" data-question-index="' + index + '" data-trigger-toggle="1">Trigger action</button>';
   } else {
-    control = '<input type="text" name="' + name + '" ' + required + '>';
+    control = '<input data-question-index="' + index + '" type="text" name="' + name + '" ' + required + readOnly + '>';
   }
 
-  return '<section><label>' + label + requiredLabel + '</label>' + control + hint + '</section>';
+  return '<section ' + smartAttrs + '><label><span data-smart-label>' + label + '</span>' + requiredLabel + '</label>' + control + (question.hint ? '<p class="hint" data-smart-hint>' + escapeHtml(question.hint) + '</p>' : '') + '</section>';
 }
 
 function renderThankYou(entries) {
@@ -211,7 +217,7 @@ function actionPanel(title, body) {
 }
 
 function template(title, body) {
-  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escapeHtml(SURVEY.title || title) + '</title><style>' + styles() + '</style></head><body><main class="page"><header class="hero"><p class="eyebrow">Cloudflare deployment</p><h1>' + escapeHtml(SURVEY.title || title) + '</h1><p class="muted">Generated from forms.gic.mx using the PRD-aligned graphical editor.</p></header>' + body + '</main><script>' + behaviorScript() + '</script></body></html>';
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + escapeHtml(SURVEY.title || title) + '</title><style>' + styles() + '</style></head><body><main class="page"><header class="hero"><p class="eyebrow">Cloudflare deployment</p><h1>' + escapeHtml(SURVEY.title || title) + '</h1><p class="muted">Generated from forms.gic.mx using the PRD-aligned graphical editor.</p></header>' + body + '</main><script>' + GIC_EXPR_SCRIPT + '</script><script>' + behaviorScript() + '</script></body></html>';
 }
 
 function styles() {
@@ -254,7 +260,7 @@ function escapeHtml(text) {
 }
 
 function behaviorScript() {
-  return "(function(){document.addEventListener('click',function(event){var button=event.target.closest('[data-trigger-toggle]');if(!button){return;}var section=button.closest('section');if(section){section.classList.toggle('triggered');}});})();";
+  return "(function(){var form=document.querySelector('.survey-form');var questions=SURVEY.questions||[];var asts={};var downstream={};var deps={};var engine=globalThis.GICExpr;if(!form||!engine){return;}questions.forEach(function(q,i){var name=String(q.name||'question_'+(i+1));['visible_when','calculate'].forEach(function(property){if(!q[property]){return;}try{var ast=engine.compile(String(q[property]));asts[name+':'+property]=ast;(deps[name]||(deps[name]=[]));engine.dependencies(ast).forEach(function(dep){if(deps[name].indexOf(dep)<0){deps[name].push(dep);}(downstream[dep]||(downstream[dep]=[])).push(name);});}catch(_){}});});function controls(i){return Array.prototype.slice.call(form.querySelectorAll('[data-question-index=\\\"'+i+'\\\"]'));}function answers(){var out={};questions.forEach(function(q,i){var c=controls(i), boxes=c.filter(function(x){return x.type==='checkbox';}), name=String(q.name||'question_'+(i+1));out[name]=boxes.length?boxes.filter(function(x){return x.checked;}).map(function(x){return x.value;}):(c[0]?c[0].value||'':'');});return out;}function pipe(a){form.querySelectorAll('[data-smart-label],[data-smart-hint]').forEach(function(el){var section=el.closest('[data-smart-section]'), key=el.hasAttribute('data-smart-label')?'labelTemplate':'hintTemplate', template=section&&section.dataset[key]||el.textContent;el.textContent=template.replace(/\\$\\{([A-Za-z_][A-Za-z0-9_]*)\\}/g,function(_,n){var v=a[n];return Array.isArray(v)?v.join(', '):v==null?'':String(v);});});}function run(changed){var a=answers(), affected={};var todo=changed?[changed]:questions.map(function(q,i){return String(q.name||'question_'+(i+1));});while(todo.length){var n=todo.shift();(downstream[n]||[]).forEach(function(next){if(!affected[next]){affected[next]=true;todo.push(next);}});}if(!changed){questions.forEach(function(q,i){affected[String(q.name||'question_'+(i+1))]=true;});}var pending=Object.keys(affected);while(pending.length){var pos=pending.findIndex(function(n){return !(deps[n]||[]).some(function(d){return pending.indexOf(d)>=0;});});if(pos<0){break;}var name=pending.splice(pos,1)[0],q=questions.find(function(item,i){return String(item.name||'question_'+(i+1))===name;});if(!q){continue;}var i=questions.indexOf(q),c=controls(i),section=form.querySelector('[data-smart-section][data-question-index=\\\"'+i+'\\\"]');if(asts[name+':calculate']&&c[0]){var value=engine.evaluate(asts[name+':calculate'],a);c[0].value=value==null?'':String(value);a[name]=value;}if(section){var visible=!asts[name+':visible_when']||!!engine.evaluate(asts[name+':visible_when'],a);section.hidden=!visible;c.forEach(function(x){if(q.required&&visible){x.setAttribute('required','required');}else{x.removeAttribute('required');}});}}pipe(a);}form.addEventListener('input',function(e){var q=questions[Number(e.target.dataset.questionIndex)];run(q&&String(q.name||''));});form.addEventListener('change',function(e){var q=questions[Number(e.target.dataset.questionIndex)];run(q&&String(q.name||''));});form.addEventListener('submit',function(e){e.preventDefault();form.querySelectorAll('[data-smart-section][hidden] input,[data-smart-section][hidden] select,[data-smart-section][hidden] textarea').forEach(function(x){x.disabled=true;});});document.addEventListener('click',function(event){var button=event.target.closest('[data-trigger-toggle]');if(!button){return;}var section=button.closest('section');if(section){section.classList.toggle('triggered');}});run('');})();";
 }
 `;
   }

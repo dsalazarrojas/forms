@@ -20,6 +20,223 @@
  */
 
 'use strict';
+// GIC_SCHEMA_BEGIN
+'use strict';
+
+// This file is intentionally usable in three contexts:
+//   * require('./gic-question-schema.js') in the zero-dependency CLI/tests
+//   * a plain <script> in the browser
+//   * an injected block in the CLI, browser codec, and Worker
+const GICQuestionSchema = (function () {
+const CORE_QUESTION_TYPES = [
+  { value: 'audio', label: 'Audio' },
+  { value: 'date', label: 'Date' },
+  { value: 'time', label: 'Time' },
+  { value: 'datetime', label: 'Date & Time' },
+  { value: 'decimal', label: 'Decimal' },
+  { value: 'file', label: 'File' },
+  { value: 'geopoint', label: 'Geo Point' },
+  { value: 'geoshape', label: 'Geo Shape' },
+  { value: 'geotrace', label: 'Geo Trace' },
+  { value: 'image', label: 'Image' },
+  { value: 'integer', label: 'Integer' },
+  { value: 'rating', label: 'Rating' },
+  { value: 'select_multiple', label: 'Select Multiple' },
+  { value: 'select_one', label: 'Select One' },
+  { value: 'signature', label: 'Signature' },
+  { value: 'text', label: 'Text' },
+  { value: 'trigger', label: 'Trigger' },
+  { value: 'video', label: 'Video' }
+];
+
+const LEGACY_QUESTION_TYPES = [
+  { value: 'email', label: 'Email (compat)' },
+  { value: 'note', label: 'Note / Section (compat)' },
+  { value: 'number', label: 'Number (compat)' }
+];
+
+const QUESTION_TYPES = [...CORE_QUESTION_TYPES, ...LEGACY_QUESTION_TYPES];
+const QUESTION_TYPE_SET = new Set(QUESTION_TYPES.map(type => type.value));
+const LEGACY_TYPE_ALIASES = {
+  single: 'select_one',
+  multiple: 'select_multiple',
+  free_text: 'text'
+};
+
+const QUESTION_FIELDS = {
+  core: ['id', 'name', 'label', 'hint', 'type', 'options', 'required'],
+  passthrough: ['visible_when', 'calculate']
+};
+
+const SETTINGS_FIELDS = [
+  'close_at',
+  'response_limit',
+  'duplicate_prevention',
+  'password',
+  'redirect_url',
+  'redirect_delay_seconds',
+  'thank_you_message',
+  'notify_owner_email'
+];
+
+const DEFAULT_SETTINGS = {
+  close_at: null,
+  response_limit: null,
+  duplicate_prevention: 'off',
+  redirect_url: '',
+  redirect_delay_seconds: 3,
+  thank_you_message: '',
+  notify_owner_email: ''
+};
+
+function generateSlug(text) {
+  return String(text || '').toLowerCase()
+    .replace(/\s+/g, '_')
+    .replace(/[^a-z0-9_]/g, '_')
+    .replace(/_+/g, '_')
+    .replace(/^_+|_+$/g, '');
+}
+
+function normalizeLegacyType(type) {
+  const raw = String(type || 'text').trim().toLowerCase();
+  return LEGACY_TYPE_ALIASES[raw] || raw || 'text';
+}
+
+function normalizeOptionLabel(option) {
+  if (option === null || option === undefined) return '';
+
+  if (typeof option === 'object') {
+    if (option.label !== undefined) return String(option.label);
+    if (option.value !== undefined) return String(option.value);
+    if (option.name !== undefined) return String(option.name);
+    return JSON.stringify(option);
+  }
+
+  const raw = String(option).trim();
+  if (!raw) return '';
+
+  try {
+    const parsed = JSON.parse(raw);
+    if (parsed && typeof parsed === 'object') {
+      if (parsed.label !== undefined) return String(parsed.label);
+      if (parsed.value !== undefined) return String(parsed.value);
+      if (parsed.name !== undefined) return String(parsed.name);
+    }
+  } catch (_) {}
+
+  const labelMatch = raw.match(/["']label["']\s*:\s*([^,}]+)/i);
+  if (labelMatch) {
+    let value = labelMatch[1].trim();
+    if ((value.startsWith("'") && value.endsWith("'")) || (value.startsWith('"') && value.endsWith('"'))) {
+      value = value.slice(1, -1);
+    }
+    return value === 'None' ? '' : value;
+  }
+
+  return raw;
+}
+
+function normalizeOption(option, index) {
+  const label = normalizeOptionLabel(option) || `Option ${index + 1}`;
+  const name = option && typeof option === 'object' && option.name
+    ? String(option.name)
+    : generateSlug(label) || `option_${index + 1}`;
+  return { name, label };
+}
+
+function normalizeOptions(options) {
+  return Array.isArray(options) ? options.map((option, index) => normalizeOption(option, index)) : [];
+}
+
+function finalizeQuestion(raw, index) {
+  const source = raw && typeof raw === 'object' ? raw : {};
+  const fallbackLabel = source.text ? source.text : `Question ${index + 1}`;
+  const label = String(source.label ?? source.text ?? source.name ?? fallbackLabel);
+  const generatedName = generateSlug(label) || `question_${index + 1}`;
+  const providedName = String(source.name || '').trim();
+  const type = normalizeLegacyType(source.type);
+  const record = {
+    id: Number.isFinite(Number(source.id)) ? Number(source.id) : index + 1,
+    name: providedName || generatedName,
+    label,
+    hint: source.hint == null ? '' : String(source.hint),
+    type: QUESTION_TYPE_SET.has(type) ? type : type || 'text',
+    options: normalizeOptions(source.options),
+    required: Boolean(source.required)
+  };
+
+  for (const key of QUESTION_FIELDS.passthrough) {
+    if (Object.prototype.hasOwnProperty.call(source, key)) record[key] = source[key];
+  }
+  return record;
+}
+
+function finalizeSettings(raw) {
+  if (raw === undefined || raw === null) return { ...DEFAULT_SETTINGS };
+
+  const source = raw && typeof raw === 'object' ? raw : {};
+  const settings = {};
+  if (Object.prototype.hasOwnProperty.call(source, 'close_at')) {
+    const value = source.close_at == null ? null : String(source.close_at).trim();
+    settings.close_at = value && !Number.isNaN(Date.parse(value)) ? value : null;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'response_limit')) {
+    const value = Number(source.response_limit);
+    settings.response_limit = Number.isInteger(value) && value > 0 ? value : null;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'duplicate_prevention')) {
+    const value = String(source.duplicate_prevention || '').trim();
+    settings.duplicate_prevention = ['off', 'one_per_browser', 'one_per_email'].includes(value) ? value : 'off';
+  }
+  // Passwords are server-side secrets. A plaintext authoring value is never
+  // carried into a serialized form. Preserve an explicit null placeholder only.
+  if (Object.prototype.hasOwnProperty.call(source, 'password') && source.password == null) {
+    settings.password = null;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'redirect_url')) {
+    const value = source.redirect_url == null ? '' : String(source.redirect_url).trim();
+    try {
+      const url = new URL(value);
+      settings.redirect_url = /^https?:$/.test(url.protocol) ? value : '';
+    } catch (_) {
+      settings.redirect_url = '';
+    }
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'redirect_delay_seconds')) {
+    const value = Number(source.redirect_delay_seconds);
+    settings.redirect_delay_seconds = Number.isFinite(value)
+      ? Math.min(30, Math.max(1, Math.round(value)))
+      : DEFAULT_SETTINGS.redirect_delay_seconds;
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'thank_you_message')) {
+    settings.thank_you_message = source.thank_you_message == null ? '' : String(source.thank_you_message);
+  }
+  if (Object.prototype.hasOwnProperty.call(source, 'notify_owner_email')) {
+    const value = source.notify_owner_email == null ? '' : String(source.notify_owner_email).trim();
+    settings.notify_owner_email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? value : '';
+  }
+  return settings;
+}
+
+return {
+  CORE_QUESTION_TYPES,
+  LEGACY_QUESTION_TYPES,
+  QUESTION_TYPES,
+  QUESTION_FIELDS,
+  SETTINGS_FIELDS,
+  DEFAULT_SETTINGS,
+  finalizeQuestion,
+  finalizeSettings,
+  normalizeOption,
+  normalizeOptionLabel,
+  normalizeOptions,
+  normalizeLegacyType
+};
+})();
+
+if (typeof module !== 'undefined' && module.exports) module.exports = GICQuestionSchema;
+if (typeof window !== 'undefined') window.GICQuestionSchema = GICQuestionSchema;
+// GIC_SCHEMA_END
 
 const https = require('https');
 const http  = require('http');
@@ -392,6 +609,11 @@ function parseYamlScalar(raw) {
   if (value === 'null' || value === 'NULL' || value === '~') return null;
   if (value === 'true' || value === "'true'" || value === '"true"') return true;
   if (value === 'false' || value === "'false'" || value === '"false"') return false;
+  if (value.startsWith('[') && value.endsWith(']')) {
+    const inner = value.slice(1, -1).trim();
+    if (!inner) return [];
+    return inner.split(',').map(item => parseYamlScalar(item));
+  }
   if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
     return value.slice(1, -1)
       .replace(/\\"/g, '"')
@@ -401,32 +623,11 @@ function parseYamlScalar(raw) {
 }
 
 function normalizeOption(option, index) {
-  if (option && typeof option === 'object') {
-    const label = String(option.label || option.name || `Option ${index + 1}`);
-    return {
-      name: String(option.name || slugify(label) || `option_${index + 1}`),
-      label
-    };
-  }
-  const label = String(option == null ? '' : option) || `Option ${index + 1}`;
-  return {
-    name: slugify(label) || `option_${index + 1}`,
-    label
-  };
+  return GICQuestionSchema.normalizeOption(option, index);
 }
 
 function finalizeQuestion(question, index) {
-  const label = String(question.label || question.name || `Question ${index + 1}`);
-  const name = String(question.name || slugify(label) || `question_${index + 1}`);
-  return {
-    id: Number.isFinite(Number(question.id)) ? Number(question.id) : index + 1,
-    name,
-    label,
-    hint: question.hint == null ? '' : String(question.hint),
-    type: String(question.type || 'text'),
-    options: Array.isArray(question.options) ? question.options.map(normalizeOption) : [],
-    required: Boolean(question.required)
-  };
+  return GICQuestionSchema.finalizeQuestion(question, index);
 }
 
 /**
@@ -437,6 +638,9 @@ function parseYamlToForm(yamlText) {
   const lines = String(yamlText || '').replace(/\r\n?/g, '\n').split('\n');
   const form = { title: 'Untitled Survey', questions: [] };
   let inPages = false;
+  let inSettings = false;
+  let sawSettings = false;
+  const rawSettings = {};
   let currentQuestion = null;
   let inOptions = false;
   let pendingOption = null;
@@ -462,6 +666,26 @@ function parseYamlToForm(yamlText) {
 
     if (!trimmed || trimmed.startsWith('#')) {
       continue;
+    }
+
+    // settings is a root-level sibling of inputSchema. Detect it before the
+    // pages state machine so it also works after the final question flushes.
+    if (trimmed === 'settings:' && indent <= 2) {
+      flushQuestion();
+      inPages = false;
+      inSettings = true;
+      sawSettings = true;
+      continue;
+    }
+
+    if (inSettings) {
+      if (indent <= 0) {
+        inSettings = false;
+      } else {
+        const settingMatch = trimmed.match(/^([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$/);
+        if (settingMatch) rawSettings[settingMatch[1]] = parseYamlScalar(settingMatch[2]);
+        continue;
+      }
     }
 
     if (!inPages) {
@@ -550,8 +774,8 @@ function parseYamlToForm(yamlText) {
     const value = parseYamlScalar(rawValue);
 
     if (key === 'options') {
-      if (String(rawValue).trim() === '[]') {
-        currentQuestion.options = [];
+      if (Array.isArray(value)) {
+        currentQuestion.options = value.map((option, optionIndex) => normalizeOption(option, optionIndex));
         inOptions = false;
       } else {
         flushPendingOption();
@@ -578,10 +802,15 @@ function parseYamlToForm(yamlText) {
     }
     if (key === 'required') {
       currentQuestion.required = Boolean(value);
+      continue;
+    }
+    if (GICQuestionSchema.QUESTION_FIELDS.passthrough.includes(key)) {
+      currentQuestion[key] = value == null ? '' : String(value);
     }
   }
 
   flushQuestion();
+  if (sawSettings) form.settings = GICQuestionSchema.finalizeSettings(rawSettings);
   return form;
 }
 
@@ -679,6 +908,11 @@ async function getMe(apiKey) {
 }
 
 function yamlValue(value) { return JSON.stringify(String(value == null ? '' : value)); }
+function yamlSettingValue(key, value) {
+  if (value === null) return 'null';
+  if (key === 'response_limit' || key === 'redirect_delay_seconds') return String(Number(value));
+  return yamlValue(value);
+}
 function documentToYaml(document = {}) {
   const questions = Array.isArray(document.questions) ? document.questions : [];
   const lines = [`title: ${yamlValue(document.title || 'Untitled Survey')}`, 'pages:'];
@@ -688,6 +922,11 @@ function documentToYaml(document = {}) {
     lines.push(`    label: ${yamlValue(question.label || question.name || question.key || `Question ${index + 1}`)}`);
     lines.push(`    type: ${yamlValue(question.type || 'text')}`);
     if (question.hint != null) lines.push(`    hint: ${yamlValue(question.hint)}`);
+    for (const key of GICQuestionSchema.QUESTION_FIELDS.passthrough) {
+      if (Object.prototype.hasOwnProperty.call(question, key)) {
+        lines.push(`    ${key}: ${yamlValue(question[key])}`);
+      }
+    }
     lines.push(`    required: ${Boolean(question.required)}`);
     const options = Array.isArray(question.options) ? question.options : [];
     if (options.length) {
@@ -699,6 +938,19 @@ function documentToYaml(document = {}) {
       });
     } else lines.push('    options: []');
   });
+
+  if (Object.prototype.hasOwnProperty.call(document, 'settings')) {
+    const settings = GICQuestionSchema.finalizeSettings(document.settings);
+    const keys = GICQuestionSchema.SETTINGS_FIELDS.filter(key => key !== 'password')
+      .filter(key => Object.prototype.hasOwnProperty.call(settings, key));
+    if (keys.length) {
+      lines.push('settings:');
+      for (const key of keys) {
+        const value = settings[key];
+        lines.push(`  ${key}: ${yamlSettingValue(key, value)}`);
+      }
+    }
+  }
   return `${lines.join('\n')}\n`;
 }
 

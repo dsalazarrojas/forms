@@ -167,6 +167,17 @@ test('bundled CLI remains byte-identical to canonical CLI', () => {
   assert.equal(fs.readFileSync(path.join(root, 'cli/gic-forms.js'), 'utf8'), fs.readFileSync(path.join(root, 'skills/gic-forms/scripts/gic-forms.js'), 'utf8'), 'CLI drift detected: run node scripts/sync-cli.js');
 });
 
+test('injected question schema matches the shared source', () => {
+  const root = path.resolve(__dirname, '..');
+  const shared = fs.readFileSync(path.join(root, 'shared/gic-question-schema.js'), 'utf8').trimEnd();
+  for (const relative of ['cli/gic-forms.js', 'docs/assets/yaml-codec.js']) {
+    const content = fs.readFileSync(path.join(root, relative), 'utf8');
+    const match = content.match(/\/\/ GIC_SCHEMA_BEGIN\n([\s\S]*?)\n\/\/ GIC_SCHEMA_END/);
+    assert.ok(match, `${relative} is missing the injected schema block`);
+    assert.equal(match[1], shared, `${relative} schema drift detected: run node scripts/sync-cli.js`);
+  }
+});
+
 test('connector import/export send credentials under each connector manifest field name', async t => {
   assert.deepEqual(gic.buildConnectorCredentials('tally', 'abc'), { tallyToken: 'abc' });
   assert.deepEqual(gic.buildConnectorCredentials('surveymonkey', 'abc'), { smToken: 'abc' });
