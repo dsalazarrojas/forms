@@ -18,7 +18,8 @@ If you want the same review to cover your other properties, drop their GSC/GA4 e
 growth/snapshots/YYYY-MM-DD/
   gic-mx/
   photofilters-gic-mx/
-  onetimeapp-gic-mx/
+  onepageapps-gic-mx/
+  excel-gic-mx/
 ```
 
 The agent in `growth/AGENT_PROMPT.md` will automatically pick up the latest `YYYY-MM-DD` folder.

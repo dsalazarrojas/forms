@@ -12,6 +12,7 @@ Automated twice-weekly SEO & conversion growth loop for the `sc-domain:gic.mx` p
 | **`gic.mx`** | Capture ODK Collect for iOS / iPhone / XLSForm demand → App Store installs | `/Volumes/2tb Mac Pro M2/GitHub/Odk-Collect-for-IOS` |
 | **`onepageapps.gic.mx`** | Convert ranking embeddable widget queries into clicks (static landing pages) | `/Volumes/2tb Mac Pro M2/GitHub/onePageApps` |
 | **`photofilters.gic.mx`** | Grow seasonal & style-based photo filter discovery | `/Volumes/2tb Mac Pro M2/GitHub/gicPhotoFilters` |
+| **`excel.gic.mx`** | Showcase & grow SQLForge-generated Excel business apps (toward self-serve app builder) | `/Volumes/2tb Mac Pro M2/GitHub/IS` |
 
 ---
 

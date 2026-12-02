@@ -36,6 +36,7 @@ const TARGET_HOSTS = [
   { key: 'gic-mx', host: 'gic.mx', prefix: 'https://gic.mx/' },
   { key: 'photofilters-gic-mx', host: 'photofilters.gic.mx', prefix: 'https://photofilters.gic.mx/' },
   { key: 'onepageapps-gic-mx', host: 'onepageapps.gic.mx', prefix: 'https://onepageapps.gic.mx/' },
+  { key: 'excel-gic-mx', host: 'excel.gic.mx', prefix: 'https://excel.gic.mx/' },
 ];
 
 const mxDay = offset => new Date(Date.now() - 6 * 3600e3 - offset * 86400e3).toISOString().slice(0, 10);
