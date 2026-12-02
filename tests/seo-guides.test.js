@@ -66,6 +66,10 @@ test('guide page has CTAs, deep links, FAQ JSON-LD, analytics and CSP', () => {
   assert.match(page, /open=export&amp;src=guide/);
   assert.match(page, /data-cta="download_xlsform"/);
   assert.match(page, /data-cta="download_yaml"/);
+  assert.match(page, /data-cta="giccollect"/);
+  assert.match(page, /data-cta="gic_mx"/);
+  assert.match(page, /GicCollect/);
+  assert.match(page, /utm_source=forms_gic_mx/);
   assert.match(page, /GIC_ANALYTICS_ID/);
   assert.match(page, /src="\/docs\/assets\/consent\.js"/);
   assert.match(page, /Content-Security-Policy[^>]*googletagmanager\.com/);

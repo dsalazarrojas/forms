@@ -11,7 +11,7 @@ Common params in the editor: `form_path` (library YAML path, or `custom`), `sour
 
 | Event | Where | Params |
 |---|---|---|
-| `guide_cta_click` | `guides/*.html` | `cta`: `use_free`, `preview`, `cloudflare`, `export`, `download_xlsform`, `download_yaml`; `form_path` |
+| `guide_cta_click` | `guides/*.html` | `cta`: `use_free`, `preview`, `cloudflare`, `export`, `download_xlsform`, `download_yaml`, `giccollect`, `gic_mx`; `form_path` |
 | `template_open` | editor, library form loaded | `form_path`, `source` |
 | `publish_success` | hosted shareable link published or updated | `form_path`, `source` |
 | `publish_error` | hosted publish failed | `error` (e.g. `http_500`, `unknown`) |
