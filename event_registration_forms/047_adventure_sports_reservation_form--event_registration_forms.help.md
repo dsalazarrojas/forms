@@ -22,4 +22,4 @@ To complete this form, follow these steps:
 * **Payment option** (`payment_option`, select_one, required): Choose how you would like to make payment for the event (Pay now, Pay on arrival, or Invoice).
 * **Special requests** (`special_requests`, text, optional): If you need to make any special requests, enter them here.
 * **Contact phone** (`contact_phone`, text, required): Enter your contact phone number for booking confirmation.
-* **Confirmation required** (`confirmation_required`, select_one, optional): If you need to receive a confirmation call, select 'True'.
+* **Confirmation required** (`confirmation_required`, select_one, optional): If you need to receive a confirmation call, select Yes.

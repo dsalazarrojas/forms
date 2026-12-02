@@ -32,11 +32,11 @@ To complete this form, please follow these steps:
 * **I Consent to Audio Recording** (`audio_consent`, select_one, required): Choose whether you give permission for audio recording. Options: Yes - I Give Permission, No - I Do Not Consent.
 * **I Consent to Digital Media Use** (`digital_media_consent`, select_one, required): Choose whether you give permission for digital media use. Options: Yes - I Give Permission, No - I Do Not Consent.
 * **Approved Purposes** (`usage_purposes`, select_multiple, optional): Select all the purposes that apply for the consent.
-* **May We Use Your Name and Likeness** (`name_likeness`, select_one, required): Choose whether your name and likeness can be used in conjunction with images. Options: True, False.
+* **May We Use Your Name and Likeness** (`name_likeness`, select_one, required): Choose whether your name and likeness can be used in conjunction with images. Options: Yes, No.
 * **Consent Duration** (`time_limit`, select_one, required): Choose how long the consent lasts. Options: One Time Use Only, One Year, Three Years, Five Years, Indefinitely.
 * **Any Restrictions or Conditions** (`restrictions`, text, optional): Specify any limitations or conditions regarding the consent.
 * **Parent or Guardian Information** (`guardian_info`, note, optional): If the participant is under 18, provide information about the parent or guardian.
-* **Is Participant Under 18** (`is_minor`, select_one, required): Choose whether the participant is under 18. Options: True, False.
+* **Is Participant Under 18** (`is_minor`, select_one, required): Choose whether the participant is under 18. Options: Yes, No.
 * **Guardian First Name** (`guardian_first_name`, text, optional): If the participant is under 18, enter the first name of the guardian.
 * **Guardian Last Name** (`guardian_last_name`, text, optional): If the participant is under 18, enter the last name of the guardian.
 * **Relationship to Participant** (`guardian_relationship`, select_one, optional): If the participant is under 18, choose the relationship between the guardian and the participant. Options: Parent, Legal Guardian, Other.

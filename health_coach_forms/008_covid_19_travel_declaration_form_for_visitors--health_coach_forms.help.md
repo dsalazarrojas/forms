@@ -29,9 +29,9 @@ The COVID-19 Travel Declaration Form is a mandatory document that visitors must 
 * **Vaccination Status** (`vaccination_status`, select_one, required): Select one of the following options: Fully vaccinated, Partially vaccinated, or Not vaccinated.
 * **Date of Last Vaccination** (`vaccination_date`, date, optional): Enter the date of your last vaccination, if any.
 * **COVID-19 Vaccine Type** (`vaccine_type`, text, optional): Enter the type of COVID-19 vaccine you've received, if any.
-* **Currently experiencing COVID-19 symptoms** (`symptoms_current`, select_one, required): Select one of the following options: True, False.
+* **Currently experiencing COVID-19 symptoms** (`symptoms_current`, select_one, required): Select one of the following options: Yes, No.
 * **If yes, describe symptoms** (`symptoms_description`, text, optional): Describe any COVID-19 symptoms you're currently experiencing.
-* **Tested positive for COVID-19 in past 90 days** (`covid_positive_past`, select_one, required): Select one of the following options: True, False, or Unsure.
+* **Tested positive for COVID-19 in past 90 days** (`covid_positive_past`, select_one, required): Select one of the following options: Yes, No, or Unsure.
 * **Date of positive test** (`covid_positive_date`, date, optional): Enter the date of your positive test, if applicable.
 * **Declaration and Consent** (`declaration_section`, note, optional): Please read and agree to the declaration and consent terms.
 * **All health information provided is true and accurate** (`health_truthfulness`, select_one, required): Select one of the following options: I agree, or I do not agree.

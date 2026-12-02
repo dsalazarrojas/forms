@@ -55,7 +55,7 @@ To complete this form, simply fill out each section with your honest and accurat
 **How likely are you to recommend this carnival to others?** (<span style="font-weight: bold;">How Likely to Recommend</span> (<span style="font-weight: bold;">required</span>): Rate how likely you are to recommend the carnival to others, with 1 being not likely, 10 being very likely.
 
 ### 17. Plans to Attend Next Year
-**Do you plan to attend next year?** (<span style="font-weight: bold;">Plans to Attend Next Year</span> (<span style="font-weight: bold;">required</span>): Choose whether you plan to attend next year, with options for True, False, and Maybe.
+**Do you plan to attend next year?** (<span style="font-weight: bold;">Plans to Attend Next Year</span> (<span style="font-weight: bold;">required</span>): Choose whether you plan to attend next year, with options for Yes, No, and Maybe.
 
 ### 18. Additional Feedback
 **Any other feedback?** (<span style="font-weight: bold;">Additional Feedback</span> (<span style="font-weight: bold;">optional</span>): If you have any other comments or suggestions, please let us know.

@@ -25,7 +25,7 @@ Please select all the options that apply to you:
 
 ### 3. **do_you_prefer_email_marketing** (`email_marketing`, `select_one`, required: false)
 Please select how you prefer to receive email marketing:
-	* True
+	* Yes
 	* False
 	* Maybe
 
@@ -67,7 +67,7 @@ Please select all the marketing channels you prefer:
 
 ### 9. **do_you_prefer_to_receive_customer_feedback** (`customer_feedback`, `select_one`, required: false)
 Please select if you prefer to receive customer feedback:
-	* True
+	* Yes
 	* False
 
 ### 10. **how_frequent_do_you_receive_emails** (`email_frequency`, `select_one`, required: false)

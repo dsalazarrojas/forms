@@ -21,4 +21,4 @@ To complete this form, follow these steps:
 * **Guardian or participant signature name** (required): As a guardian or participant, sign your full name to indicate your consent.
 * **Date of consent** (required): Enter the date you signed the form.
 * **Emergency contact name and phone** (required for activity organizers): Enter the name and phone number of the emergency contact person.
-* **Photographic release** (optional): Check "True" to allow the use of photos taken during the activity for promotional purposes, or "False" if you wish to opt out.
+* **Photographic release** (optional): Check Yes to allow the use of photos taken during the activity for promotional purposes, or No if you wish to opt out.

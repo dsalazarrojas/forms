@@ -23,8 +23,8 @@ inputSchema:
       hint: Indicate if attendee checked in
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 4
       name: session_attended
@@ -39,8 +39,8 @@ inputSchema:
       hint: Select yes or no
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 6
       name: volunteer_interest
@@ -48,8 +48,8 @@ inputSchema:
       hint: Select yes or no
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 7
       name: follow_up_needed
@@ -57,8 +57,8 @@ inputSchema:
       hint: Indicate if follow up required
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
       name: notes

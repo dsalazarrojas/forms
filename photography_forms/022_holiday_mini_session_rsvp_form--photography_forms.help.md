@@ -16,15 +16,15 @@ To complete this form, simply follow these steps:
 ## Field-by-Field Explanation
 * **Guest Name** (`guest_name`, `text`, optional): Please enter your name.
 * **Guest Email** (`guest_email`, `email`, optional): Please provide your email address.
-* **RSVP** (`rsvp`, `select_one`, optional): Select "True" if you will attend, "False" if you won't, or "Unable to attend" if you cannot attend.
+* **RSVP** (`rsvp`, `select_one`, optional): Select Yes if you will attend, No if you won't, or "Unable to attend" if you cannot attend.
 * **Notes** (`notes`, `note`, optional): If unable to attend, please provide any special requests or notes.
-* **Session Date Confirmation** (`session_date_confirmation`, `select_one`, optional): Confirm your availability for the session by selecting "True", "False", or "Unable to attend".
-* **Session Time Confirmation** (`session_time_confirmation`, `select_one`, optional): Confirm your availability for the session time by selecting "True", "False", or "Unable to attend".
-* **Session Location Confirmation** (`session_location_confirmation`, `select_one`, optional): Confirm your availability for the session location by selecting "True", "False", or "Unable to attend".
-* **Special Requests Confirmation** (`special_requests_confirmation`, `select_one`, optional): If you have any special requests, indicate them by selecting "True" or "Unable to attend".
-* **Holiday Mini Session Confirmation** (`holiday_mini_session_confirmation`, `select_one`, optional): Confirm your attendance by selecting "True", "False", or "Unable to attend".
+* **Session Date Confirmation** (`session_date_confirmation`, `select_one`, optional): Confirm your availability for the session by selecting Yes, No, or "Unable to attend".
+* **Session Time Confirmation** (`session_time_confirmation`, `select_one`, optional): Confirm your availability for the session time by selecting Yes, No, or "Unable to attend".
+* **Session Location Confirmation** (`session_location_confirmation`, `select_one`, optional): Confirm your availability for the session location by selecting Yes, No, or "Unable to attend".
+* **Special Requests Confirmation** (`special_requests_confirmation`, `select_one`, optional): If you have any special requests, indicate them by selecting Yes or "Unable to attend".
+* **Holiday Mini Session Confirmation** (`holiday_mini_session_confirmation`, `select_one`, optional): Confirm your attendance by selecting Yes, No, or "Unable to attend".
 * **Special Requests** (`special_requests`, `select_multiple`, optional): If you have any special requests, please indicate them.
-* **Photographer Availability Confirmation** (`photographer_availability_confirmation`, `select_one`, optional): Confirm your availability for the photographer by selecting "True", "False", or "Unable to attend".
+* **Photographer Availability Confirmation** (`photographer_availability_confirmation`, `select_one`, optional): Confirm your availability for the photographer by selecting Yes, No, or "Unable to attend".
 * **Photographer Notes** (`photographer_notes`, `note`, optional): If unable to attend, please provide any notes or requests for the photographer.
 * **Photographer Note** (`photographer_note`, `note`, optional): If unable to attend, please provide any notes or requests for the photographer.
 * **Holiday Mini Session Notes** (`holiday_mini_session_notes`, `note`, optional): If unable to attend, please provide any notes or requests for the holiday mini session.

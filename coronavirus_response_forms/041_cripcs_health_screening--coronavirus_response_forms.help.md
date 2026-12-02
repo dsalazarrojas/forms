@@ -26,6 +26,6 @@ The CRIPCS Health Screening form is designed to be completed by health professio
 * **Close Contact with COVID-19 Case** (`covid_contact`, Select, required): Check 'True' if the individual has had close contact with a person diagnosed with COVID-19 within the past 14 days, and 'False' otherwise.
 * **Currently Under Quarantine or Isolation** (`quarantine_isolation`, Select, required): Check 'True' if the individual is currently under quarantine or isolation, and 'False' otherwise.
 * **Health Screening Outcome** (`screening_outcome`, Select, required): Based on the responses above, select the corresponding outcome.
-* **Isolation Required** (`isolation_required`, Select, optional): Check 'True' if isolation is recommended, and 'False' otherwise.
+* **Isolation Required** (`isolation_required`, Select, optional): Check Yes if isolation is recommended, and No otherwise.
 * **Follow-Up Instructions Provided** (`follow_up_instructions`, Select, required): Check 'True' if follow-up instructions were provided, and 'False' otherwise.
 * **Screened By - Staff Name** (`screening_staff_name`, Text, required): Enter the name of the individual who performed the health screening.

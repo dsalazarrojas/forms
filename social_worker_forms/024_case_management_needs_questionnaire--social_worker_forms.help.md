@@ -152,7 +152,7 @@ The Case Management Needs Questionnaire is a tool used to assess the needs and r
 
 ### Disability Status (25)
 *   **Do You Have a Disability** (`disability_status`, select_one, required): Select one of the following:
-    *   False
+    *   No
     *   Yes - physical
     *   Yes - mental or emotional
     *   Yes - developmental

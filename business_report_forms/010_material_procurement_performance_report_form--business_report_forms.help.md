@@ -15,7 +15,7 @@ To complete this form, please follow these steps:
     +   Choose from the options "High", "Medium", or "Low" to rate the supplier's performance. This will help us understand how well they met our expectations.
 *   **Material Quality** (`material_quality`, number, optional): Rate the quality of the materials provided by the supplier, where 1 is the lowest and 5 is the highest.
 *   **Delivery on Time** (`delivery_on_time`, select_one, optional):
-    +   Choose from the options "True" or "False" to indicate whether the supplier delivered on time or not.
+    +   Choose from the options Yes or No to indicate whether the supplier delivered on time or not.
 *   **Communication Effectiveness** (`communication_effectiveness`, number, optional): Rate the supplier's communication effectiveness, where 1 is the lowest and 5 is the highest.
 *   **Total Cost** (`total_cost`, number, optional): Input the total cost of the materials or services provided by the supplier.
 *   **Overall Rating** (`overall_rating`, select_one, optional):

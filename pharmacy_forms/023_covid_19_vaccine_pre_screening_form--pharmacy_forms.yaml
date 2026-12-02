@@ -130,7 +130,7 @@ inputSchema:
       hint: Weakened immune system or immunosuppressants
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, immunocompromised
       - Yes, on immunosuppressants
       - Unsure
@@ -158,8 +158,8 @@ inputSchema:
       hint: Recent COVID-19 vaccination
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       - Unsure
       required: true
     - id: 21
@@ -168,8 +168,8 @@ inputSchema:
       hint: Other vaccines like flu, pneumococcal, etc.
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       - Unsure
       required: true
     - id: 22

@@ -25,7 +25,7 @@ To complete this form, please follow these steps:
 * **How much time do you usually spend on it?**: Enter the amount of time you usually spend on non-linear equation methods.
 * **How difficult is it to use?**: Please select from the options provided (Easy, Medium, Hard).
 * **How satisfied are you with it?**: Please select from the options provided (Satisfied, Neutral, Dissatisfied).
-* **Would you recommend it?**: Please select from the options provided (True, False).
+* **Would you recommend it?**: Please select from the options provided (Yes, No).
 * **Comments**: If you have any additional feedback or comments, please enter them here.
 * **Email**: Enter your email address for contact purposes.
 * **Phone**: Enter your phone number for contact purposes (optional).

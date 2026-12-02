@@ -25,12 +25,12 @@ To complete this form, follow these steps:
 - **Design Details** (design_details): Enter design details.
 - **Quote Price** (quote_price): Enter a quote price.
 - **Quote Delivery** (quote_delivery): Select how the quote will be delivered. Options: Website, Email, Phone.
-- **Quote Terms** (quote_terms): Confirm if the quote terms are true. Options: True, False.
+- **Quote Terms** (quote_terms): Confirm if the quote terms are true. Options: Yes, No.
 - **Project Deadline** (project_deadline): Set the project deadline.
 - **Quote Validity** (quote_validity): Set the quote validity.
 - **Quote Notes** (quote_notes): Enter any additional quote notes.
 - **Quote Email** (quote_email): Enter the quote email.
 - **Quote Phone** (quote_phone): Enter the quote phone number.
 - **Quote Website** (quote_website): Enter the quote website URL.
-- **Quote Comments** (quote_comments): Confirm if the quote comments are true. Options: True, False.
+- **Quote Comments** (quote_comments): Confirm if the quote comments are true. Options: Yes, No.
 - **Quote Status** (quote_status): Set the quote status. Options: In Progress, Completed, Cancelled.

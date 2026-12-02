@@ -34,7 +34,7 @@ To complete this form, please follow these steps:
 	+ Signature Cocktails Package
 * **Number of Bartenders Requested** (8, number, optional): Specify the number of bartenders you require. If not specified, we will assume the standard number of bartenders.
 * **Do you require setup and teardown services?** (9, select_one, required): Confirm if you need setup and teardown services:
-	+ True
+	+ Yes
 	+ False
 * **Glassware Preference** (10, select_one, required): Choose one of the following glassware preferences:
 	+ Disposable Plastic

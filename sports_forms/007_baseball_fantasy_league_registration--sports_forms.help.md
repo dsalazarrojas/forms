@@ -30,10 +30,10 @@ To complete this form, follow these steps:
 * **Years of fantasy baseball experience** (`league_experience`, number, optional): Enter your years of experience in fantasy baseball (not required).
 * **Preferred draft format** (`draft_preference`, select_one, required): Select your preferred draft format (Snake Draft, Auction Draft, or Salary Cap).
 * **Preferred draft timing** (`draft_timing`, select_one, optional): Select your preferred draft timing (Spring Training, Opening Day, Anytime Before Season Starts, or No Preference).
-* **Authorize auto-draft** (`autodraft_allowed`, select_one, optional): Specify if you authorize auto-drafting if you're unable to attend (True, False, Use League Settings).
+* **Authorize auto-draft** (`autodraft_allowed`, select_one, optional): Specify if you authorize auto-drafting if you're unable to attend (Yes, No, Use League Settings).
 * **Preferred scoring format** (`scoring_preference`, select_one, required): Select your preferred scoring format (Points-Based, Head-to-Head, Rotisserie, or Custom).
 * **League rules agreement** (`league_rules_agreement`, select_one, required): Confirm that you've read and agree to the league rules.
 * **Preferred communication method** (`communication_method`, select_one, optional): Select your preferred communication method (Email, Text Message, Phone Call, League Website, Mobile App).
-* **Receive updates and notifications** (`email_updates`, select_one, optional): Decide if you want to receive league updates and notifications (True, False, Weekly Digest Only).
+* **Receive updates and notifications** (`email_updates`, select_one, optional): Decide if you want to receive league updates and notifications (Yes, No, Weekly Digest Only).
 * **Registration fee payment status** (`registration_fee_paid`, select_one, required): Confirm your registration fee payment status (Paid, Will Pay Later, Invoice Needed).
 * **Registration confirmation** (`agreement_confirmation`, select_one, required): Confirm that your registration information is accurate.

@@ -21,7 +21,7 @@ The "Product Pricing Overview" form is a tool to gather essential information ab
 * **Price** (`price`, number, optional): Enter the product's price, taking into account any applicable discounts.
 * **Discount** (`discount`, number, optional): If applicable, enter the current discount offered for the product.
 * **Currency** (`currency`, select_one, optional): Select the product's currency from the provided options (USD, EUR, JPY).
-* **Promo** (`promo`, select_multiple, optional): Indicate if the product is currently on promo, choosing from "True", "False", or "In Progress".
+* **Promo** (`promo`, select_multiple, optional): Indicate if the product is currently on promo, choosing from Yes, No, or "In Progress".
 * **Competitors** (`competitors`, text, optional): Enter the product's competitors or similar products in the market.
 * **Target Audience** (`target_audience`, select_one, optional): Choose the target audience for the product from the provided options (Ecommerce, Wholesale, Product Teams).
 * **Competitive Positioning** (`competitive_positioning`, text, optional): Provide a brief description of the product's competitive positioning in the market.

@@ -24,4 +24,4 @@ To complete this form, follow these steps:
 * **Vendor Name** (`vendor_name`, Text, Optional): Enter the name of your business or organization.
 * **Vendor Email** (`vendor_email`, Email, Optional): Add the email address associated with your business or organization.
 * **Vendor Phone** (`vendor_phone`, Text, Optional): Enter the phone number for your business communication purposes.
-* **Will You Attend** (`attendance`, Select One, Optional): Select "True" if you will attend the event, "False" otherwise.
+* **Will You Attend** (`attendance`, Select One, Optional): Select Yes if you will attend the event, No otherwise.

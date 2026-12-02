@@ -22,13 +22,13 @@ This form is designed to collect information from potential tenants to facilitat
 * **Preferred Location** (`preferred_location`, select_multiple, Optional): Choose your preferred location (North, South, East, West).
 * **Available Rooms** (`available_rooms`, number, Optional): Enter the number of rooms you require.
 * **Security Deposit** (`security_deposit`, number, Optional): Enter the security deposit amount you are willing to pay.
-* **Move In Furniture** (`move_in_furniture`, select_one, Optional): Choose if you want to move in with or without furniture (True, False, Negotiable).
+* **Move In Furniture** (`move_in_furniture`, select_one, Optional): Choose if you want to move in with or without furniture (Yes, No, Negotiable).
 * **Move In Equipment** (`move_in_equipment`, select_multiple, Optional): Select the equipment you require for the property (Refrigerator, Stove, Dishwasher, Microwave, Washing Machine, Dryer, Internet, Television).
 * **Pets Allowed** (`pets_allowed`, select_multiple, Optional): Choose if you have pets and the size of your pets (None, Small, Medium, Large).
 * **Smoking Policy** (`smoking_policy`, select_one, Optional): Choose the smoking policy you prefer (No Smoking, Smoking Allowed, Negotiable).
 * **Move In Date/Time** (`move_in_date_time`, time, Optional): Select the move-in date and time.
 * **Rent Frequency** (`rent_frequency`, select_multiple, Optional): Choose how frequently you want to pay rent (Monthly, Bi-Monthly, Quarterly, Semi-Monthly, Annually).
-* **Rent Amount Flexible** (`rent_amount_flexible`, select_one, Optional): Choose if you are willing to negotiate on rent amount (True, False).
+* **Rent Amount Flexible** (`rent_amount_flexible`, select_one, Optional): Choose if you are willing to negotiate on rent amount (Yes, No).
 * **Utilities Included** (`utilities_included`, select_multiple, Optional): Choose which utilities you want to be included (Electricity, Water, Gas, Heat, Internet, Cable).
 * **Parking Included** (`parking_included`, select_multiple, Optional): Choose if parking is included (Included, Not Included).
 * **Amenities** (`amenities`, select_multiple, Optional): Select the amenities you require for the property (Pool, Gym, Parking, View, View of Lake, View of Park).

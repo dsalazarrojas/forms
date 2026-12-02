@@ -14,7 +14,7 @@ This form is designed to gather feedback from attendees on their experience at t
 * **How did you hear about this townhall**: This question aims to understand how you became aware of the event. Select the method that best describes how you found out about the townhall.
 * **Clarity of Advocacy Goals**: Rate how clear the goals presented by the Urban League were. Choose from the options: Excellent, Good, Fair, Poor.
 * **Presentation on Children's Rights**: Rate how well the speakers explained current children's rights issues. Choose from the options: Very well, Somewhat well, Not very well.
-* **Adequacy of Q and A Time**: Indicate whether you felt there was enough time for participant questions. Choose from the options: True, False, Somewhat.
+* **Adequacy of Q and A Time**: Indicate whether you felt there was enough time for participant questions. Choose from the options: Yes, No, Somewhat.
 * **Most Important Topic Discussed**: Share with us what you thought was the most impactful or relevant topic discussed during the event.
 * **Issues to Prioritize**: Select which areas you think the Center for Children's Rights should focus on. You can choose one or more from the options: Education Equity, Healthcare Access, Juvenile Justice Reform, Foster Care Support, Community Safety.
 * **Future Involvement**: Indicate your interest in future advocacy events. Choose from the options: Yes - Add me to the list, False.

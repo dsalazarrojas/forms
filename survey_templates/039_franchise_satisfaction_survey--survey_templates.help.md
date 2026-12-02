@@ -29,7 +29,7 @@ To complete this form, simply fill in the required information for each section.
 * **Any other comments?** (Page 9, id: 9): Please use this section to provide any additional information or comments you think would be helpful.
 * **Section Five** (Page 10, id: 10): This section is where you can provide any other feedback or comments about your experience with the business opportunity.
 * **Would you like to be contacted for further discussion?** (Page 11, id: 11): Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 * **Section Six** (Page 12, id: 12): This section is where you can provide any more comments or feedback about your experience with the business opportunity.
 * **What is the date you would like to be contacted?** (Page 13, id: 13): If you would like to be contacted for further discussion, please provide the date you would prefer.
@@ -43,7 +43,7 @@ To complete this form, simply fill in the required information for each section.
 	+ Very bad
 * **Section Eight** (Page 17, id: 17): This section is where you can provide any more comments or feedback about your experience with the business opportunity.
 * **Do you feel that the business opportunity has a high value proposition?** (Page 18, id: 18): Please select from the options provided:
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Section Nine** (Page 19, id: 19): This section is where you can provide any more comments or feedback about your experience with the business opportunity.

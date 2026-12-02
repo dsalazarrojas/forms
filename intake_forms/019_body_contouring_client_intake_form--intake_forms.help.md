@@ -24,7 +24,7 @@ To complete this form, please follow these steps:
 17. Select your smoking status from the options: Non-smoker, Former Smoker, Current Smoker, or Occasional Smoker.
 18. Enter your current exercise routine in the "Current Exercise Routine" field.
 19. Enter your dietary habits in the "Dietary Habits" field.
-20. Select your realistic expectations about results from the options: True, Mostly, Somewhat, or False.
+20. Select your realistic expectations about results from the options: Yes, Mostly, Somewhat, or No.
 21. Select your expected timeline for results from the options: Immediate Results, 1-2 Weeks, 2-4 Weeks, 1-3 Months, More than 3 Months, or Unsure.
 22. Enter your desired appointment date in the "Desired Appointment Date" field.
 23. Select your preferred contact method from the options: Phone, Email, Text Message, or In Person.
@@ -50,7 +50,7 @@ To complete this form, please follow these steps:
 * **Smoking Status** (Select One): Select your smoking status from the options: Non-smoker, Former Smoker, Current Smoker, or Occasional Smoker.
 * **Current Exercise Routine** (Text): Enter your current exercise routine in this field.
 * **Dietary Habits** (Text): Enter your dietary habits in this field.
-* **Do you have realistic expectations about results** (Select One): Select your level of realistic expectations from the options: True, Mostly, Somewhat, or False.
+* **Do you have realistic expectations about results** (Select One): Select your level of realistic expectations from the options: Yes, Mostly, Somewhat, or No.
 * **Expected Timeline for Results** (Select One): Select your expected timeline for results from the options: Immediate Results, 1-2 Weeks, 2-4 Weeks, 1-3 Months, More than 3 Months, or Unsure.
 * **Desired Appointment Date** (Date): Enter your desired appointment date in this field.
 * **Preferred Contact Method** (Select One): Select your preferred contact method from the options: Phone, Email, Text Message, or In Person.

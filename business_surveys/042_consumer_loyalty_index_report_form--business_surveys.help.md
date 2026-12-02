@@ -105,7 +105,7 @@ This form is designed to measure customer loyalty, satisfaction, and overall exp
 	+ Weak
 	+ None
 * **Loyalty Program Member** (Loyalty Program Member, select_one, optional): Select if you are a member of the loyalty program:
-	+ True
+	+ Yes
 	+ False
 * **Loyalty Program Satisfaction** (Loyalty Program Satisfaction, select_one, optional): Rate your satisfaction with the loyalty program:
 	+ Very Satisfied

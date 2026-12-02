@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 *   **File Name** (`text`, required): This field is used to enter a brief but descriptive title of the file.
 *   **File Description** (`text`, optional): This field is used to provide a clear and concise summary of the file content.
 *   **Is it Attached?** (`select_multiple`, required): This field is used to indicate whether the file is attached or not. Choose "True" if the file is attached, otherwise choose "False".
-*   **Attachment Type** (`select_one`, optional): This field is used to select whether the file is a true attachment or not. Choose "True" if the file is a true attachment, otherwise choose "False".
+*   **Attachment Type** (`select_one`, optional): This field is used to select whether the file is a true attachment or not. Choose Yes if the file is a true attachment, otherwise choose No.
 *   **File Size** (`number`, optional): This field is used to specify the size of the file in bytes.
 *   **File Tags** (`text`, optional): This field is used to add relevant tags or keywords to the file for easy searching or classification.
 

@@ -34,26 +34,26 @@ To complete this form, please follow these steps:
 ## Field-by-Field Explanation
 * **First Name (Text, Required, True)**: Enter the patient's first name in this field.
 * **Last Name (Text, Required, True)**: Enter the patient's last name in this field.
-* **Date of Birth (Date, Optional, False)**: If applicable, enter the patient's date of birth for demographic purposes.
-* **Address (Text, Optional, False)**: Enter the patient's address for demographic purposes.
+* **Date of Birth (Date, Optional, No)**: If applicable, enter the patient's date of birth for demographic purposes.
+* **Address (Text, Optional, No)**: Enter the patient's address for demographic purposes.
 * **Email (Email, Required, True)**: Enter the patient's email address for communication purposes.
 * **Phone Number (Text, Required, True)**: Enter the patient's phone number for communication purposes.
-* **Date of Last Visit (Date, Optional, False)**: If applicable, enter the date of the patient's last visit.
+* **Date of Last Visit (Date, Optional, No)**: If applicable, enter the date of the patient's last visit.
 * **Reason for Visit (Text, Required, True)**: Enter the reason for the patient's visit.
 * **Symptoms (Text, Required, True)**: Describe the patient's symptoms in this field.
-* **Medical History (Text, Optional, False)**: If applicable, enter the patient's medical history for demographic purposes.
-* **Medication (Text, Optional, False)**: List any current medications the patient is taking.
-* **Medical Conditions (Text, Optional, False)**: Enter any current medical conditions the patient has.
-* **Allergies (Text, Optional, False)**: List any allergies the patient has.
-* **Medical Procedures (Text, Optional, False)**: If applicable, enter any medical procedures the patient has undergone.
-* **Treatment Plan (Text, Optional, False)**: Enter any treatment plans for the patient.
-* **Doctor's Note (Text, Optional, False)**: Write any important notes about the patient's visit.
-* **Patient's Note (Text, Optional, False)**: Allow the patient to provide notes about their visit.
+* **Medical History (Text, Optional, No)**: If applicable, enter the patient's medical history for demographic purposes.
+* **Medication (Text, Optional, No)**: List any current medications the patient is taking.
+* **Medical Conditions (Text, Optional, No)**: Enter any current medical conditions the patient has.
+* **Allergies (Text, Optional, No)**: List any allergies the patient has.
+* **Medical Procedures (Text, Optional, No)**: If applicable, enter any medical procedures the patient has undergone.
+* **Treatment Plan (Text, Optional, No)**: Enter any treatment plans for the patient.
+* **Doctor's Note (Text, Optional, No)**: Write any important notes about the patient's visit.
+* **Patient's Note (Text, Optional, No)**: Allow the patient to provide notes about their visit.
 * **Doctor's Signature (Text, Required, True)**: Enter your signature as the healthcare provider.
 * **Patient's Signature (Text, Required, True)**: The patient should sign the form to confirm their understanding and agreement with the treatment plan.
 * **Is the patient's signature confirmed? (Select One, Required, True)**: Confirm that the patient's signature has been obtained.
 * **Is the doctor's signature confirmed? (Select One, Required, True)**: Confirm that your signature as the healthcare provider has been obtained.
-* **Date (Date, Optional, False)**: Enter the date of the visit.
-* **Time (Time, Optional, False)**: Enter the time of the visit.
-* **Medical Team (Text, Optional, False)**: If applicable, list the medical team involved in the patient's care.
-* **Follow-up (Text, Optional, False)**: Enter any follow-up instructions or next steps for the patient.
+* **Date (Date, Optional, No)**: Enter the date of the visit.
+* **Time (Time, Optional, No)**: Enter the time of the visit.
+* **Medical Team (Text, Optional, No)**: If applicable, list the medical team involved in the patient's care.
+* **Follow-up (Text, Optional, No)**: Enter any follow-up instructions or next steps for the patient.

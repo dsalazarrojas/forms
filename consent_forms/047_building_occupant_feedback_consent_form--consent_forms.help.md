@@ -85,7 +85,7 @@ This form is designed to collect feedback from building occupants on various asp
 	+ Flexible
 	+ No preference
 * **Will feedback involve health or medical information**: Select whether your feedback will involve health or medical information.
-	+ False
+	+ No
 	+ Possibly
 	+ True
 * **Willing to share personal information**: Select whether you are willing to share personal information.

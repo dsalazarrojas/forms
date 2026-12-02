@@ -54,7 +54,7 @@ This form is designed to help you find the perfect contact lenses for your needs
 	+ Yes - Severe
 	+ Yes - Moderate
 	+ Yes - Mild
-	+ False
+	+ No
 * **Maintenance Preference (12)** (`select_one`): Choose your maintenance preference:
 	+ Minimal - Daily Disposables
 	+ Low - Bi-weekly

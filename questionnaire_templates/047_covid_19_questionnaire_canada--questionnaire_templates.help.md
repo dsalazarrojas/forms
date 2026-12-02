@@ -29,7 +29,7 @@ To complete this form, please read each section carefully and answer the questio
 	+ Immunocompromised
 	+ Essential worker
 	+ 65 years or older
-	+ False
+	+ No
 * **Do you have any underlying medical conditions?** (`medical_conditions`, select_multiple, required): Please select all conditions that apply:
 	+ Diabetes
 	+ Heart disease
@@ -39,7 +39,7 @@ To complete this form, please read each section carefully and answer the questio
 	+ Chronic kidney disease
 	+ Other
 * **Have you received a COVID-19 vaccine?** (`previous_covid_vaccine`, select_one, required): Please select from the following options:
-	+ False
+	+ No
 	+ Yes, one dose
 	+ Yes, two doses
 	+ Yes, three or more doses
@@ -52,17 +52,17 @@ To complete this form, please read each section carefully and answer the questio
 * **Date of Last Dose** (`last_dose_date`, date, required): If you have received a COVID-19 vaccine, enter the date of your last dose.
 * **Any severe allergies?** (`allergies`, text, required): If you have any severe allergies, please describe them.
 * **History of severe vaccine reactions?** (`vaccine_reaction`, select_one, required): Please select from the following options:
-	+ False
+	+ No
 	+ True
 * **Do you currently have any illness?** (`current_illness`, select_one, required): Please select from the following options:
-	+ False
+	+ No
 	+ True
 * **Describe current illness** (`illness_description`, text, required): If you currently have any illness, please describe it.
 * **I confirm the above information is accurate** (`confirm_accurate`, select_one, required): Please select from the following options:
-	+ True
+	+ Yes
 	+ False
 * **I consent to receive the COVID-19 vaccine** (`consent_vaccination`, select_one, required): Please select from the following options:
-	+ True
+	+ Yes
 	+ False
 * **Questionnaire Date** (`questionnaire_date`, date, required): Enter the date you completed this questionnaire.
 

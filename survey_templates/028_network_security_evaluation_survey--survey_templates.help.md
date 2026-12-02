@@ -29,7 +29,7 @@ The Network Security Evaluation Survey is designed to assess an organization's c
 	+ Access control and authentication
 	+ Encryption and data protection
 * **5. Are you using a formal risk assessment process?** (`network_security_evaluation_page_5`): This question verifies if your organization has a formal process for assessing risks. Choose from the options below:
-	+ True
+	+ Yes
 	+ False
 * **6. How often do you perform regular security audits or assessments?** (`network_security_evaluation_page_6`): This question assesses the frequency of your organization's security audits and assessments. Choose from the options below:
 	+ Daily
@@ -46,7 +46,7 @@ The Network Security Evaluation Survey is designed to assess an organization's c
 	+ 6-10 people
 	+ More than 10 people
 * **9. Have you ever experienced a security breach or incident?** (`network_security_evaluation_page_9`): This question inquires if your organization has encountered a security incident. Choose from the options below:
-	+ True
+	+ Yes
 	+ False
 * **10. How quickly do you respond to security incidents?** (`network_security_evaluation_page_10`): This question assesses your organization's response time to security incidents. Choose from the options below:
 	+ Immediately

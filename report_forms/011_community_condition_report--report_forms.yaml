@@ -79,8 +79,8 @@ inputSchema:
       hint: Does this pose immediate danger?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: affected_area
@@ -113,8 +113,8 @@ inputSchema:
       hint: Has this been reported previously?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: previous_report_date

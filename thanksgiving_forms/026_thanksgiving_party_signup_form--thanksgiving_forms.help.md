@@ -25,7 +25,7 @@ To complete this form, follow these steps:
 * **will_bring**: Select the dish you plan to bring to the party.
 	+ Options: Apple Pie, Pumpkin Pie, Mashed Potatoes, Stuffing, Cranberry Sauce
 * **will_share**: Select whether you will share food with others.
-	+ Options: True, False
+	+ Options: Yes, No
 * **will_arrive**: Select the time you plan to arrive at the party.
 * **will_leave**: Select the time you plan to leave the party.
 * **guest_count**: Enter the number of guests you plan to bring.

@@ -50,13 +50,13 @@ To complete this form, follow these steps:
 * **Recommended Service Adjustments**: Changes to the frequency or approach of service.
   * Write changes to the frequency or approach of service.
 * **Additional Referrals Needed**: Whether the client requires additional referrals.
-  * Select from the list of provided options (True, False, Maybe).
+  * Select from the list of provided options (Yes, No, Maybe).
 * **Referral Details**: Type of referral if additional referrals are needed.
   * If yes, describe the type of referral needed.
 * **Current Risk Level**: The level of risk the client faces.
   * Select from the list of provided options (Low Risk, Moderate Risk, Elevated Risk, High Risk, Crisis).
 * **Is Safety Plan Updated**: If a safety plan is applicable.
-  * Select from the list of provided options (True, False, Not Applicable).
+  * Select from the list of provided options (Yes, No, Not Applicable).
 * **Client Feedback on Services**: The client's feedback on services received.
   * Describe their feedback on services received.
 * **Provider Notes and Observations**: Additional observations from the service provider.

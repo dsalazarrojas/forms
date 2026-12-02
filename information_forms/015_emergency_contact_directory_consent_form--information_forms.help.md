@@ -15,7 +15,7 @@ To complete this form, please follow these steps:
 
 * **Emergency Contact Directory Consent Form First Page** (`emergency_contact_directory_consent_form_first_page`, text, optional): Provide a brief description of your contact information and a short explanation for why it is necessary to be included in the emergency contact directory.
 * **Consent to Share** (`consent_to_share`, select_one, optional): Check the box if you give your consent to share your information in the emergency contact directory. You can choose from the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Other (please provide an explanation)
 * **Emergency Contact Directory Consent Form Second Page** (`emergency_contact_directory_consent_form_second_page`, text, optional): Provide a brief description of your contact information and a short explanation for why it is necessary to be included in the emergency contact directory.

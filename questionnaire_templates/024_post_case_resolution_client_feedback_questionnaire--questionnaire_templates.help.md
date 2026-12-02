@@ -29,7 +29,7 @@ To complete this form, simply follow these steps:
 	+ Other (please specify)
 * **What could we improve?** (`question_5`, `text`): Please provide any feedback on what we could do better.
 * **Would you recommend our service?** (`question_6`, `select_one`): Do you think our service is worthwhile?
-	+ True
+	+ Yes
 	+ False
 * **How likely are you to recommend our service?** (`question_7`, `select_one`): How likely are you to recommend our service to others?
 	+ Very Likely
@@ -51,7 +51,7 @@ To complete this form, simply follow these steps:
 	+ Not Likely
 	+ Very Unlikely
 * **Would you like to schedule a follow-up call?** (`question_14`, `select_one`): Do you want to be contacted again in the future?
-	+ True
+	+ Yes
 	+ False
 * **How did you hear about us?** (`question_15`, `text`): Please explain how you heard about our service.
 * **How likely are you to refer a friend or family member?** (`question_16`, `select_one`): How likely are you to recommend our service to others?
@@ -61,7 +61,7 @@ To complete this form, simply follow these steps:
 	+ Very Unlikely
 * **Can we help you with anything else?** (`question_17`, `text`): If you have any further requests or questions, please let us know.
 * **Would you like to be contacted again in the future?** (`question_18`, `select_one`): Do you want to be contacted again in the future?
-	+ True
+	+ Yes
 	+ False
 * **Can we contact you?** (`question_19`, `text`): If you would like us to contact you, please provide your contact information.
 * **Can we contact you via email or phone?** (`question_20`, `text`): If you would like us to contact you, please provide the best contact method.

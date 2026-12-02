@@ -24,16 +24,16 @@ This form is designed to gather essential information and consent from clients b
 *   **Type of Jewelry** (`jewelry_type`, text, required): Describe the type of jewelry you prefer, including the material and style.
 *   **I understand the piercing procedure** (`procedure_understanding`, select_one, required): Select the option that reflects your understanding of the procedure (Yes, fully understand, Yes, mostly understand, Partially understand, Do not understand).
 *   **I acknowledge the risks of piercing** (`risks_acknowledged`, select_one, required): Select the option that reflects your understanding of the potential risks (Yes, fully acknowledged, Yes, mostly acknowledged, Partially acknowledged, Not acknowledged).
-*   **I understand infection risks** (`infection_risks_understood`, select_one, required): Select the option that reflects your understanding of infection risks (True, Mostly, Somewhat, False).
-*   **I understand rejection risks** (`rejection_risks`, select_one, required): Select the option that reflects your understanding of rejection risks (True, Mostly, Somewhat, False).
-*   **I understand scarring risks** (`scarring_risks`, select_one, required): Select the option that reflects your understanding of scarring risks (True, Mostly, Somewhat, False).
+*   **I understand infection risks** (`infection_risks_understood`, select_one, required): Select the option that reflects your understanding of infection risks (Yes, Mostly, Somewhat, No).
+*   **I understand rejection risks** (`rejection_risks`, select_one, required): Select the option that reflects your understanding of rejection risks (Yes, Mostly, Somewhat, No).
+*   **I understand scarring risks** (`scarring_risks`, select_one, required): Select the option that reflects your understanding of scarring risks (Yes, Mostly, Somewhat, No).
 *   **I have disclosed relevant conditions** (`medical_conditions_disclosed`, select_one, required): Select the option that reflects your disclosure of any relevant medical conditions (Yes - Disclosed, No - No relevant conditions, Unsure).
 *   **I have disclosed medications** (`medications_disclosed`, select_one, required): Select the option that reflects your disclosure of any medications (Yes - Disclosed, No - Not taking medications, Unsure).
 *   **I have disclosed allergies** (`allergies_disclosed`, select_one, required): Select the option that reflects your disclosure of any allergies (Yes - Disclosed, No - No known allergies, Unsure).
 *   **Pregnancy Status** (`pregnancy_status`, select_one, required): Select the option that reflects your pregnancy status (Correct - Not Pregnant, I am Pregnant, I am Nursing, Not Applicable).
 *   **I understand aftercare instructions** (`aftercare_instructions_understood`, select_one, required): Select the option that reflects your understanding of aftercare instructions (Yes, fully understood, Yes, mostly understood, Partially understood, Not understood).
-*   **I understand pain levels expected** (`pain_expectation`, select_one, required): Select the option that reflects your understanding of pain levels expected (True, Mostly, Somewhat, False).
-*   **I understand healing timeline** (`healing_time_understood`, select_one, required): Select the option that reflects your understanding of healing timeline (True, Mostly, Somewhat, False).
+*   **I understand pain levels expected** (`pain_expectation`, select_one, required): Select the option that reflects your understanding of pain levels expected (Yes, Mostly, Somewhat, No).
+*   **I understand healing timeline** (`healing_time_understood`, select_one, required): Select the option that reflects your understanding of healing timeline (Yes, Mostly, Somewhat, No).
 *   **I commit to proper hygiene and aftercare** (`hygiene_commitment`, select_one, required): Select the option that reflects your commitment to proper hygiene and aftercare (Yes, I Commit, No, I Do Not Commit).
 *   **I consent to this piercing** (`consent_to_piercing`, select_one, required): Select the option that reflects your consent for the piercing (I Consent, I Do Not Consent).
 *   **I accept liability and waive claims** (`liability_waiver`, select_one, required): Select the option that reflects your understanding of liability and waiver (I Accept and Waive, I Do Not Accept).

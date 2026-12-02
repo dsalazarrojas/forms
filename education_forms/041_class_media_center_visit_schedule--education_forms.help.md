@@ -28,7 +28,7 @@ To complete this form, simply follow these steps:
 * **Purpose of Visit** (`visit_purpose`, `select_one`, required): Select the purpose of your visit from the provided options (e.g. book checkout, research project, etc.).
 * **Planned Activities** (`activities_planned`, `text`, required): Describe the activities you have planned for your visit.
 * **Special Needs or Accommodations** (`special_needs`, `select_one`, required): Indicate if you have any special needs or accommodations for any students.
-* **Please Describe Special Needs** (`special_needs_details`, `text`, optional): If you selected "True" for special needs, provide a brief description.
+* **Please Describe Special Needs** (`special_needs_details`, `text`, optional): If you selected Yes for special needs, provide a brief description.
 * **Will You Need Technology Resources** (`technology_needed`, `select_one`, required): Select whether you need any technology resources (e.g. computers, tablets, etc.).
 * **Will You Need Specific Books or Materials** (`books_needed`, `select_one`, required): Select whether you need any specific books or materials.
 * **List Specific Titles or Topics** (`book_titles`, `text`, optional): If you selected "Yes" for specific books or materials, list the titles or topics you need.

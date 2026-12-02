@@ -77,8 +77,8 @@ inputSchema:
       hint: Did you feel there was enough time for participant questions
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Somewhat
       required: true
     - id: 10
@@ -121,7 +121,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - Add me to the list
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: attendee_email

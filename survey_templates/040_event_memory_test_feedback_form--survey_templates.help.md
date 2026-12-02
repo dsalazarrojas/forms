@@ -26,7 +26,7 @@ The Event Memory Test Feedback Form is designed to gather feedback from particip
   • 7-8
   • 9-10
 - **event_memory_test** (`8`, select_multiple, optional): Indicate the level of memory recall you achieved during the event memory test:
-  • True
+  • Yes
   • False
   • Maybe
 

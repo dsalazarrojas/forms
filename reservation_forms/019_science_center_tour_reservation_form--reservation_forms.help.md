@@ -39,7 +39,7 @@ This form is used to collect information from schools and other groups for a gui
 * **School Address** (`school_address`, optional): Enter the address of the school or group.
 * **Student Names** (`student_names`, optional): Enter the names of the students attending the tour.
 * **Student Contact Info** (`student_contact_info`, optional): Enter the contact information of the students.
-* **Confirmation** (`confirmation`, optional): Confirm the visit by selecting "True" or "False".
+* **Confirmation** (`confirmation`, optional): Confirm the visit by selecting Yes or No.
 * **School Phone** (`school_phone`, optional): Enter the phone number of the school or group.
 * **School Email** (`school_email`, optional): Enter a valid email address of the school or group.
 * **School Contact** (`school_contact`, optional): Enter the contact person of the school or group.

@@ -17,22 +17,22 @@ To complete this form, follow these steps:
 * **Email** (`3`, `email`, required/optional): Enter your valid email address where you can be contacted.
 * **Phone** (`4`, `text`, required/optional): Enter your contact phone number.
 * **Date of Birth** (`5`, `date`, required/optional): Enter your date of birth in YYYY-MM-DD format.
-* **Medical License** (`6`, `select_one`, required/optional): Check if you have a medical license (True) or not (False).
-* **Medical Board Certification** (`7`, `select_multiple`, required/optional): List any medical board certifications you hold (True, False).
+* **Medical License** (`6`, `select_one`, required/optional): Check if you have a medical license (Yes) or not (No).
+* **Medical Board Certification** (`7`, `select_multiple`, required/optional): List any medical board certifications you hold (Yes, No).
 * **Medical Degree** (`8`, `select_multiple`, required/optional): Select your medical degree (Doctor, Pharmacist, Other).
 * **Medical Specialty** (`9`, `text`, required/optional): Describe your medical specialty or specialty area of practice.
 * **Years of Experience** (`10`, `number`, required/optional): Enter the number of years you have worked in the medical field.
 * **Available to Work** (`11`, `date`, required/optional): Enter the date when you are available to work.
 * **Medical Languages** (`12`, `text`, required/optional): List the languages you are proficient in, particularly languages related to medical terminology.
 * **Medical Certifications** (`13`, `text`, required/optional): List any medical certifications or licenses you hold.
-* **Medical Equipment** (`14`, `select_multiple`, required/optional): Check if you have experience with medical equipment (True, False).
+* **Medical Equipment** (`14`, `select_multiple`, required/optional): Check if you have experience with medical equipment (Yes, No).
 * **Medical Certification Issuer** (`15`, `text`, required/optional): Enter the issuer of your medical certification or license.
 * **Medical Certification Date** (`16`, `date`, required/optional): Enter the date of your medical certification or license.
 * **Medical Certification Number** (`17`, `text`, required/optional): Enter the number of your medical certification or license.
 * **Medical License Number** (`18`, `text`, required/optional): Enter your medical license number.
 * **Available Shifts** (`19`, `select_multiple`, required/optional): Select the shifts you are available to work (Morning, Afternoon, Evening).
-* **Available Holidays** (`20`, `select_multiple`, required/optional): Check if you are available to work on holidays (True, False).
-* **Available Weekends** (`21`, `select_multiple`, required/optional): Check if you are available to work on weekends (True, False).
+* **Available Holidays** (`20`, `select_multiple`, required/optional): Check if you are available to work on holidays (Yes, No).
+* **Available Weekends** (`21`, `select_multiple`, required/optional): Check if you are available to work on weekends (Yes, No).
 * **Emergency Contact** (`22`, `text`, required/optional): Enter the contact information for an emergency contact person.
 * **Contact Person** (`23`, `text`, required/optional): Enter the name of the contact person.
 * **Contact Number** (`24`, `text`, required/optional): Enter the contact phone number of the contact person.

@@ -35,11 +35,11 @@ This form is designed to help students assess their mental health and well-being
 	+ Follow-up
 	+ Counseling
 	+ No Action
-* **Student Mental Status Signature Page (Page 10)** (student-mental-status-signature-page, select_one, optional): If you would like to sign and confirm your mental status, please select 'True'.
+* **Student Mental Status Signature Page (Page 10)** (student-mental-status-signature-page, select_one, optional): If you would like to sign and confirm your mental status, please select Yes.
 * **Student Mental Status Email Page (Page 11)** (student-mental-status-email-page, email, optional): If you would like to provide your email address, please enter it here.
 * **Student Mental Status Phone Page (Page 12)** (student-mental-status-phone-page, text, optional): If you would like to provide your phone number, please enter it here.
 * **Student Mental Status Date Page (Page 13)** (student-mental-status-date-page, date, optional): If you would like to specify a date for your mental status, please enter it here.
-* **Student Mental Status Signature 2 Page (Page 14)** (student-mental-status-signature-2-page, select_one, optional): If you would like to sign and confirm your mental status again, please select 'True'.
+* **Student Mental Status Signature 2 Page (Page 14)** (student-mental-status-signature-2-page, select_one, optional): If you would like to sign and confirm your mental status again, please select Yes.
 
 ## Tips
 

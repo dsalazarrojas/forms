@@ -94,7 +94,7 @@ To complete this form, please follow these steps:
 
 ### 21. Proof of Concept
  * **Proof of Concept** (select_one, required): Confirm whether you have proof of concept or pilot results:
-     *   True
+     *   Yes
      *   False
      *   In Progress
 

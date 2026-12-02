@@ -20,16 +20,16 @@ The Gut Health Daily Log is a tool to help track and monitor your gut health. It
 * **Gas And Pain** (`gas_pain`, select one, optional): Select the level of gas and pain you experience, e.g., Mild, Moderate, Severe.
 * **Stomach Upset** (`stomach_upset`, select multiple, optional): Check all that apply for when you experience stomach upset, e.g., Morning, Afternoon, Evening.
 * **Nausea** (`nausea`, select one, optional): Select the level of nausea you experience, e.g., Mild, Moderate, Severe.
-* **Vomiting** (`vomiting`, select one, optional): Select whether you experience vomiting, e.g., 'True', 'False'.
+* **Vomiting** (`vomiting`, select one, optional): Select whether you experience vomiting, e.g., Yes, No.
 * **Food Intolerances** (`food_intolerances`, text, optional): Describe any food intolerances you experience, e.g., "lactose", "gluten", etc.
 * **Medications** (`medications`, text, optional): List any medications you take, e.g., "ibuprofen", "antacids", etc.
 * **Water Intake** (`water_intake`, text, optional): Report your daily water intake, e.g., "1-2 cups", "3 or more cups", etc.
 * **Fiber Consumed** (`fiber_consumed`, select multiple, optional): Check all that apply for the amount of fiber you consume, e.g., 1, 2, 3 or more.
-* **Fiber Sensitivity** (`fiber_sensitivity`, select one, optional): Select whether you experience fiber sensitivity, e.g., 'True', 'False'.
-* **Probiotics Consumed** (`probiotics_consumed`, select one, optional): Select whether you take probiotics, e.g., 'True', 'False'.
-* **Probiotics Sensitivity** (`probiotics_sensitivity`, select one, optional): Select whether you experience probiotics sensitivity, e.g., 'True', 'False'.
-* **Supplements Consumed** (`supplements_consumed`, select one, optional): Select whether you take supplements, e.g., 'True', 'False'.
-* **Supplements Sensitivity** (`supplements_sensitivity`, select one, optional): Select whether you experience supplements sensitivity, e.g., 'True', 'False'.
+* **Fiber Sensitivity** (`fiber_sensitivity`, select one, optional): Select whether you experience fiber sensitivity, e.g., Yes, No.
+* **Probiotics Consumed** (`probiotics_consumed`, select one, optional): Select whether you take probiotics, e.g., Yes, No.
+* **Probiotics Sensitivity** (`probiotics_sensitivity`, select one, optional): Select whether you experience probiotics sensitivity, e.g., Yes, No.
+* **Supplements Consumed** (`supplements_consumed`, select one, optional): Select whether you take supplements, e.g., Yes, No.
+* **Supplements Sensitivity** (`supplements_sensitivity`, select one, optional): Select whether you experience supplements sensitivity, e.g., Yes, No.
 * **Exercise** (`exercise`, text, optional): Describe your exercise habits, e.g., "daily walking", "3-4 times a week", etc.
 * **Diet** (`diet`, text, optional): Describe your diet, e.g., "balanced", "low-carb", etc.
 * **Bowel Movement Frequency** (`bowel_movement_frequency`, select one, optional): Select your bowel movement frequency, e.g., 1-2, 3 or more.

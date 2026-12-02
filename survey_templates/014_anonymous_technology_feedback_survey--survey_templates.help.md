@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 * **Satisfaction with Available Features**: Rate your satisfaction with the available features on a scale of 1 (very dissatisfied) to 5 (very satisfied).
 * **Known Issues or Bugs**: Describe any persistent issues or bugs you have encountered with the technology. This is a free-text field, so provide as much detail as possible.
 * **Have you received adequate training for this tool?**: Select whether you have received adequate training for the technology. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ Some
 * **Technical Support Quality Rating**: Select the quality of technical support you have received. Options are:

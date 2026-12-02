@@ -17,7 +17,7 @@ This survey is designed to assess an individual's understanding of youth climate
 * **Climate Policy** (id: 5, type: select_one, options: strong, weak): Select one of the options to express your confidence in the current climate policy.
 * **Policy Priority** (id: 6, type: number): Select a number to indicate your priority for addressing climate change.
 * **Policy Solutions** (id: 7, type: select_multiple, options: reduce consumption, change consumption habits, invest in re, transition to renew, other): Select all the policy solutions that you think are effective in addressing climate change.
-* **Policy Support** (id: 8, type: select_multiple, options: True, False): Select one of the options to express your level of support for climate policy.
+* **Policy Support** (id: 8, type: select_multiple, options: Yes, No): Select one of the options to express your level of support for climate policy.
 * **Communication** (id: 9, type: select_multiple, options: government, social media, school, family, friends): Select all the channels that you use to learn about climate policy.
 * **Policy Implementation** (id: 10, type: select_one, options: good, bad): Select one of the options to express your opinion on climate policy implementation.
 * **Policy Effectiveness** (id: 11, type: number): Select a number to indicate your level of confidence in the effectiveness of climate policy.

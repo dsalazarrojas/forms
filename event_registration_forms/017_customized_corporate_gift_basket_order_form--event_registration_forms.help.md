@@ -29,12 +29,12 @@ This form is designed for corporate event planners and clients to customize the 
 * **State** (`state`, select_one, optional): Choose the state of the company hosting the event. Options include California, New York, and Florida.
 * **Zip** (`zip`, text, optional): Enter the zip code of the company hosting the event.
 * **Notes** (`note`, note, optional): Enter any additional notes or comments about the order.
-* **Confirm** (`confirm`, select_one, true): Confirm that you have reviewed and confirmed the order details. Options include True and False.
+* **Confirm** (`confirm`, select_one, true): Confirm that you have reviewed and confirmed the order details. Options include Yes and No.
 * **Event Info** (`event_info`, text, optional): Enter any additional event information.
 * **Product List** (`product_list`, select_multiple, optional): Select the products or gift items you would like to include in the gift basket. Options include 1, 2, and 3.
 * **Product Type** (`product_type`, select_multiple, true): Confirm the product type for the gift basket. Options include Gift Option 1, Gift Option 2, and Gift Option 3.
 * **Quantity** (`quantity`, number, optional): Enter the quantity of the gift items.
 * **Confirm Info** (`confirm_info`, text, optional): Enter any additional confirm information.
-* **Confirm Payment** (`confirm_payment`, select_one, true): Confirm that you have reviewed and confirmed the payment details. Options include True and False.
+* **Confirm Payment** (`confirm_payment`, select_one, true): Confirm that you have reviewed and confirmed the payment details. Options include Yes and No.
 
 Note: Please review the form carefully and ensure all required fields are filled out to avoid any delays or issues with the order.

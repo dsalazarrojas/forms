@@ -39,7 +39,7 @@ This form is designed to collect participant information for the Murder Mystery 
 *   **Additional Details** (note, optional): Enter any additional information about the event.
 *   **Form submitted by** (text, required): This field will be filled in automatically after submission.
 *   **Participant notes** (note, optional): Add any participant-specific notes.
-*   **Confirm participation** (select_one, optional): Confirm your participation status ("True" or "False").
+*   **Confirm participation** (select_one, optional): Confirm your participation status (Yes or No).
 *   **Event status** (select_multiple, optional): Choose the status of the event ("Open", "Closed", or "In Progress").
 *   **Participant status** (select_multiple, optional): Select your attendance status ("Attending", "Not Attending", or "Pending").
 *   **Participant Status Label** (text, optional): This field is currently optional.

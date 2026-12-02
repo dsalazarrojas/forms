@@ -44,7 +44,7 @@ To complete this form, simply fill out the required fields and provide as much d
 * **Screenshot Available** (`13`, `select_one`, required: false): If you have a screenshot of the issue, select:
 	+ Yes - Attached
 	+ Yes - Will Send
-	+ False
+	+ No
 * **Urgency** (`14`, `select_one`, required: true): Select the level of urgency for your inquiry:
 	+ Low
 	+ Medium

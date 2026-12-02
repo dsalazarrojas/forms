@@ -29,6 +29,6 @@ To complete this form, please go through each page and fill in the required fiel
 * **Project Status Update** (`project_status_update`): Enter the date and time of the last project status update.
 * **Project Risk Register** (`project_risk_register`): List potential risks and their mitigation strategies.
 * **Project Scope Change** (`project_scope_change`): Describe the process for managing changes to the project scope.
-* **Project Closure** (`project_closure`): Choose whether the project is closed or not among the options provided: True, False, or Unknown.
+* **Project Closure** (`project_closure`): Choose whether the project is closed or not among the options provided: Yes, No, or Unknown.
 * **Post-Implementation Review** (`post_implementation_review`): Describe the process for reviewing the project's outcome and lessons learned.
 * **Overall Satisfaction** (`overall_satisfaction`): Choose your overall satisfaction level with the project among the options provided: Very Satisfied, Satisfied, Neutral, Dissatisfied, or Very Dissatisfied.

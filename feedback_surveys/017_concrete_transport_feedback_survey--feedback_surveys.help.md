@@ -36,6 +36,6 @@ To provide a complete feedback, follow these steps:
 	+ Inaccurate
 * **Issues reported at delivery** (`issues_reported`, text, Optional): Describe any issues you encountered during the delivery.
 * **Follow up needed** (`follow_up_needed`, Select One, Optional): Determine if the vendor needs to follow up on any issues:
-	+ True
+	+ Yes
 	+ False
 * **Additional comments** (`additional_comments`, text, Optional): Provide any additional comments or suggestions.

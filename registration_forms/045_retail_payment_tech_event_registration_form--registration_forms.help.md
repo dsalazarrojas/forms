@@ -19,7 +19,7 @@ This form is used to register attendees for retail payment tech events. It helps
 	* Medium
 	* Large
 10. Select your **Vegetarian Meal Preference** (field **10**) from the available options:
-	* True
+	* Yes
 	* False
 
 ## Field-by-Field Explanation

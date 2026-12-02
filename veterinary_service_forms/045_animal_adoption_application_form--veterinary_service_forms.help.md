@@ -12,7 +12,7 @@ To complete this form, follow these steps:
 5. Briefly describe your **Experience with pets** in the text field.
 6. Indicate the **Home suitability for pets** by describing the type of living arrangement you have (Yard, Apartment, or Fenced area).
 7. If requested, provide **References** to support your application.
-8. Confirm that you **Agree to meet adoption requirements** by selecting "True" from the dropdown menu.
+8. Confirm that you **Agree to meet adoption requirements** by selecting Yes from the dropdown menu.
 
 ## Field-by-Field Explanation
 

@@ -55,16 +55,16 @@ To complete this form, please select the options that best describe your prefere
 	+ Not at all
 	+ None
 * **Would you like to see a phone case with custom design** (`would_you_like_to_see_a_phone_case_with_custom_design`, `select_multiple`): This question is designed to ask about your interest in custom designs for phone cases. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a phone case with custom color** (`would_you_like_to_see_a_phone_case_with_custom_color`, `select_multiple`): This question is designed to ask about your interest in custom colors for phone cases. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a phone case with custom pattern** (`would_you_like_to_see_a_phone_case_with_custom_pattern`, `select_multiple`): This question is designed to ask about your interest in custom patterns for phone cases. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a phone case with custom material** (`would_you_like_to_see_a_phone_case_with_custom_material`, `select_multiple`): This question is designed to ask about your interest in custom materials for phone cases. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **How much do you like it if your phone case has a custom pattern** (`how_much_do_you_like_it_if_your_phone_case_has_a_custom_pattern`, `select_multiple`): This question is designed to gauge your preference for a custom pattern on a phone case. Select all that apply:
 	+ A lot
@@ -72,22 +72,22 @@ To complete this form, please select the options that best describe your prefere
 	+ Not at all
 	+ None
 * **Would you like to see a customized phone case** (`would_you_like_to_see_a_customized_phone_case`, `select_multiple`): This question is designed to ask about your interest in customized phone cases. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a customized phone case with your name** (`would_you_like_to_see_a_customized_phone_case_with_your_name`, `select_multiple`): This question is designed to ask about your interest in customized phone cases with your name. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a customized phone case with your initials** (`would_you_like_to_see_a_customized_phone_case_with_your_initials`, `select_multiple`): This question is designed to ask about your interest in customized phone cases with your initials. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a customized phone case with your company name** (`would_you_like_to_see_a_customized_phone_case_with_your_company_name`, `select_multiple`): This question is designed to ask about your interest in customized phone cases with your company name. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a customized phone case with your business name** (`would_you_like_to_see_a_customized_phone_case_with_your_business_name`, `select_multiple`): This question is designed to ask about your interest in customized phone cases with your business name. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Would you like to see a customized phone case with your organization name** (`would_you_like_to_see_a_customized_phone_case_with_your_organization_name`, `select_multiple`): This question is designed to ask about your interest in customized phone cases with your organization name. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **How important is it to have a custom phone case** (`how_important_is_it_to_have_a_custom_phone_case`, `select_multiple`): This question is designed to gauge the importance of having a custom phone case. Select all that apply:
 	+ A lot
@@ -96,7 +96,7 @@ To complete this form, please select the options that best describe your prefere
 	+ None
 * **What would you pay for a customized phone case** (`what_would_you_pay_for_a_customized_phone_case`, `number`): This question is designed to ask about your willingness to pay for a custom phone case. Please enter a number.
 * **Would you order a customized phone case** (`would_you_order_a_customized_phone_case`, `select_multiple`): This question is designed to ask about your intention to order a custom phone case. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

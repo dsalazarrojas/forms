@@ -16,5 +16,5 @@ To complete this form, follow these steps:
 
 * **What do you like about the company?** (`employee_form_1`, text, required: false): This question is an open-ended question where you can write anything you like about the company.
 * **What do you dislike about the company?** (`employee_form_2`, text, required: false): This question is also an open-ended question where you can write anything you dislike about the company.
-* **Would you recommend the company to a friend or family member?** (`employee_form_3`, select_multiple, required: true): This question is multiple choice, where you can select one of the three options: 'True', 'False', or 'Maybe'.
+* **Would you recommend the company to a friend or family member?** (`employee_form_3`, select_multiple, required: true): This question is multiple choice, where you can select one of the three options: Yes, No, or 'Maybe'.
 * **Additional feedback** (`feedback`, note, required: false): This is an optional space for you to provide any additional feedback or comments about your experience with the company.

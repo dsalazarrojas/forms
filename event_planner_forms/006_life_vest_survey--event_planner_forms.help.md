@@ -27,7 +27,7 @@ To complete this form, please follow these steps:
 	+ Very Poor
 * **Why did you rate our life vest as you did?** (text): Provide a brief explanation for your rating. This will help us understand your experience and identify areas for improvement.
 * **Would you recommend our life vest to a friend or family member?** (select_one): Select one of the following options to indicate if you would recommend our life vest:
-	+ True
+	+ Yes
 	+ False
 * **If yes, why?** (text): Provide a brief explanation for your recommendation.
 * **Is there anything else you would like to tell us?** (note): This field is for any additional comments or remarks you have about our life vest.

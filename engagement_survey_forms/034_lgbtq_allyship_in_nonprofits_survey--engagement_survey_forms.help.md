@@ -13,7 +13,7 @@ This form is designed to help organizations assess their level of LGBTQ+ allyshi
 ## Field-by-Field Explanation
 
 * **lgbtq_inclusion** (`lgbtq_inclusion`, text, optional): This question asks about your organization's current level of LGBTQ+ inclusion. Please provide a brief description of your organization's policies and practices regarding LGBTQ+ inclusion.
-* **allyship_training** (`allyship_training`, select_one, optional): This question inquires about the level of allyship training provided to staff. Choose 'True' if your organization offers regular allyship training, 'False' if not, or 'Prefer not to say' if you're unsure.
+* **allyship_training** (`allyship_training`, select_one, optional): This question inquires about the level of allyship training provided to staff. Choose Yes if your organization offers regular allyship training, No if not, or 'Prefer not to say' if you're unsure.
 * **progress_tracking** (`progress_tracking`, date, optional): This question is about tracking progress in LGBTQ+ allyship. If your organization has a system to track progress, provide the date of the most recent update.
 * **barriers** (`barriers`, select_multiple, optional): Select all the barriers that your organization faces in promoting LGBTQ+ allyship. Examples include 'Communication barriers', 'Lack of training', and 'Fear of saying the wrong thing'.
 * **training_necessary** (`training_necessary`, select_multiple, optional): Identify which areas of training you believe are necessary to improve LGBTQ+ allyship. Choose from 'Communication skills', 'Understanding the LGBTQ+ community', 'Leadership and management', or 'Other'.

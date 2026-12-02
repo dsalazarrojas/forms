@@ -23,5 +23,5 @@ The CSA Order Form is designed for customers to place orders for Community Suppo
 *  **Preferred Pickup Location** (Required): Select from available locations, such as The Farm Stand or Downtown Farmers Market.
 *  **Preferred Payment Plan** (Required): Choose from available payment plans, such as Full Payment upfront or 50-50 Split.
 *  **Were you referred by a current member** (Optional): If yes, provide the name of the referring member.
-*  **Are you interested in volunteering at the farm** (Optional): Select 'True' if you're interested in volunteering, 'False' otherwise.
+*  **Are you interested in volunteering at the farm** (Optional): Select Yes if you're interested in volunteering, No otherwise.
 *  **Special Instructions or Dietary Preferences** (Optional): Enter any specific instructions or dietary preferences to help the farm staff tailor your order.

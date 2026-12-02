@@ -221,7 +221,7 @@ The Coaching Observation Form is designed to evaluate the performance of coaches
 	+ Hint: Does this require further action
 	+ Explanation: Indicate if additional action or follow-up is required.
 * **<type>** (select_one)
-* **Options:** 'True', 'False'
+* **Options:** Yes, No
 * **Required/Optional:** Required
 
 ### Follow-Up Date

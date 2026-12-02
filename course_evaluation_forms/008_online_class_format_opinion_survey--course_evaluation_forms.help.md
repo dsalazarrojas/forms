@@ -48,7 +48,7 @@ To complete this form, follow these steps:
 ### 8. **Instructor Support**
 	* **Instructor Support**:
 		+ Select the level of support you prefer from the instructor.
-		+ Options: True, False
+		+ Options: Yes, No
 
 ### 9. **Instructor Availability**
 	* **Instructor Availability**:

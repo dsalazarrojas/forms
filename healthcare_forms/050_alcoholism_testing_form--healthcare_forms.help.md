@@ -34,16 +34,16 @@ To complete this form, healthcare professionals should:
 	+ 3 - Weekly
 	+ 4 - Daily or almost daily
 * **Have you ever felt you ought to cut down on your drinking?**: Answer this question by selecting the option that best describes your attitude towards your drinking:
-	+ True
+	+ Yes
 	+ False
 * **Have people annoyed you by criticizing your drinking?**: Answer this question by selecting the option that best describes your experiences:
-	+ True
+	+ Yes
 	+ False
 * **Have you ever felt bad or guilty about your drinking?**: Answer this question by selecting the option that best describes your feelings:
-	+ True
+	+ Yes
 	+ False
 * **Have you ever had a drink first thing in the morning to steady your nerves or get rid of a hangover?**: Answer this question by selecting the option that best describes your behavior:
-	+ True
+	+ Yes
 	+ False
 * **Physical Signs of Chronic Alcohol Use**: Record any physical signs or symptoms of chronic alcohol use you have observed.
 * **Total Screening Score**: Enter the total score from the AUDIT questions.

@@ -22,7 +22,7 @@ This form consists of several sections, each with its own set of questions and i
 	+ Somewhat Clear
 	+ Unclear
 * **Item Difficulty Alignment** (select_one, required): Please rate whether the item difficulties are appropriate for the target level. Choose from the following options:
-	+ True
+	+ Yes
 	+ Somewhat
 	+ False
 * **Suggestions for Improvement** (text, optional): If you have any suggestions or recommendations for improving the exam, please enter them here. This is not required, but it will help us make the exam better.

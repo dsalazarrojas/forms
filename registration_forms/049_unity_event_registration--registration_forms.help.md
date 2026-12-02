@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **Session Interests** (`Session Interests`, select_multiple, required): Choose one or more from the list: Unity, Community, Leadership, Personal Growth, Self-Care, Social Change, Other (specify).
 * **Accessibility Needs** (`Accessibility Needs`, select_multiple, optional): If you have any mobility or other needs, choose one or more from the list: Wheel Chair Accessibility, Hearing Impairment, Visual Impairment, Other (specify).
 * **Phone Number** (`Phone Number`, text, optional): Enter your phone number if you wish to be contacted by phone.
-* **Attends Alone** (`Attends Alone`, select_one, optional): Choose from the options: True, False, With family, With friends, With a group.
+* **Attends Alone** (`Attends Alone`, select_one, optional): Choose from the options: Yes, No, With family, With friends, With a group.
 * **Arriving By** (`Arriving By`, select_one, optional): Choose from the options: Drive, Bike, Bus, Walk, Other (specify).
 * **Attends with** (`Attends with`, select_multiple, optional): Choose one or more from the options: Self, Friend, Partner, Other (specify).
 * **Session Attends Time** (`Session Attends Time`, select_one, optional): Choose from the options: Morning, Afternoon, Evening.

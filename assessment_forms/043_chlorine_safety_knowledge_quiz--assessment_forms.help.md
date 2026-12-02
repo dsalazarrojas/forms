@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **What is chlorine primarily used for in pool facilities?** (`question_1`, select_one, required: true): Select the correct answer.
 	+ Water disinfection
 * **Chlorine is a gas at room temperature** (`question_2`, select_one, required: true): Select the correct answer.
-	+ True
+	+ Yes
 * **What color gas does chlorine produce?** (`question_3`, select_one, required: true): Select the correct answer.
 	+ Yellow-green
 * **-- Safety Hazards --** (`safety_hazards`, note, required: false): This section provides information on safety hazards of chlorine exposure.

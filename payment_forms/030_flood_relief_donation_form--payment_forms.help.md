@@ -28,7 +28,7 @@ The Flood Relief Donation Form is used to collect donations for disaster relief 
 * **Frequency (donation_frequency_frequency)**: If you have chosen "Monthly" or "Quarterly", select the corresponding frequency.
 * **Payment Method (payment_method)**: Choose from the options "Online", "In-person", or "Other (Specify below)".
 * **Specify Other Payment Method (specify_other_payment_method)**: If you have chosen "Other (Specify below)", enter your payment method.
-* **Gift Option (gift_option)**: Choose "True" for a recurring gift or "False" for a one-time gift.
+* **Gift Option (gift_option)**: Choose Yes for a recurring gift or No for a one-time gift.
 * **Payment Information (payment_info)**: Enter any additional payment information.
 * **Gift Note (gift_note)**: Enter a note about your gift, if applicable.
 * **Donation Type (donation_type)**: Choose from the options "General", "Emergency", or "Both".

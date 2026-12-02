@@ -19,6 +19,6 @@ To complete this form, simply fill out the required and optional fields with you
 * **Customer Phone** (`customer_phone`, text, optional): Enter your customer phone number.
 * **Store Location** (`store_location`, select_multiple, optional): Select all applicable store locations (Location 1, Location 2, Location 3, Location 4).
 * **Note** (`note`, note, optional): Enter any additional notes about your reward.
-* **Submitted** (`submitted`, select_one, optional): Mark whether the form has been submitted (True, False).
+* **Submitted** (`submitted`, select_one, optional): Mark whether the form has been submitted (Yes, No).
 
 Note: This form is designed to collect information for reward tracking purposes, please ensure accuracy and completeness of your submission.

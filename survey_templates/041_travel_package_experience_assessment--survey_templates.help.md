@@ -27,8 +27,8 @@ To complete this form, follow the instructions below:
 * **Price** (12, text, required): Enter your experience with the price of the package.
 * **Satisfaction with the price** (13, select_multiple, required): Select all the options that apply to your level of satisfaction with the price: Very Satisfied, Somewhat Satisfied, Somewhat Dissatisfied, Very Dissatisfied, or Neutral.
 * **Comparability of prices** (14, text, required): Enter your experience with the price comparability of the package.
-* **What would make you book this package again?** (15, select_multiple, required): Select all the options that apply: True, Maybe, or False.
-* **Would you recommend this package?** (16, select_one, required): Select one of the available options: True, False, or Maybe.
+* **What would make you book this package again?** (15, select_multiple, required): Select all the options that apply: Yes, Maybe, or No.
+* **Would you recommend this package?** (16, select_one, required): Select one of the available options: Yes, No, or Maybe.
 * **Why would you or wouldn't recommend this package?** (17, text, required): Enter your reason for recommending or not recommending the package.
 * **What type of traveler are you?** (18, select_multiple, required): Select all the options that apply to your type of traveler: Adventure Traveler, Family Traveler, Food and Wine Traveler, Luxury Traveler, Budget Traveler, or Other.
 * **How often do you travel?** (19, select_multiple, required): Select all the options that apply to your travel frequency: Frequently, Occasionally, Rarely, or Never.

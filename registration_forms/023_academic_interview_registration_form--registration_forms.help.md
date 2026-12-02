@@ -25,5 +25,5 @@ To complete this form, follow these steps:
 	+ Options: In person, Virtual, Either
 * **Additional requirements** (`additional_requirements`, text, optional): Provide any accessibility needs or accommodations you require.
 * **Consent to record interview** (`consent_recording`, select_one, required): Indicate permission to record the interview.
-	+ Options: True, False
+	+ Options: Yes, No
 * **References** (`references`, text, optional): Provide references or links to your portfolio if applicable.

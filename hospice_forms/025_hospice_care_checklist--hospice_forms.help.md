@@ -69,7 +69,7 @@ This form is a comprehensive checklist for evaluating the care needs of a patien
 	+ Select 'Other (Please specify)' to describe a different level of medical supplies.
 * **Emergency Services** (Page 4)
 	+ Select one or more of the following:
-		- True
+		- Yes
 		- False
 		- Not Applicable
 		- Other (Please specify)
@@ -80,7 +80,7 @@ This form is a comprehensive checklist for evaluating the care needs of a patien
 	+ Select 'Other (Please specify)' to describe a different level of spiritual services.
 * **Counseling Services** (Page 5)
 	+ Select one or more of the following:
-		- True
+		- Yes
 		- False
 		- Not Applicable
 		- Other (Please specify)
@@ -96,7 +96,7 @@ This form is a comprehensive checklist for evaluating the care needs of a patien
 	+ Select 'Other (Please specify)' to describe a different level of financial assistance.
 * **Education Services** (Page 5)
 	+ Select one or more of the following:
-		- True
+		- Yes
 		- False
 		- Not Applicable
 		- Other (Please specify)
@@ -106,13 +106,13 @@ This form is a comprehensive checklist for evaluating the care needs of a patien
 	+ Select 'Not Applicable' if home care assistance is not relevant to the patient's care.
 * **Other Services** (Page 6)
 	+ Select one or more of the following:
-		- True
+		- Yes
 		- False
 		- Not Applicable
 		- Other (Please specify)
 * **Care Team** (Page 6)
 	+ Select one or more of the following:
-		- True
+		- Yes
 		- False
 		- Not Applicable
 		- Other (Please specify)

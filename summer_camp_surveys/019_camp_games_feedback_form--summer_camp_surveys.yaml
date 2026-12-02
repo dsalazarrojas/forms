@@ -44,9 +44,9 @@ inputSchema:
       hint: Was the game fair for all players
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Somewhat
-      - 'False'
+      - 'No'
       required: false
     - id: 6
       name: suggestions
@@ -86,7 +86,7 @@ inputSchema:
       hint: Indicate interest in replaying the game
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Maybe
-      - 'False'
+      - 'No'
       required: true

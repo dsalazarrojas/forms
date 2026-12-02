@@ -22,7 +22,7 @@ To complete this form, simply follow these steps:
 * **What would you like to see improved** (`summer_camp_feedback_form_for_parents_page_2`, text, required/optional): This question is asking for your thoughts on how the summer camp could be improved. Please share your ideas and suggestions for what you think would make the camp better for your child and other campers.
 
 ### Page 3: Would you recommend this camp to a friend?
-* **Would you recommend this camp to a friend?** (`summer_camp_feedback_form_for_parents_page_3`, select_one, required/optional): Please select "True" if you would recommend the summer camp to a friend, and "False" otherwise. This will help us understand how we're doing and help us make improvements.
+* **Would you recommend this camp to a friend?** (`summer_camp_feedback_form_for_parents_page_3`, select_one, required/optional): Please select Yes if you would recommend the summer camp to a friend, and No otherwise. This will help us understand how we're doing and help us make improvements.
 
 ### Page 4: What date did the camper attend summer camp?
 * **What date did the camper attend summer camp?** (`summer_camp_feedback_form_for_parents_page_4`, date, required/optional): Enter the date (MM/DD/YYYY) when your child attended summer camp. This will help us keep track of your child's attendance.

@@ -42,7 +42,7 @@ To complete this form, please follow the instructions below:
     *   Prefer Not to Say
 *   **If Yes, Please List Your Conditions** (`screen_conditions_list`, `text`, `optional`): If you have any health conditions, list them here.
 *   **Are You Immunocompromised?** (`screen_immunocompromised`, `select_one`, `required`): Select your immunocompromised status from the following options:
-    *   False
+    *   No
     *   True
     *   Unsure
     *   Prefer Not to Say
@@ -56,7 +56,7 @@ To complete this form, please follow the instructions below:
     *   Yes, currently ill
     *   Unsure
 *   **Have You Had COVID-19 Previously?** (`screen_had_covid`, `select_one`, `required`): Select your COVID-19 status from the following options:
-    *   True
+    *   Yes
     *   False
     *   Unsure
 *   **When Did You Have COVID-19?** (`screen_covid_date`, `date`, `optional`): If you have had COVID-19 previously, enter the date when you had it in the format MM-DD-YYYY.

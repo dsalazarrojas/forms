@@ -21,7 +21,7 @@ The Fitness Liability Waiver is a mandatory form that must be completed by indiv
 * **Medical Conditions** (`medical_conditions`, note, optional): List any medical conditions or allergies that may affect your participation in the fitness activity.
 * **Emergency Contact Number** (`emergency_contact_phone`, text, optional): Enter the phone number of your emergency contact.
 * **Emergency Contact Email** (`emergency_contact_email`, email, optional): Enter the email address of your emergency contact.
-* **Emergency Contact Permission** (`emergency_contact_permission`, select one, optional): Select "True" if you grant permission for your emergency contact to be notified in case of an emergency.
+* **Emergency Contact Permission** (`emergency_contact_permission`, select one, optional): Select Yes if you grant permission for your emergency contact to be notified in case of an emergency.
 * **Medical Procedure** (`medical_procedure`, text, optional): Specify the medical procedure you are undergoing or have undergone.
 * **Other Medical Procedure** (`medical_procedure_other`, text, optional): If you have undergone a medical procedure not listed above, describe it in this field.
 * **Other** (`medical_procedure_other`, text, optional): If you have any other medical information that is not covered above, provide details in this field.

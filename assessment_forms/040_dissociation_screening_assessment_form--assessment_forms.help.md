@@ -40,7 +40,7 @@ To complete this form, please follow these steps:
 * **Client_reported_experiences_18** (`23`, `text`, required: `false`): Please describe a situation where you felt disassociated from your sense of self.
 * **Notes** (`24`, `text`, required: `false`): Please provide any additional information or comments.
 * **Submission** (`25`, `select_multiple`, required: `false`): Please indicate the status of your submission.
-	+ True
+	+ Yes
 	+ False
 	+ Pending
 	+ Not Applicable

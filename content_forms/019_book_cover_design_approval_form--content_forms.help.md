@@ -36,7 +36,7 @@ The Book Cover Design Approval Form is used to gather feedback and approval from
 * **Revision Notes or Feedback** (`revision_notes`, `text`, `optional`): Provide specific feedback or revisions needed.
 * **Specific Changes Required** (`specific_changes`, `text`, `optional`): List any specific changes required.
 * **Deadline for Revisions** (`deadline_for_revisions`, `date`, `optional`): Enter the deadline for revisions, if applicable.
-* **Budget Approved** (`budget_approval`, `select_one`, `optional`): Indicate if the design is within budget (True, False, Not Applicable).
+* **Budget Approved** (`budget_approval`, `select_one`, `optional`): Indicate if the design is within budget (Yes, No, Not Applicable).
 * **Additional Comments** (`additional_comments`, `text`, `optional`): Provide any other feedback or notes.
 * **Reviewer Full Name** (`reviewer_name`, `text`, `required`): Enter your full name as the reviewer.
 * **Reviewer Signature** (`reviewer_signature`, `text`, `required`): Type your full name as a signature.

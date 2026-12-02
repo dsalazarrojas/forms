@@ -33,7 +33,7 @@ This Compensation Fairness Perception Survey is designed to gather anonymous ins
 	+ Diversity goals
 * **suggestions for improving fairness**: Provide brief and actionable suggestions for improving fairness in compensation. Please be specific and concrete.
 * **willing to participate in feedback discussion**: Select whether you are willing to discuss your feedback further with HR. Options are:
-	+ True
+	+ Yes
 	+ False
 * **submission date**: This field is automatically populated with the date and time of your submission. Please do not fill in this field.
 

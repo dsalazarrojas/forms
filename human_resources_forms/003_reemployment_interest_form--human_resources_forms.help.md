@@ -31,7 +31,7 @@ To complete this form, please follow these steps:
 	+ Customer Service
 	+ Sales
 * **Rehire Status** (`rehire_status`, `select_one`, optional): Indicate your rehire status:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Comments** (`comments`, `text`, optional): Optionally, enter any comments about your rehire status.

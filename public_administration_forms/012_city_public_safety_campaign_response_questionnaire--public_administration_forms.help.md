@@ -36,6 +36,6 @@ To complete this form, please follow these steps:
 * **Suggestions to improve campaign** (`campaign_improvement_suggestions`, text, Optional): Provide any suggestions you have for improving the campaign.
 * **Trust in public safety authorities** (`trust_in_authorities`, number, Optional): Rate your trust in public safety authorities, with 1 indicating low and 5 indicating high.
 * **Consent for follow-up** (`follow_up_consent`, select_one, Optional): Indicate if you consent to be contacted for follow-up purposes.
-	+ True
+	+ Yes
 	+ False
 * **Submission date** (`submission_date`, date, Required): Enter the current date for the submission.

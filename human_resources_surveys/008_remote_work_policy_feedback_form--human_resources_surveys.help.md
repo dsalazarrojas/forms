@@ -25,7 +25,7 @@ This form is designed to gather feedback from employees regarding their experien
 * **Feedback** (`Feedback`, text, optional): Please provide your feedback on the remote work policy.
 * **Manager** (`Manager`, text, optional): Please enter your manager's name.
 * **Department Head** (`Department Head`, select_one, optional): Please select if you have a department head:
-	+ True
+	+ Yes
 	+ False
 * **Department Head Name** (`Department Head Name`, text, optional): Please enter your department head's name.
 * **Manager Name** (`Manager Name`, text, optional): Please enter your manager's name.
@@ -43,16 +43,16 @@ This form is designed to gather feedback from employees regarding their experien
 * **Department Head Response** (`Department Head Response`, text, optional): Please enter any response from your department head.
 * **Manager Response** (`Manager Response`, text, optional): Please enter any response from your manager.
 * **Follow-up with Team Lead** (`Follow-up with Team Lead`, select_one, optional): Please select if you want to follow-up with your team lead:
-	+ True
+	+ Yes
 	+ False
 * **Follow-up with Department Head** (`Follow-up with Department Head`, select_one, optional): Please select if you want to follow-up with your department head:
-	+ True
+	+ Yes
 	+ False
 * **Follow-up with Manager** (`Follow-up with Manager`, select_one, optional): Please select if you want to follow-up with your manager:
-	+ True
+	+ Yes
 	+ False
 * **Submitted** (`Submitted`, select_one, optional): Please select if you have already submitted your feedback:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

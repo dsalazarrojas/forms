@@ -34,7 +34,7 @@ The COVID Phase 1A Authorization Form is designed to gather information from hea
 * **Known Allergies (`phase1a_allergies`, text, optional)**: Disclose any known allergies or vaccine allergies.
 * **Chronic Medical Conditions (`phase1a_chronic_conditions`, text, optional)**: Disclose any ongoing health conditions.
 * **Are You Immunocompromised (`phase1a_immunocompromised`, select_one, required)**: Answer:
-	+ False
+	+ No
 	+ True
 	+ Unsure
 * **Are You Pregnant or Nursing (`phase1a_pregnancy_nursing`, select_one, optional)**: Answer:
@@ -49,7 +49,7 @@ The COVID Phase 1A Authorization Form is designed to gather information from hea
 * **I Understand the COVID-19 Vaccine Information (`phase1a_understand_vaccine`, select_one, required)**: Select:
 	+ Yes, I understand
 	+ I have questions
-	+ False
+	+ No
 * **I Accept the Risks of Vaccination (`phase1a_accept_risks`, select_one, required)**: Select:
 	+ I accept the risks
 	+ I have concerns

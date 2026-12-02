@@ -38,7 +38,7 @@ To complete this form, simply follow the instructions below:
     Select one of the options to indicate whether the care team discussed side effects with you:
     *   Yes, definitely
     *   Yes, somewhat
-    *   False
+    *   No
 *   **How often was the pharmacy staff helpful when you needed drugs for your cancer?** (`pharmacy_service_quality`, select_one, required):
     Select one of the options to indicate how often the pharmacy staff was helpful:
     *   Never
@@ -51,7 +51,7 @@ To complete this form, simply follow the instructions below:
 
 *   **Did someone from the facility talk to you about how much your drug therapy would cost?** (`financial_counseling_access`, select_one, required):
     Select one of the options to indicate whether someone from the facility discussed cost with you:
-    *   True
+    *   Yes
     *   False
 *   **How often was the area where you received your drug therapy kept clean?** (`infusion_center_cleanliness`, select_one, required):
     Select one of the options to indicate how often the area was kept clean:
@@ -61,7 +61,7 @@ To complete this form, simply follow the instructions below:
     *   Always
 *   **Did anyone on your care team ask how your cancer was affecting your mood?** (`emotional_wellbeing_check`, select_one, not required):
     Select one of the options to indicate whether anyone on your care team discussed your emotional wellbeing:
-    *   True
+    *   Yes
     *   False
 *   **How much help did you get from your care team for symptoms like nausea or fatigue?** (`symptom_management_help`, select_one, required):
     Select one of the options to indicate how much help you received:
@@ -96,7 +96,7 @@ To complete this form, simply follow the instructions below:
     *   Excellent
 *   **May we use your feedback to improve our services anonymously?** (`anonymous_consent`, select_one, required):
     Select one of the options to indicate whether you consent to use your feedback for improvement:
-    *   True
+    *   Yes
     *   False
 
 ## Tips

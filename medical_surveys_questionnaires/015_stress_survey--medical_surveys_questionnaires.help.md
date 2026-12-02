@@ -25,16 +25,16 @@ This form is designed to help you assess your stress levels, symptoms, and copin
 * **What stress management techniques do you use?**: Select all that apply from Exercise, Music, Relaxation, and Mindfulness.
 * **What helps you relax?**: Select all that apply from Reading, Listening to music, Taking a walk, and Mindfulness meditation.
 * **How often do you take breaks?**: Select all that apply from Daily, 1-2 times a week, and Less often.
-* **Would you like help with stress remidiation?**: Select one option, either 'True' or 'False'.
+* **Would you like help with stress remidiation?**: Select one option, either Yes or No.
 * **How often do you practice mindfulness?**: Select all that apply from Every day, 1-2 times a week, and Less often.
 * **How often do you get enough sleep?**: Select all that apply from Every day, 1-2 times a week, and Less often.
 * **How often do you exercise?**: Select all that apply from Every day, 1-2 times a week, and Less often.
-* **Would you like help with stress remidiation 2?**: Select one option, either 'True' or 'False'.
-* **Do you want help with stress remidiation 3?**: Select one option, either 'True' or 'False'.
-* **Do you want help with stress remidiation 4?**: Select one option, either 'True' or 'False'.
-* **Do you want help with stress remidiation 5?**: Select one option, either 'True' or 'False'.
-* **Do you want help with stress remidiation 6?**: Select one option, either 'True' or 'False'.
-* **Do you want help with stress remidiation 7?**: Select one option, either 'True' or 'False'.
+* **Would you like help with stress remidiation 2?**: Select one option, either Yes or No.
+* **Do you want help with stress remidiation 3?**: Select one option, either Yes or No.
+* **Do you want help with stress remidiation 4?**: Select one option, either Yes or No.
+* **Do you want help with stress remidiation 5?**: Select one option, either Yes or No.
+* **Do you want help with stress remidiation 6?**: Select one option, either Yes or No.
+* **Do you want help with stress remidiation 7?**: Select one option, either Yes or No.
 * **How often do you take care of yourself?**: Select all that apply from Every day, 1-2 times a week, and Less often.
 * **How often do you exercise?**: Select all that apply from Every day, 1-2 times a week, and Less often.
 * **How often do you get enough sleep?**: Select all that apply from Every day, 1-2 times a week, and Less often.

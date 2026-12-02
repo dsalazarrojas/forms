@@ -31,6 +31,6 @@ To complete this form, follow these steps:
 	+ 5:00 PM - 8:00 PM
 	+ Flexible/Anytime
 * **Subscribe to updates** (Subscribe to updates, select_one, optional): Opt in to receive updates:
-	+ True
+	+ Yes
 	+ False
 * **Submission date** (Submission date, date, required): This field will be automatically populated with the date and time of submission.

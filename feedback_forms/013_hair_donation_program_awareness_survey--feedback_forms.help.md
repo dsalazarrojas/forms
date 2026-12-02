@@ -19,7 +19,7 @@ This form is intended to gather information about your knowledge and awareness o
 * **Name** (`name`, text, required): Your name, which we need to know who is providing the feedback.
 * **Contact Email** (`contact_email`, email, required): Your email address, which we can use to contact you if needed.
 * **Phone** (`phone`, text, optional): Your phone number, which we can use to contact you if needed.
-* **Awareness Program** (`awareness_program`, select_one, optional): If you are aware of our Hair Donation Program, please select "True". If not, please select "False".
+* **Awareness Program** (`awareness_program`, select_one, optional): If you are aware of our Hair Donation Program, please select Yes. If not, please select No.
 * **Awareness Program Name** (`awareness_program_name`, text, required): If you are aware of our program, please provide the name of the program.
 * **Awareness Program Length** (`awareness_program_length`, text, optional): The length of time you were aware of our program.
 * **Awareness Program Description** (`awareness_program_description`, text, optional): A brief description of our program.
@@ -27,12 +27,12 @@ This form is intended to gather information about your knowledge and awareness o
 * **Awareness Program Benefit Description** (`awareness_program_benefit_description`, text, optional): A brief description of the benefits of our program.
 * **Awareness Program Location** (`awareness_program_location`, text, optional): The location where you learned about our program.
 * **Awareness Program Website** (`awareness_program_website`, text, optional): The website of our program.
-* **Awareness Program Facebook** (`awareness_program_facebook`, select_one, optional): If our program has a Facebook presence, please select "True".
-* **Awareness Program Twitter** (`awareness_program_twitter`, select_one, optional): If our program has a Twitter presence, please select "True".
-* **Awareness Program Instagram** (`awareness_program_instagram`, select_one, optional): If our program has an Instagram presence, please select "True".
-* **Awareness Program YouTube** (`awareness_program_youtube`, select_one, optional): If our program has a YouTube presence, please select "True".
-* **Awareness Program Pinterest** (`awareness_program_pinterest`, select_one, optional): If our program has a Pinterest presence, please select "True".
-* **Awareness Program Other Social Media** (`awareness_program_other_social_media`, select_one, optional): If our program has other social media presence, please select "True".
+* **Awareness Program Facebook** (`awareness_program_facebook`, select_one, optional): If our program has a Facebook presence, please select Yes.
+* **Awareness Program Twitter** (`awareness_program_twitter`, select_one, optional): If our program has a Twitter presence, please select Yes.
+* **Awareness Program Instagram** (`awareness_program_instagram`, select_one, optional): If our program has an Instagram presence, please select Yes.
+* **Awareness Program YouTube** (`awareness_program_youtube`, select_one, optional): If our program has a YouTube presence, please select Yes.
+* **Awareness Program Pinterest** (`awareness_program_pinterest`, select_one, optional): If our program has a Pinterest presence, please select Yes.
+* **Awareness Program Other Social Media** (`awareness_program_other_social_media`, select_one, optional): If our program has other social media presence, please select Yes.
 * **Awareness Program Awareness Source** (`awareness_program_awareness_source`, text, optional): Where you learned about our program (e.g. friend, website, social media, etc.).
 * **Awareness Program Source Other** (`awareness_program_source_other`, text, optional): If you selected "Other" as the source, please provide the details.
 * **Awareness Program Source Description** (`awareness_program_source_description`, text, optional): A brief description of where you learned about our program.

@@ -30,5 +30,5 @@ To complete this form, follow these steps:
 	+ Medium
 	+ Slow
 * **Do you have difficulty reading due to eye sight**: If you experience any issues with reading due to eye sight, please answer this question truthfully:
-	+ True
+	+ Yes
 	+ False

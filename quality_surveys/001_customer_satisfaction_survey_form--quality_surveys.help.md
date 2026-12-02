@@ -25,7 +25,7 @@ This form is designed to collect data from customers on their overall satisfacti
 * **Question 5** (`question_5`, date, optional): Answer Question 5 with the date when you last used our service.
 * **Question 6** (`question_6`, email, optional): Enter your email address (if you want to be contacted about your feedback).
 * **Question 7** (`question_7`, select_one, optional): Answer Question 7:
-	+ True
+	+ Yes
 	+ False
 * **Question 8** (`question_8`, select_multiple, optional): Select all that apply for Question 8:
 	+ Very Satisfied

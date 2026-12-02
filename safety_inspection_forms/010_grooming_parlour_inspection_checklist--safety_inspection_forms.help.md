@@ -29,7 +29,7 @@ This form is used to inspect and evaluate the safety and hygiene standards of an
 * **Overall Assessment** (Page 8): This field is for providing time-based feedback on your overall assessment of the facility. Please enter the time spent observing and evaluating the facility.
 * **Comments** (Page 9): This field is for providing text-based feedback on any additional comments or issues that may impact the facility's safety and hygiene.
 * **Animal Welfare** (Page 10): Select one of the options to indicate your assessment of the animal welfare. Please choose the option that best describes your observation.
-	+ True
+	+ Yes
 	+ False
 * **Veterinary Care** (Page 11): Please provide text-based feedback on the veterinary care provided at the facility.
 * **Emergency Procedure** (Page 12): Please provide text-based feedback on the emergency procedures in place at the facility.
@@ -37,14 +37,14 @@ This form is used to inspect and evaluate the safety and hygiene standards of an
 * **Staff Vaccinations** (Page 14): Please provide text-based feedback on the staff's vaccinations.
 * **Animal Handling Area** (Page 15): This field is a note field where you can add any observations related to the animal handling area. Please provide a brief description of what you observed.
 * **Equipment Maintenance** (Page 16): Select all that apply for your assessment of the equipment maintenance. Please choose the options that best describe your observation.
-	+ True
+	+ Yes
 	+ False
 * **Waste Disposal** (Page 17): Select one of the options to indicate your assessment of the waste disposal. Please choose the option that best describes your observation.
 	+ Excellent
 	+ Good
 	+ Fair
 * **Cleanliness Hazardous Areas** (Page 18): Select one of the options to indicate your assessment of the cleanliness of hazardous areas. Please choose the option that best describes your observation.
-	+ True
+	+ Yes
 	+ False
 * **Animal Rest** (Page 19): This field is a note field where you can add any observations related to the animal rest area. Please provide a brief description of what you observed.
 * **Animal Shelter** (Page 20): This field is a note field where you can add any observations related to the animal shelter. Please provide a brief description of what you observed.
@@ -52,8 +52,8 @@ This form is used to inspect and evaluate the safety and hygiene standards of an
 * **Staff Awareness** (Page 22): Please provide text-based feedback on the staff's awareness of animal safety and welfare.
 * **Staff First Aids** (Page 23): Please provide text-based feedback on the staff's knowledge and use of first aid.
 * **Facility License Validity** (Page 24): Select one of the options to indicate your assessment of the facility's license validity. Please choose the option that best describes your observation.
-	+ True
+	+ Yes
 	+ False
 * **Facility Insurance** (Page 25): Select all that apply for your assessment of the facility's insurance status. Please choose the options that best describe your observation.
-	+ True
+	+ Yes
 	+ False

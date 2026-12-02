@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 8. Enter any additional comments about the sponsorship in the "Confirm Sponsor Comments" field.
 
 ## Field-by-Field Explanation
-* **Confirm Sponsor**: A dropdown menu to select whether the sponsor has agreed to sponsor the applicant. Options: "True" or "False".
+* **Confirm Sponsor**: A dropdown menu to select whether the sponsor has agreed to sponsor the applicant. Options: Yes or No.
 * **Sponsor Name**: The name of the sponsor.
 * **Sponsor Name 2**: A dropdown menu to select multiple names of the sponsor (if applicable).
 * **Sponsor Email**: The email address of the sponsor.

@@ -44,14 +44,14 @@ This form is designed to collect information from math educators about their edu
 * **M**athematics Philosophy Details: Please describe your philosophy of mathematics in a few sentences.
 ### mathematics_belief
 * **M**athematics Belief: Please select your belief:
-	+ True
+	+ Yes
 	+ False
 	+ Other
 ### mathematics_belief_details
 * **M**athematics Belief Details: Please describe your mathematics belief in a few sentences.
 ### mathematics_inference
 * **M**athematics Inference: Please select your inference:
-	+ True
+	+ Yes
 	+ False
 	+ Other
 ### mathematics_inference_details

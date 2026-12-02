@@ -23,7 +23,7 @@ To complete this form, simply follow these steps:
 * **Email** (`customer_email`, email, optional): Enter your email address for easy contact.
 * **Flight Date** (`flight_date`, date, optional): Choose a date for your flight.
 * **Flight Time** (`flight_time`, time, optional): Select a time for your flight.
-* **Confirmation** (`confirmation`, select_multiple, optional): Confirm your booking by selecting "True" or "False" accordingly.
+* **Confirmation** (`confirmation`, select_multiple, optional): Confirm your booking by selecting Yes or No accordingly.
 * **Customer Address** (`customer_address`, note, optional): Enter your address for any further communication.
 * **Customer ID** (`customer_id`, number, optional): Enter your unique customer ID (if applicable).
 * **Flight ID** (`flight_id`, number, optional): Enter your flight ID (if applicable).

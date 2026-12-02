@@ -28,8 +28,8 @@ inputSchema:
       hint: A recall plan is a procedure in place if contamination is found.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 4
       name: corrective_action
@@ -51,8 +51,8 @@ inputSchema:
       hint: Is a training program in place?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 7
       name: food_defense_plan
@@ -60,8 +60,8 @@ inputSchema:
       hint: Is a food defense plan in place?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
       name: corrective_action_plan
@@ -86,8 +86,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 11
       name: food_recalled_quantity
@@ -191,8 +191,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 21
       name: food_control_measures_2

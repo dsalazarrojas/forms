@@ -55,7 +55,7 @@ To complete this form, follow the instructions below:
 * **Eligibility Assessment** (`eligibility_assessment`, note, optional): This field will display the results of your assessment.
 * **Do you Have a Preference for Vaccine Type** (`preferred_vaccine_type`, select_one, optional): Select your vaccine preference.
 * **Do you Have Transportation to a Vaccination Site** (`transportation_barrier`, select_one, optional): Answer "Yes I have reliable transportation", "I can get a ride", "I need transportation assistance", or "I prefer home vaccination".
-* **Do you Need Childcare Assistance to Get Vaccinated** (`childcare_barrier`, select_one, optional): Answer "True" or "False" to this question.
+* **Do you Need Childcare Assistance to Get Vaccinated** (`childcare_barrier`, select_one, optional): Answer Yes or No to this question.
 * **Preferred Language** (`language_preference`, select_one, required): Select your preferred language.
 * **Additional Questions** (`additional_questions`, text, optional): If you have any questions or concerns, please provide them here.
 * **How Would you Like to be Contacted About Next Steps** (`contact_preference`, select_one, required): Select how you would like to be contacted.

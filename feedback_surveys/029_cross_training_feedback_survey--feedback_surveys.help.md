@@ -18,7 +18,7 @@ This form is designed to gather feedback on the cross-training sessions. Your in
 
 ### 2. Organization
 * **Organization** (`page_2`, `select_one`, required): Was the training well-organized and easy to follow?
-  * True
+  * Yes
   * False
 
 ### 3. Recommendation
@@ -44,7 +44,7 @@ This form is designed to gather feedback on the cross-training sessions. Your in
 
 ### 7. Questions
 * **Questions** (`page_7`, `select_multiple`, optional): Which of the following questions were not addressed during the training?
-  * True
+  * Yes
   * False
 
 ### 8. Quality

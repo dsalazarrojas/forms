@@ -90,8 +90,8 @@ inputSchema:
       hint: Major and Critical findings require CAPA.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: follow_up_date
@@ -113,8 +113,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: supervisor_notified
@@ -124,7 +124,7 @@ inputSchema:
       options:
       - Yes, during inspection
       - Yes, post-inspection
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: final_inspection_status

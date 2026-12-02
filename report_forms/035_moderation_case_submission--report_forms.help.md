@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 	+ Severe
 	+ Very Severe
 * **Follow Up** (`follow_up`, select_multiple, optional): Indicate if you would like to follow up on the case, with options:
-	+ True
+	+ Yes
 	+ False
 * **Email** (`email`, email, optional): Your email address for communication.
 * **Phone** (`phone`, text, optional): Your phone number for communication.

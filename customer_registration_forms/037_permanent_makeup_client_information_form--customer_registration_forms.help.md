@@ -57,4 +57,4 @@ To complete this form, please follow these steps:
 * **Doctor Phone** (`doctor_phone`, text, optional): Enter your doctor's phone number.
 * **Doctor Email** (`doctor_email`, text, optional): Enter your doctor's email.
 * **Permanent Masters** (`permanent_masters`, select_multiple, optional): Select any permanent makeup services you would like to receive.
-* **Consent** (`consent`, select_one, optional): Indicate your consent by selecting either "True" or "False".
+* **Consent** (`consent`, select_one, optional): Indicate your consent by selecting either Yes or No.

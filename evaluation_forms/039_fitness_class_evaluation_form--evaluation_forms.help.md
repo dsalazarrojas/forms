@@ -27,6 +27,6 @@ To complete this form, please follow these steps:
 * **time of participation**: Enter the time you participated in the class in the format HH:MM AM/PM.
 * **difficulty level**: Choose the difficulty level of the class from the options "Easy", "Medium", or "Hard".
 * **feedback**: Provide any feedback or comments about your experience in the class. This is an optional field, and you can enter as much or as little text as you like.
-* **would you attend again**: Indicate whether you would attend the class again, with options "True", "False", or "Maybe".
+* **would you attend again**: Indicate whether you would attend the class again, with options Yes, No, or "Maybe".
 * **email**: Enter your email address so that we can contact you if needed.
 * **phone**: Enter your phone number so that we can contact you if needed.

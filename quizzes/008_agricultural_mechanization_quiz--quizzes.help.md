@@ -40,6 +40,6 @@ This quiz is designed to evaluate your knowledge and experience in agricultural 
 	+ Mix fuels
 * **Estimated score** (`score_estimate`, number, Optional): Estimate your score out of 10, based on your answers.
 * **Interest in further training** (`training_interest`, select_one, Optional): Indicate your interest in further training on mechanization.
-	+ True
+	+ Yes
 	+ False
 	+ Maybe

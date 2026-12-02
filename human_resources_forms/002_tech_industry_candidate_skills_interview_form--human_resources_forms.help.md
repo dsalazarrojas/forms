@@ -21,8 +21,8 @@ To complete this form, please follow these steps:
 * **Last Name** (`2`, `text`, required): Please enter your last name as it is spelled on your identification documents.
 * **Skills** (`3`, `select_multiple`, optional): Select all the skills you possess from the given options. Some examples of skills that we are looking for include Programming, Soft Skills, etc.
 * **Experience** (`4`, `note`, optional): Provide a brief description of your work experience.
-* **Bachelor Degree** (`5`, `select_one`, optional): Indicate whether you have completed a Bachelor Degree. Select 'True' if you have, and 'False' if you have not.
-* **Masters Degree** (`6`, `select_one`, optional): Indicate whether you have completed a Masters Degree. Select 'True' if you have, and 'False' if you have not.
+* **Bachelor Degree** (`5`, `select_one`, optional): Indicate whether you have completed a Bachelor Degree. Select Yes if you have, and No if you have not.
+* **Masters Degree** (`6`, `select_one`, optional): Indicate whether you have completed a Masters Degree. Select Yes if you have, and No if you have not.
 * **Phone Number** (`7`, `text`, required): Please enter your valid phone number that we can use to contact you.
 * **Email** (`8`, `text`, required): Please enter your valid email address that we can use to contact you.
 * **Address** (`9`, `text`, optional): You can provide your address if you want, but it is not required.

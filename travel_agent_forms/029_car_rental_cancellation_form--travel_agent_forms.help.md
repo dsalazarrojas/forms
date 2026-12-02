@@ -94,7 +94,7 @@ This form is for customers to cancel their car rental reservations. Please provi
 		+ Not applicable
 * **Refund Requested** (`Refund Requested`, select_one, required):
 	+ Select if you are requesting a refund:
-		+ True
+		+ Yes
 		+ False
 		+ Unsure
 * **Refund Amount Expected** (`Refund Amount Expected`, number, not required):

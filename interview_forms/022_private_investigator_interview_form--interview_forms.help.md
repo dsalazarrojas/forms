@@ -36,7 +36,7 @@ To complete this form accurately and efficiently, follow these steps:
 	+ Digital Forensics
 * **Investigative Agency** (investigative_agency, text, optional): If applicable, enter the agency you represent or work with.
 * **Private Investigator** (private_investigator, select_one, required): Confirm whether you are a private investigator:
-	+ True
+	+ Yes
 	+ False
 * **Agency** (agency, text, optional): If applicable, enter the agency you represent or work with.
 * **Services** (services, text, optional): Briefly describe any additional services you offer.

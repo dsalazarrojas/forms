@@ -27,5 +27,5 @@ To complete this form, simply follow these steps:
 * **Contact Information** (`contact_info`, `email`, not required): If you'd like to receive follow-up messages, please enter your email address.
 * **Additional Comments** (`additional_comments`, `text`, not required): If you have any additional thoughts or comments, please share them here.
 * **Would you like to receive follow up messages about future workshops?** (`follow_up`, `select_one`, required): Choose one of the options provided:
-	+ True
+	+ Yes
 	+ False

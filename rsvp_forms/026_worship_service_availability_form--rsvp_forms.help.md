@@ -23,5 +23,5 @@ To complete this form, follow these steps:
 * **Available Start Time** (`available_start_time`, time, optional): Enter your available start time, if applicable.
 * **Available End Time** (`available_end_time`, time, optional): Enter your available end time, if applicable.
 * **Notes** (`notes`, note, optional): Add any additional comments or notes you'd like to share with the service team.
-* **RSVP** (`rsvp`, select_one, optional): Indicate whether you are available to serve ("True") or not ("False").
+* **RSVP** (`rsvp`, select_one, optional): Indicate whether you are available to serve (Yes) or not (No).
 * **Message** (`message`, text, optional): Add any additional comments or notes you'd like to share with the service team.

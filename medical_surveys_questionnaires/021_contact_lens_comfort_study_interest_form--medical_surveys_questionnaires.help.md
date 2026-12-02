@@ -117,13 +117,13 @@ The Contact Lens Comfort Study Interest Form is designed to gather information f
 	+ Yes - Severe
 	+ Yes - Moderate
 	+ Yes - Mild
-	+ False
+	+ No
 * Required: Yes
 
 ### 17. Are You Taking Any Eye Medications
 
 * **Are You Taking Any Eye Medications**: Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * Required: Yes
 

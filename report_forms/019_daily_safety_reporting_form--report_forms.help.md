@@ -26,8 +26,8 @@ To complete this form, follow these steps:
 *   **Incident Severity** (`incident_severity`, select_one, optional): Choose the severity of the incident (Low, Medium, High).
 *   **Incident Criticality** (`incident_criticality`, select_one, optional): Choose the criticality of the incident (Low, Medium, High).
 *   **Incident Investigation Status** (`incident_investigation_status`, select_one, optional): Choose the status of the investigation (Underway, Completed, Not Underway).
-*   **Incident Cause Verified** (`incident_cause_verified`, select_one, optional): Choose whether the incident cause has been verified (True, False).
-*   **Incident Action Planned** (`incident_action_planned`, select_one, optional): Choose whether a corrective action has been planned (True, False).
+*   **Incident Cause Verified** (`incident_cause_verified`, select_one, optional): Choose whether the incident cause has been verified (Yes, No).
+*   **Incident Action Planned** (`incident_action_planned`, select_one, optional): Choose whether a corrective action has been planned (Yes, No).
 *   **Incident Review Status** (`incident_review_status`, select_one, optional): Choose the review status (Reviewed, Not Reviewed).
 *   **Incident Status Updated By** (`incident_status_updated_by`, text, optional): Specify who updated the incident status.
 *   **Incident Corrective Action Implementation Status** (`incident_corrective_action_implementation_status`, select_one, optional): Choose the implementation status (Implemented, Not Implemented).

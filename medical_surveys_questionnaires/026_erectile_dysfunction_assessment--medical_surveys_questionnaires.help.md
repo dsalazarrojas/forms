@@ -50,7 +50,7 @@ Please state your treatment goals, such as improving erectile function or addres
 ### Follow-up Plan
 **Follow-up Plan** (8, select_multiple, required)
 Please select whether you are interested in a follow-up plan:
-	* True
+	* Yes
 	* False
 
 ### Notes
@@ -60,7 +60,7 @@ Please provide any additional information or comments.
 ### Follow-up Plan 2
 **Follow-up Plan 2** (10, select_multiple, required)
 Please select whether you are interested in a follow-up plan:
-	* True
+	* Yes
 	* False
 
 ### Medications 1
@@ -73,7 +73,7 @@ Please select any medications you are currently taking:
 ### Follow-up Plan 3
 **Follow-up Plan 3** (12, select_multiple, required)
 Please select whether you are interested in a follow-up plan:
-	* True
+	* Yes
 	* False
 
 ### Medications 2
@@ -86,7 +86,7 @@ Please select any medications you are currently taking:
 ### Follow-up Plan 4
 **Follow-up Plan 4** (14, select_multiple, required)
 Please select whether you are interested in a follow-up plan:
-	* True
+	* Yes
 	* False
 
 ### Medications 3
@@ -99,11 +99,11 @@ Please select any medications you are currently taking:
 ### Follow-up Plan 5
 **Follow-up Plan 5** (16, select_multiple, required)
 Please select whether you are interested in a follow-up plan:
-	* True
+	* Yes
 	* False
 
 ### Follow-up Plan 6
 **Follow-up Plan 6** (17, select_multiple, required)
 Please select whether you are interested in a follow-up plan:
-	* True
+	* Yes
 	* False

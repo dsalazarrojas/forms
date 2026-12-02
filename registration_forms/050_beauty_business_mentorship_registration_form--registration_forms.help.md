@@ -74,7 +74,7 @@ This form is used to register for a mentorship program for businesses in the bea
 	+ 12 Months
 	+ Ongoing
 * **Are You Ready to Invest in Mentorship** (17, select_one, required): Choose if you are budget ready for mentorship:
-	+ True
+	+ Yes
 	+ False
 	+ Need More Information
 * **How Did You Hear About This Program** (18, select_one, optional): Choose how you heard about the mentorship program:

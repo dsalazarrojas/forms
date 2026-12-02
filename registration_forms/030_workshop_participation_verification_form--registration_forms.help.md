@@ -31,7 +31,7 @@ This form has multiple fields that are meant to capture various aspects of the p
 * **participant survey date**: The date the participant took the survey. This field is a date input field that is not required.
 * **participant survey time**: The time the participant took the survey. This field is a time input field that is not required.
 * **participant survey location**: A multiple selection menu for where the participant took the survey. The options are On-site, Off-site, and Other.
-* **participant survey additional comments**: A multiple selection menu for any additional comments the participant wants to add. The options are True and False.
+* **participant survey additional comments**: A multiple selection menu for any additional comments the participant wants to add. The options are Yes and No.
 
 </Thinking>
 

@@ -31,7 +31,7 @@ To complete this form, follow the steps below:
 	+ Required: yes
 * **Issue resolved**: Indicate whether the issue you reported was resolved.
 	+ Type: select_one
-	+ Options: True, Partially, False
+	+ Options: Yes, Partially, No
 	+ Required: yes
 * **Value for money**: Rate your satisfaction with the pricing of the service.
 	+ Type: select_one
@@ -39,12 +39,12 @@ To complete this form, follow the steps below:
 	+ Required: no
 * **Would you recommend us**: Choose how likely you are to recommend our service to others.
 	+ Type: select_one
-	+ Options: True, False, Maybe
+	+ Options: Yes, No, Maybe
 	+ Required: no
 * **Suggestions for improvement**: If you have any ideas on how we can improve our service, type them in this box.
 	+ Type: text
 	+ Required: no
 * **Follow-up requested**: Let us know if you would like a follow-up from our team.
 	+ Type: select_one
-	+ Options: True, False
+	+ Options: Yes, No
 	+ Required: no

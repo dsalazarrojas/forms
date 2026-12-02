@@ -34,7 +34,7 @@ To complete this form, follow these steps:
   + Other
 
 * **Risk Free** (`risk_free`, `select_multiple`, required: false): Select one or more of the following risk-free options:
-  + False
+  + No
   + True
 
 * **Investment Objects** (`investment_objects`, `select_multiple`, required: false): Select one or more of the following investment objects:

@@ -29,7 +29,7 @@ To complete this form, follow these steps:
     *   Parking lot
     *   Sidewalk and Driveway
 12.  Select if **Snow Clearing is Required**:
-    *   True
+    *   Yes
     *   False
 
 ## Field-by-Field Explanation

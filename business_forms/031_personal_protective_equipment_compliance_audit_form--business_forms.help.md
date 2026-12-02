@@ -17,11 +17,11 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 * **Type of PPE** (id: 2, select_one, required): This field asks you to select the type of personal protective equipment being used. Choose from options such as Hard hat, Safety glasses, Earplugs, and Other.
-* **Safety Helmet** (id: 3, select_multiple, required): In this field, indicate whether a safety helmet is being used. Choose from options True, False, and Other.
+* **Safety Helmet** (id: 3, select_multiple, required): In this field, indicate whether a safety helmet is being used. Choose from options Yes, No, and Other.
 * **Safety Shoes** (id: 4, text, optional): This field is optional and allows you to enter any additional information about safety shoes, such as the number of pairs used or any other details.
 * **Safety Gloves** (id: 5, number, optional): If applicable, enter the number of pairs of safety gloves used.
-* **Safety Goggles** (id: 6, select_multiple, required): In this field, indicate whether safety goggles or monitors are being used. Choose from options True, False, and Other.
-* **Safety Monitor** (id: 7, select_multiple, required): This field is similar to the Safety Goggles field, indicating whether a safety monitor is being used. Choose from options True, False, and Other.
+* **Safety Goggles** (id: 6, select_multiple, required): In this field, indicate whether safety goggles or monitors are being used. Choose from options Yes, No, and Other.
+* **Safety Monitor** (id: 7, select_multiple, required): This field is similar to the Safety Goggles field, indicating whether a safety monitor is being used. Choose from options Yes, No, and Other.
 * **Safety Lemon** (id: 8, time, optional): This field is optional and allows you to enter the time of the last PPE inspection. Please note that this field does not seem to be correctly defined in the form YAML and might not function as expected.
 * **Safety Lemon 2** (id: 9, date, optional): This field is also optional and allows you to enter the date of the last PPE inspection. Please note that this field also does not seem to be correctly defined in the form YAML and might not function as expected.
 * **Safety Lemon 1 and 2** fields are not relevant to this form and might be considered errors.

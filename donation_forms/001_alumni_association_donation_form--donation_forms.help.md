@@ -31,6 +31,6 @@ To complete this form, follow the steps below:
 * **Donation Frequency**: <donation_frequency> is the space to select your donation frequency.
 	+ This is a required field with options One-time, Monthly, Quarterly, and Annually.
 * **Would you like this donation to be anonymous?**: <anonymous_donation> is the space to decide if you want your donation to be anonymous.
-	+ This is a required field with options True and False.
+	+ This is a required field with options Yes and No.
 * **Additional Comments**: <additional_comments> is the space for any specific instructions or comments regarding your gift.
 	+ This field is optional.

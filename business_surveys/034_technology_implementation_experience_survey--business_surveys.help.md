@@ -42,7 +42,7 @@ This survey is designed to gather information about your experiences with implem
 * **Number of team members involved**: Enter the number of team members involved in the implementation process.
 * **How long did it take to implement**: Enter the duration of the implementation process.
 * **Do you plan to use the same technology again**: Select one of the options to indicate your plan:
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Any other comments**: Provide any additional comments or insights about the implementation process.

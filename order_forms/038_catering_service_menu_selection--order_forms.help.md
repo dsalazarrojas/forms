@@ -38,7 +38,7 @@ To complete this form, follow these steps:
 * **Vegan Meals Needed** (Number, Optional): Enter the number of vegan meals required.
 * **Gluten-Free Meals Needed** (Number, Optional): Enter the number of gluten-free meals required.
 * **Kids Menu Needed** (Number, Optional): Enter the number of children's menu options needed.
-* **Tasting Session Requested** (Select One, Optional): If you want to have a tasting session, choose 'True'.
+* **Tasting Session Requested** (Select One, Optional): If you want to have a tasting session, choose Yes.
 * **Special Requests** (Text, Optional): If you have any special requests or requirements, enter them here.
 * **Additional Comments** (Text, Optional): Enter any additional comments or information about your event.
 

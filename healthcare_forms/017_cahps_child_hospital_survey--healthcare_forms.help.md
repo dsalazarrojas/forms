@@ -27,15 +27,15 @@ To complete the form, follow these steps:
 * **Did the hospital staff do everything they could to help your child feel comfortable?** (ID: 6, Required): Answer whether the hospital staff made efforts to ensure your child's comfort. Choose from:
 	+ Yes, definitely
 	+ Yes, somewhat
-	+ False
+	+ No
 * **Were you involved as much as you wanted in decisions about your child's care?** (ID: 7, Required): Answer how much you were involved in decisions about your child's care. Choose from:
 	+ Yes, definitely
 	+ Yes, somewhat
-	+ False
+	+ No
 * **Before giving your child a new medicine, did staff tell you what it was for and its side effects?** (ID: 8, Required): Answer how often the hospital staff informed you about new medicines. Choose from:
 	+ Yes, definitely
 	+ Yes, somewhat
-	+ False
+	+ No
 * **How often was the area around your child's room quiet at night?** (ID: 9, Required): Answer how quiet the area around your child's room was at night. Choose from:
 	+ Never
 	+ Sometimes
@@ -47,7 +47,7 @@ To complete the form, follow these steps:
 	+ Usually
 	+ Always
 * **Did you get information in writing about what health problems to look for after your child left the hospital?** (ID: 11, Required): Answer whether you received written information about potential health problems to watch for after discharge. Choose from:
-	+ True
+	+ Yes
 	+ False
 * **Overall rating of this hospital for your child's care** (ID: 12, Required): Rate the hospital's care for your child on a scale of 0 to 10, with 0 being the worst and 10 being the best.
 * **Would you recommend this hospital to friends and family?** (ID: 13, Required): Answer whether you would recommend the hospital to others. Choose from:

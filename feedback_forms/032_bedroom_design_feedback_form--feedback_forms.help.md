@@ -34,7 +34,7 @@ To complete this form, follow these steps:
 * **What specific element would you like to change or remove?** (`element_to_change`, text, required): Specify which element of the design you would like to change or remove.
 * **Are there any new requirements or items to be added?** (`additional_requirements`, text, optional): If you have any new requirements or items to be added to the design, please specify them here.
 * **Does the current design feel aligned with your budget?** (`budget_alignment`, select_one, required): Select one of the following options:
-	+ True
+	+ Yes
 	+ Mostly
 	+ Needs adjustment
 	+ Unsure

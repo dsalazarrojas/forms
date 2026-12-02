@@ -33,12 +33,12 @@ To complete this form, simply follow these steps:
 
 ### Guardian Consent
 • **Guardian Consent**: Select the guardian's level of consent for the participant's involvement in the performance. Options are:
-	+ 'True'
+	+ Yes
 	+ 'False'
 
 ### Participant Consent
 • **Participant Consent**: Select the participant's level of consent for their involvement in the performance. Options are:
-	+ 'True'
+	+ Yes
 	+ 'False'
 
 ### Performance Details

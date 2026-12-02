@@ -23,7 +23,7 @@ This is the main title of the form, indicating its purpose and scope.
 
 ### 3. Consent
 
-* **Consent (consent)** (`select_one`, Optional): Please indicate whether you give consent for your child's participation. Options: "True" or "False". Please note that this field is optional, but it's essential to answer it to provide consent.
+* **Consent (consent)** (`select_one`, Optional): Please indicate whether you give consent for your child's participation. Options: Yes or No. Please note that this field is optional, but it's essential to answer it to provide consent.
 
 ### 4. Parent Contact Information
 

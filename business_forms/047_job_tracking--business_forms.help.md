@@ -12,9 +12,9 @@ To complete the Job Tracking form, follow these steps:
 
 ## Field-by-Field Explanation
 
-* **Job Date** (`Job Date`, `date`, required/optional: False): Enter the date the job started.
-* **Job Status** (`Job Status`, `select_one`, required/optional: False): Select the job status using the provided options: Active or Inactive.
-* **Job Start Time** (`Job Start Time`, `time`, required/optional: False): Enter the time the job started.
+* **Job Date** (`Job Date`, `date`, required/optional: No): Enter the date the job started.
+* **Job Status** (`Job Status`, `select_one`, required/optional: No): Select the job status using the provided options: Active or Inactive.
+* **Job Start Time** (`Job Start Time`, `time`, required/optional: No): Enter the time the job started.
 
 ## Tips
 * Ensure to enter accurate job dates and times to maintain precise record-keeping.

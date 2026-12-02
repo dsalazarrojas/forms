@@ -29,10 +29,10 @@ To complete this form, please follow these steps:
 * **Preferred Vaccination Location Type** (`preferred_facility_type`, select_one, optional): Select your preferred vaccination location type (Medical clinic, Hospital, Pharmacy, Community center, Mobile clinic, or No preference).
 * **Are You Available on Weekdays** (`available_weekdays`, select_one, required): Indicate your availability for weekday appointments (Monday through Friday availability).
 * **Are You Available on Weekends** (`available_weekends`, select_one, required): Indicate your availability for weekend appointments (Saturday and Sunday availability).
-* **Do You Have Any Health Conditions That May Affect Vaccination** (`health_conditions`, select_one, optional): Check if you have any health conditions that may affect vaccination (True, False, or Prefer not to say).
+* **Do You Have Any Health Conditions That May Affect Vaccination** (`health_conditions`, select_one, optional): Check if you have any health conditions that may affect vaccination (Yes, No, or Prefer not to say).
 * **If Yes, Please Describe Your Conditions** (`conditions_details`, text, optional): Provide details about your health conditions.
 * **Do You Have Allergies to Vaccine Components** (`allergies_notification`, select_one, required): Indicate if you have allergies to vaccine components (No allergies, Have allergies, or Unsure).
-* **Have You Had COVID-19 Previously** (`previous_covid_notification`, select_one, optional): Check if you have had COVID-19 previously (True, False, or Unsure).
+* **Have You Had COVID-19 Previously** (`previous_covid_notification`, select_one, optional): Check if you have had COVID-19 previously (Yes, No, or Unsure).
 * **Do You Have Vulnerable Household Members** (`household_members_at_risk`, select_one, optional): Check if you have vulnerable household members (True or False).
 * **I Agree to Receive Notifications** (`privacy_consent`, select_one, required): Check if you agree to receive notifications (I agree or I do not agree).
 * **I Confirm My Contact Information is Accurate** (`contact_verification`, select_one, required): Confirm that your contact information is accurate (Confirmed accurate or Needs updating).

@@ -21,7 +21,7 @@ The Mental Health Workshop Attendance Form is used to register participants for 
 * **Workshop Location**: A text field for the workshop location. This is a required field.
 * **Event ID**: A number field for the workshop event ID. This is an optional field.
 * **Assigned Tool**: A select one menu for the assigned tool. Options include "chatjimmy", "chatjimmy 2", and "chatjimmy 3". This is an optional field.
-* **Participant Survey**: A select multiple menu for the participant's survey status. Options include "True", "False", and "unsure". This is an optional field.
+* **Participant Survey**: A select multiple menu for the participant's survey status. Options include Yes, No, and "unsure". This is an optional field.
 * **Workshop Length**: A number field for the workshop length. This is a required field.
 * **Participant Status**: A select one menu for the participant's status. Options include "present", "absent", and "declined". This is an optional field.
 * **Participant Status Note**: A note field for the participant's status note. This is an optional field.

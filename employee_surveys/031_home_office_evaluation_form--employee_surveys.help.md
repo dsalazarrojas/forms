@@ -30,7 +30,7 @@ This form is designed to help us understand and improve your work-from-home expe
 	+ Scale from 1-5.
 * **Feedback on Work from Home**: This field is for providing specific feedback about your experience working from home.
 * **Evaluation Type**: This question asks you to confirm whether you have been evaluated in the past.
-	+ Select one of the options: True, False.
+	+ Select one of the options: Yes, No.
 * **Work from Home Location**: This field is for providing information about your work-from-home location.
 * **Time of Day**: This question asks you to confirm whether you work from home during regular working hours.
 	+ Select one of the options: Yes, No.

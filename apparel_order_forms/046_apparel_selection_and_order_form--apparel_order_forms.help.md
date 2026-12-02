@@ -35,7 +35,7 @@ To complete this form, follow these steps:
 	* Credit Card
 	* PayPal
 	* Buy Now Pay Later
-11. **Is this a gift?** (`gift_option`, select_one, **optional**): If this is a gift, select "True" and we'll include a gift receipt with your order. If not, select "False".
+11. **Is this a gift?** (`gift_option`, select_one, **optional**): If this is a gift, select Yes and we'll include a gift receipt with your order. If not, select No.
 
 ## Tips
 * Please ensure you select the correct collection and item to avoid any errors in processing your order.

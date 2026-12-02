@@ -27,9 +27,9 @@ To complete this form, follow these steps:
 	+ Shot
 	+ Can
 	+ Bottle
-* **Do you usually drink to binge?** (`binge_drinking`, Select One, optional): Please select "True" or "False" to indicate whether you usually drink to binge.
-* **Do you usually drink to get drunk?** (`drink_drinking`, Select One, optional): Please select "True" or "False" to indicate whether you usually drink to get drunk.
-* **Do people pressure you to drink?** (`social_pressures`, Select One, optional): Please select "True" or "False" to indicate whether people pressure you to drink.
+* **Do you usually drink to binge?** (`binge_drinking`, Select One, optional): Please select Yes or No to indicate whether you usually drink to binge.
+* **Do you usually drink to get drunk?** (`drink_drinking`, Select One, optional): Please select Yes or No to indicate whether you usually drink to get drunk.
+* **Do people pressure you to drink?** (`social_pressures`, Select One, optional): Please select Yes or No to indicate whether people pressure you to drink.
 * **How often do you consume alcohol? (Duplicate)** (`drinking_frequency`, Select Multiple, optional): Please select all that apply to indicate how often you consume alcohol:
 	+ Daily
 	+ Weekly
@@ -39,7 +39,7 @@ To complete this form, follow these steps:
 	+ Bar or Club
 	+ Restaurant
 	+ Other
-* **Do you usually drink alone?** (`drink_alone`, Select One, optional): Please select "True" or "False" to indicate whether you usually drink alone.
+* **Do you usually drink alone?** (`drink_alone`, Select One, optional): Please select Yes or No to indicate whether you usually drink alone.
 * **How many friends do you usually drink with?** (`drinking_friends`, Select Multiple, optional): Please select one or more of the following options to indicate how many friends you usually drink with:
 	+ 1
 	+ 2-3

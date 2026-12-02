@@ -26,7 +26,7 @@ To fill out this form, follow these steps:
 * **Priority** (`priority`, select_one, not required): Select the priority level of the task.
 	+ Options: "low", "medium", "high"
 * **Is Completed** (`completed`, select_one, not required): Indicate whether the task is completed or not.
-	+ Options: "False", "True"
+	+ Options: No, Yes
 
 ## Tips
 * Make sure to fill out as much information as necessary for each field.

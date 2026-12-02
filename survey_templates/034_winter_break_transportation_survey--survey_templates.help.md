@@ -71,7 +71,7 @@ The "Winter Break Transportation Survey" is a form designed to gather informatio
 	+ Purpose: To determine your location.
 * **Parking information**: If you plan to park, please indicate here. (If not applicable, please select "Not Applicable")
 	+ Type: Select Multiple
-	+ Options: True, False, Not Applicable
+	+ Options: Yes, No, Not Applicable
 	+ Purpose: To determine if you will be parking.
 * **Parking lot**: If applicable, provide more details about the parking lot.
 	+ Type: Text

@@ -16,7 +16,7 @@ This form should only be completed by the patient themselves, and the informatio
 	* How often do you have trouble focusing on tasks or activities? Select one of the frequency options: Never, Rarely, Sometimes, Often, Very often.
 	* Do you experience restlessness or fidgeting? Select one of the frequency options: Never, Rarely, Sometimes, Often, Very often.
 	* Rate your level of impulsive behavior on a scale of 1-10.
-	* Did these symptoms begin before age 12? Select one of the options: True, False, Uncertain.
+	* Did these symptoms begin before age 12? Select one of the options: Yes, No, Uncertain.
 	* How much do these symptoms interfere with your daily life? Select one of the options: Not at all, Slightly, Moderately, Significantly, Extremely.
 10. If you are currently taking any medications, list them in the `Current medications` field.
 11. If you have been previously diagnosed with any mental health conditions, select all that apply in the `Previous diagnosis` field.
@@ -37,7 +37,7 @@ This form should only be completed by the patient themselves, and the informatio
 	+ **How often do you have trouble focusing on tasks or activities?**: Select one of the frequency options: Never, Rarely, Sometimes, Often, Very often.
 	+ **Do you experience restlessness or fidgeting?**: Select one of the frequency options: Never, Rarely, Sometimes, Often, Very often.
 	+ **Rate your level of impulsive behavior**: Rate your level of impulsive behavior on a scale of 1-10.
-	+ **Did these symptoms begin before age 12?**: Select one of the options: True, False, Uncertain.
+	+ **Did these symptoms begin before age 12?**: Select one of the options: Yes, No, Uncertain.
 	+ **How much do these symptoms interfere with your daily life?**: Select one of the options: Not at all, Slightly, Moderately, Significantly, Extremely.
 * **Current medications**: List all medications and dosages you are currently taking.
 * **Previous diagnosis**: Select all mental health conditions you have been previously diagnosed with.

@@ -32,7 +32,7 @@ The Fire Drills Checklist is a tool to collect information on fire drills and sa
 	+ Other
 	+ Other - specify
 * **Safety Equipment Testing** (`9`, `select_one`, optional): Select one of the options to indicate whether safety equipment has been tested.
-	+ True
+	+ Yes
 	+ False
 * **Fire Extinguishers** (`10`, `select_multiple`, optional): Select all the types of fire extinguishers available in the facility.
 	+ A
@@ -45,13 +45,13 @@ The Fire Drills Checklist is a tool to collect information on fire drills and sa
 	+ Other
 	+ Other - specify
 * **Emergency Exit Signs** (`12`, `select_multiple`, optional): Select all the emergency exit signs in the facility.
-	+ True
+	+ Yes
 	+ False
 * **Fire Drill Signs** (`13`, `select_multiple`, optional): Select all the fire drill signs in the facility.
-	+ True
+	+ Yes
 	+ False
 * **Sprinkler Systems** (`14`, `select_one`, optional): Select one of the options to indicate whether sprinkler systems are available in the facility.
-	+ True
+	+ Yes
 	+ False
 	+ Other
 	+ Other - specify
@@ -74,10 +74,10 @@ The Fire Drills Checklist is a tool to collect information on fire drills and sa
 * **Fire Drills Annually** (`18`, `date`, optional): Enter the date for the most recent fire drill in the facility.
 * **Fire Drills Quarterly** (`19`, `date`, optional): Enter the date for the most recent quarterly fire drill in the facility.
 * **First Aid Training** (`20`, `select_multiple`, optional): Select all the first aid training sessions completed by staff.
-	+ True
+	+ Yes
 	+ False
 * **Staff Familiarization** (`21`, `select_multiple`, optional): Select all the staff familiarization sessions completed.
-	+ True
+	+ Yes
 	+ False
 * **Fire Drills Annually Frequency** (`22`, `select_one`, optional): Select one of the options to indicate the frequency of fire drills annually.
 	+ Annually

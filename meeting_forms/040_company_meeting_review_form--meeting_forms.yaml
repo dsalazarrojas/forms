@@ -146,7 +146,7 @@ inputSchema:
       hint: Punctuality
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No, started late
       - No, started early
       required: true
@@ -156,7 +156,7 @@ inputSchema:
       hint: Duration adherence
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No, ended late
       - No, ended early
       required: true
@@ -334,8 +334,8 @@ inputSchema:
       hint: Continuity
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not sure
       required: false
     - id: 32
@@ -400,7 +400,7 @@ inputSchema:
       - Probably
       - Neutral
       - Probably not
-      - 'False'
+      - 'No'
       required: true
     - id: 38
       name: best_aspect

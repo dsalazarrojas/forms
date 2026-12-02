@@ -31,7 +31,7 @@ To complete this form, follow the instructions below:
     *   In-person
     *   Online Webinar
 *   **Consent to Recording** (`consent_to_recording`, select_one, **required**): Choose whether to consent to recording the session:
-    *   True
+    *   Yes
     *   False
 *   **Registration Date** (`registration_date`, date, **required**): The date this form is submitted.
 

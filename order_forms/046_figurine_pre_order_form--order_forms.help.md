@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 * **Email** (`email`, email, optional): Enter your company email address.
 * **Phone** (`phone`, text, optional): Enter your company phone number.
 * **Order Comments** (`order_comments`, note, optional): Enter any additional comments or instructions for your order.
-* **Confirm** (`confirm`, select_one, optional): Confirm your order by selecting "True".
+* **Confirm** (`confirm`, select_one, optional): Confirm your order by selecting Yes.
 * **Customer Satisfaction** (`customer_satisfaction`, select_one, optional): Rate your satisfaction with the figurine selection process.
 * **Figurine Details** (`figurine_details`, select_multiple, optional): Select any additional figurine details you would like to include with your order.
 

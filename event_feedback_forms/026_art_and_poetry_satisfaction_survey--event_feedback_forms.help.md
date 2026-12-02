@@ -78,13 +78,13 @@ To complete this form, follow these steps:
 * **-- Value and Worth --**: This section is for feedback about the value and worth of the event.
 * **Was the event worth the cost**: Select one of the options:
 	+ Yes, definitely
-	+ True
+	+ Yes
 	+ Neutral
 	+ False
 	+ No, definitely not
 * **Would you recommend this event to others**: Select one of the options:
 	+ Yes, definitely
-	+ True
+	+ Yes
 	+ Maybe
 	+ False
 	+ No, definitely not

@@ -7,7 +7,7 @@ The form consists of the following fields:
 *   "health_communication_channels": a select_one field with options for email, text, phone, in person, and other channels of communication.
 *   "preferred_channel": a select_multiple field allowing users to choose multiple communication channels.
 *   "understandability_health_info": a number field for rating or measuring the understandability of health information.
-*   "access_to_health_info": a select_multiple field with options for True, False, and unsure, indicating access to health information.
+*   "access_to_health_info": a select_multiple field with options for Yes, No, and unsure, indicating access to health information.
 *   "community_feedback": an optional note field for gathering feedback from the community.
 *   "comments": an optional text field for users to provide additional comments.
 

@@ -118,7 +118,7 @@ This guide is a comprehensive help document for users to understand how to compl
 	+ Yes - automated system
 	+ Yes - manual requests
 	+ Occasionally
-	+ False
+	+ No
 * **Current Challenges** (`challenges`, `select_multiple`, `required`: true): Select all that apply:
 	+ Lead Quality
 	+ Lead Response Time

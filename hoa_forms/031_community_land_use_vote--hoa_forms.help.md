@@ -21,6 +21,6 @@ To complete this form, follow these steps:
 * **Vote choice** (select_one, required): Select Approve, Reject, or Abstain to indicate your position on the land use decision.
 * **Reason for vote** (text, optional): Provide a brief explanation of your vote.
 * **Eligibility to vote** (select_one, required): Confirm your eligibility to vote by selecting Confirm.
-* **Voting by proxy** (select_one, optional): Select True if you are voting by proxy, False otherwise.
+* **Voting by proxy** (select_one, optional): Select Yes if you are voting by proxy, No otherwise.
 * **Proxy name** (text, optional): Enter the name of the proxy voter if you are voting by proxy.
 * **Additional comments** (text, optional): Provide any additional notes or comments for the council.

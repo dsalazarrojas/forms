@@ -78,27 +78,27 @@ The Workforce Planning Matrix Form is designed to gather essential information a
 * **15. Team Lead**: Indicate whether the team has a team lead.
   * Type: select_one
   * Required: true
-  * Options: True, False
+  * Options: Yes, No
 
 * **16. Team Lead 2**: This field is optional and seems to be a duplicate of Team Lead 5.
   * Type: select_one
   * Required: false
-  * Options: True, False
+  * Options: Yes, No
 
 * **17. Team Lead 3**: This field is optional and seems to be a duplicate of Team Lead 5.
   * Type: select_one
   * Required: false
-  * Options: True, False
+  * Options: Yes, No
 
 * **18. Team Lead 4**: This field is optional and seems to be a duplicate of Team Lead 5.
   * Type: select_one
   * Required: true
-  * Options: True, False
+  * Options: Yes, No
 
 * **19. Team Lead 5**: Indicate whether the team has a team lead.
   * Type: select_one
   * Required: true
-  * Options: True, False
+  * Options: Yes, No
 
 ## Tips
 * Ensure that you complete all required fields to provide accurate and complete data for workforce planning and management.

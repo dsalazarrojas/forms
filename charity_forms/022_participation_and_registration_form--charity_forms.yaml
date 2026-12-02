@@ -16,8 +16,8 @@ inputSchema:
       hint: Please indicate if you will be attending
       type: select_multiple
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: false
     - id: 3
       name: fundraising_goal
@@ -53,6 +53,6 @@ inputSchema:
       hint: Please review the terms and conditions
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

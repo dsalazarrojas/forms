@@ -40,12 +40,12 @@ To complete the form, simply navigate through the pages and select the relevant 
 
 ### Page 4: Availability Consent and Notes
 * **Consent to have your availability shared with the meet directors?** (`availability_consent`, select_one): Choose yes or no to share your availability with the meet directors.
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Event details** (`event_details`, text): Enter any additional information about the event that you would like to share with us.
 * **Notes** (`notes`, note): Enter any additional notes about your participation in the dual meet.
 * **Consent to share availability** (`availability_consent`, select_one): Choose yes or no to share your availability with the meet directors.
-	+ 'True'
+	+ Yes
 	+ 'False'
 
 ### Page 5: Additional Information

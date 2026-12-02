@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 * **Order Status** (Order Status, select_one, required/optional): Select the current status of the order (Pending, Approved, Rejected).
 * **Payment Method** (Payment Method, select_one, required/optional): Select the payment method used (PayPal, Bank Transfer, Cash).
 * **Payment Details** (Payment Details, text, required/optional): Enter any additional payment information, such as transaction IDs or payment references.
-* **Payment Confirmation** (Payment Confirmation, select_one, required/optional): Confirm whether the payment has been made (True, False).
+* **Payment Confirmation** (Payment Confirmation, select_one, required/optional): Confirm whether the payment has been made (Yes, No).
 * **Customer Signature** (Customer Signature, text, required/optional): Enter your signature to confirm the order.
 * **Order ID** (Order ID, text, required/optional): Enter a unique identifier for the order. This will help us to track the order in our system.
 * **Order Notes** (Order Notes, text, required/optional): Enter any additional notes or comments about the order. This will help us to track the order's progress and history.

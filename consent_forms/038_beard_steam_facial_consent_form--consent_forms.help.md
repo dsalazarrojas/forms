@@ -64,23 +64,23 @@ This form is used to provide consent for a steam facial treatment. Please fill o
 	+ Please list any recent facial procedures, such as surgeries or treatments.
 * **Service Description Understood** (`service_description`, select_one, required):
 	+ Please select if you understand the service being offered:
-		- True
+		- Yes
 		- False
 * **Benefits Have Been Explained** (`benefits_explained`, select_one, required):
 	+ Please select if you understand the benefits of the service:
-		- True
+		- Yes
 		- False
 * **Risks Have Been Explained** (`risks_explained`, select_one, required):
 	+ Please select if you understand the risks of the service:
-		- True
+		- Yes
 		- False
 * **Discomfort Communication** (`discomfort_communication`, select_one, required):
 	+ Please select if you will communicate any discomfort during the service:
-		- True
+		- Yes
 		- False
 * **Consent to Service** (`consent_to_service`, select_one, required):
 	+ Please select if you consent to the service:
-		- True
+		- Yes
 		- False
 * **Client Signature** (`client_signature`, text, required):
 	+ This is where you sign the form to confirm your consent.

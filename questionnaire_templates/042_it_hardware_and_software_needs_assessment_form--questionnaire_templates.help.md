@@ -14,7 +14,7 @@ To complete this form, simply follow the instructions below:
 * **Hardware Description**: This field is for providing a detailed description of your current hardware.
 * **How old is your current hardware?**: This field is a select-one type field that asks for the age of your current hardware. The options provided are for different years ago (e.g., 2 years ago, 3 years ago, etc.).
 * **How old is your current software?**: Similar to the hardware field, this is a select-one type field that asks for the age of your current software.
-* **Is this item budgeted?**: This field is a select-one type field that asks if the equipment or software is budgeted. The options are True, False, and Other.
+* **Is this item budgeted?**: This field is a select-one type field that asks if the equipment or software is budgeted. The options are Yes, No, and Other.
 * **Which department uses this equipment or software?**: This field is a select-multiple type field that asks for the department(s) that use this equipment or software. The options are IT Department, Finance Department, HR Department, Marketing Department, and Other.
 * **Which location uses this equipment or software?**: This field is a select-multiple type field that asks for the location(s) that use this equipment or software. The options are Headquarters, Branch Office, Remote Location, and Other.
 * **Which employees are affected by this equipment or software?**: This field is a select-multiple type field that asks for the employee(s) affected by this equipment or software. The options are Only me, My team, My team and other teams, Entire company, and Other.

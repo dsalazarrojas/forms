@@ -85,7 +85,7 @@ To complete this form, follow these steps:
   - Type: Select One
   - Required: Yes
   - Hint: Is insurance coverage required
-  - Options: 'True', 'False', To Be Determined
+  - Options: Yes, No, To Be Determined
 - **Termination Notice Required**: Select the notice period for contract termination.
   - Type: Select One
   - Required: No

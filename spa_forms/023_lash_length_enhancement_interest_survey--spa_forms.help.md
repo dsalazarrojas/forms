@@ -7,7 +7,7 @@ To complete this form, select the options that apply to you.
 ## Field-by-Field Explanation
 - **Main Page** (`id: 1`): This is the main page where you select your options from the other pages.
   * Enter your answers from the other pages here.
-- **What is a Lash** (`id: 2`): Select one of the provided options: Lash Length Enhancement, Eyelashes, or False Lashes.
+- **What is a Lash** (`id: 2`): Select one of the provided options: Lash Length Enhancement, Eyelashes, or No Lashes.
   * This question will help us understand what kind of lash service you're interested in.
 - **What are you interested in** (`id: 3`): Select all the options that apply to you:
   * Lash Length

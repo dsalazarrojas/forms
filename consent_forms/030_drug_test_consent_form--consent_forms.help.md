@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Date of Test** (`date_of_test`): Enter the date of the test that will be administered.
 * **Test Type** (`test_type`): Choose the type of test that will be performed (Urine Test, Hair Test, Blood Test, or Hair Follicle Test).
 * **Other** (`test_type_other`): If the test type is not listed, you can specify it in this field.
-* **Consent** (`consent`): Indicate your consent status by selecting one of the three options provided (True, False, or Maybe).
+* **Consent** (`consent`): Indicate your consent status by selecting one of the three options provided (Yes, No, or Maybe).
 * **First Name** (`first_name`): Enter your first name.
 * **Last Name** (`last_name`): Enter your last name.
 * **Employee Status** (`employee_status`): Specify your current employee status.

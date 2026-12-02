@@ -60,7 +60,7 @@ This survey is designed to gather feedback on the effectiveness of your manager'
 	+ Other
 * **What would you suggest to improve communication?** (`manager_suggestion`, text, optional): Provide any suggestions you have for improving communication.
 * **Do you feel like you have a way to talk to your manager about your work and well-being?** (`open_door`, select_one, optional): Select if you can talk to your manager about your work and well-being.
-	+ True
+	+ Yes
 	+ False
 * **What do you think would be a good feedback mechanism for communication?** (`feedback_mechanism`, select_multiple, optional): Select all mechanisms that would be good for communication.
 	+ Email

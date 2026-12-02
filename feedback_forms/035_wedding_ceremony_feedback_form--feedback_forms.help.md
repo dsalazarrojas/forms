@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 * **Suggestions** (`suggestions`): This is a text field for you to provide any suggestions for future ceremonies.
 * **Rating** (`ceremony_rating`): Rate your experience of the ceremony on a scale of 0-5, with 5 being the highest.
 * **Recommend** (`ceremony_recommend`): Indicate whether you would recommend this ceremony to others. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Next Ceremony** (`ceremony_next_ceremony`): Enter the date of the next ceremony, if you know it.
 

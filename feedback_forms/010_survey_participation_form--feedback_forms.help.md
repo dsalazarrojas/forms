@@ -23,7 +23,7 @@ To complete this form, follow the instructions below:
 * **What is your phone** (id: 6, phone, optional): Enter your phone number for follow-up contact.
 * **When did you participate** (id: 7, date, optional): Enter the date of your participation in the project.
 * **At what time did you participate** (id: 8, time, optional): Enter the time of your participation in the project.
-* **Can you confirm your email address** (id: 9, email_confirmation, optional): Select "True" if you are willing to share your email address with us.
+* **Can you confirm your email address** (id: 9, email_confirmation, optional): Select Yes if you are willing to share your email address with us.
 
 ## Tips
 

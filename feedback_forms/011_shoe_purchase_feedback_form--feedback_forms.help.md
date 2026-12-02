@@ -90,5 +90,5 @@ To complete this form, follow these steps:
 	+ Brand
 	+ Other
 * **Customer Recommendation** (`customer_recommend`, `select_multiple`, optional): Would you recommend our shoes? Choose from:
-	+ True
+	+ Yes
 	+ False

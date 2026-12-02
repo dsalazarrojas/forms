@@ -47,7 +47,7 @@ To complete this form, please follow these steps:
 * **Healthcare Provider's Informed Consent**: Confirm that you, the healthcare provider, have discussed and agreed to the treatment plan.
 	+ Type: Select Multiple
 	+ Required: No
-	+ Options: True; False
+	+ Options: Yes; No
 * **Medical History**: Record any existing medical history relevant to the treatment.
 	+ Type: Text
 	+ Required: No

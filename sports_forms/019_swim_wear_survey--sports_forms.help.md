@@ -60,27 +60,27 @@ This form collects information from swimmers on their experiences with swim wear
 * **12. swim_wear_survey_form_12**: A select one field to confirm your agreement with a statement.
   * Label: Swim Wear Survey Form 12
   * Type: Select One
-  * Options: True, False
+  * Options: Yes, No
   * Required: No
 * **13. swim_wear_survey_form_13**: Another select one field to confirm your agreement with a statement.
   * Label: Swim Wear Survey Form 13
   * Type: Select One
-  * Options: True, False
+  * Options: Yes, No
   * Required: No
 * **14. swim_wear_survey_form_14**: Yet another select one field to confirm your agreement with a statement.
   * Label: Swim Wear Survey Form 14
   * Type: Select One
-  * Options: True, False
+  * Options: Yes, No
   * Required: No
 * **15. swim_wear_survey_form_15**: A select one field to confirm your agreement with a statement.
   * Label: Swim Wear Survey Form 15
   * Type: Select One
-  * Options: True, False
+  * Options: Yes, No
   * Required: No
 * **16. swim_wear_survey_form_16**: Select multiple options that describe your swim wear experience.
   * Label: Swim Wear Survey Form 16
   * Type: Select Multiple
-  * Options: True, False
+  * Options: Yes, No
   * Required: No
 * **17. swim_wear_survey_form_17**: A date field to record the time you last used swim wear.
   * Label: Swim Wear Survey Form 17

@@ -33,7 +33,7 @@ To complete this form, follow these steps:
 	+ One time
 	+ Recurring
 * **Consent** (`consent`, select_multiple, required): Check the box to indicate that you have read and understood the terms and conditions:
-	+ True
+	+ Yes
 	+ False
 * **Notes** (`notes`, text, required): Enter any additional comments or information about your request.
 * **Assigned To** (`assigned_to`, select_one, required): Select who will be assigned to handle your request:

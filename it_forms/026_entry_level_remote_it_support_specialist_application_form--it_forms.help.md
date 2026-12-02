@@ -148,7 +148,7 @@ This form is to collect information from applicants interested in working as an 
 - **Employment Type** (`id: 25`): Select the employment type (True, False, Other).
   * Label: Employment Type
   * Type: select_one
-  * Options: True, False, Other
+  * Options: Yes, No, Other
   * Required: false
 
 ### Tips

@@ -16,7 +16,7 @@ To complete this form, please follow these steps:
 * **What was your overall satisfaction with the course?** (`course_overall_satisfaction`, number, optional): Please rate your overall satisfaction with the course, using the numerical value.
 * **Were the course materials helpful?** (`course_materials`, text, optional): Describe how helpful you found the course materials.
 * **How would you rate the course format?** (`course_format`, select_one, optional): Choose one of the provided options: Very Engaging, Somewhat Engaging, Not Engaging, Not Sure.
-* **Were the course instructions clear?** (`course_instructions`, select_multiple, optional): Select all that apply: True, False.
+* **Were the course instructions clear?** (`course_instructions`, select_multiple, optional): Select all that apply: Yes, No.
 * **How many weeks would you recommend the course be?** (`course_length`, number, optional): Provide the number of weeks you think the course should be.
 * **Rate this course** (`course_rating`, select_one, optional): Choose one of the provided options: Excellent, Good, Fair, Poor.
 * **Additional comments** (`course_comments`, note, optional): Write any additional comments or feedback you have about the course.

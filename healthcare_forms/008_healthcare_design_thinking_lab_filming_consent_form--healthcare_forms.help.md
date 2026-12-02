@@ -42,13 +42,13 @@ Choose the type of recording media to be used:
 ### 4. Consent to Record
 **Consent to Record** (select one)
 Select one of the following options:
-	* 'True'
+	* Yes
 	* 'False'
 
 ### 5. Participant's Photo or Video
 **Participant's Photo or Video** (select one)
 Select whether a photo or video of the participant is to be recorded:
-	* 'True'
+	* Yes
 	* 'False'
 
 ### 6. Contact Information

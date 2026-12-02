@@ -30,7 +30,7 @@ This form is used to report any issues or complaints about our catering services
 * **Impact on Event** (`impact_on_event`, optional): Describe how the issue affected your event.
 * **Witnesses** (`witnesses`, optional): If there were any witnesses, enter their names.
 * **Evidence Available** (`evidence_available`, optional): If you have any evidence (photos, videos, receipts), please attach them or provide a link.
-* **Have You Complained Before** (`previous_complaints`, optional): If you have complained to this provider before, select "True".
+* **Have You Complained Before** (`previous_complaints`, optional): If you have complained to this provider before, select Yes.
 * **Desired Resolution** (`resolution_requested`, required): Choose the desired resolution (Refund, Partial Refund, Credit for Future, Apology, etc.).
 * **Resolution Details** (`resolution_details`, optional): If you have any additional comments, please explain.
 * **Expected Response Timeframe** (`response_timeframe`, optional): If you need a response within a specific timeframe, select it.

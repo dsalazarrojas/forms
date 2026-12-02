@@ -37,7 +37,7 @@ To complete this form, simply navigate through each page and fill in the relevan
 ### Have you recently purchased a similar product? (Page 5)
 
 * **Recent purchase** (`select_one`, **required**: false): Select one of the following options to indicate if you've recently purchased a similar product:
-	+ True
+	+ Yes
 	+ False
 
 ### Which product attributes are most important to you? (Page 6)

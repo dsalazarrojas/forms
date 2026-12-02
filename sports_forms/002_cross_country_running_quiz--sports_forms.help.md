@@ -48,7 +48,7 @@ To complete this form, follow these steps:
 
 ### Team member
 * **Team member** (`Team member`, `select_one`, required: false): Check if you were part of a team.
-	+ True
+	+ Yes
 	+ False
 
 ### Finisher pace

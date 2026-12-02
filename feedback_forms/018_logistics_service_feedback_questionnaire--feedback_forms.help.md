@@ -18,19 +18,19 @@ To complete this form, simply follow these steps:
 * **Why did you rate the service as it did?** (`text`, Optional): This field is an opportunity to provide a brief explanation for your rating. If you rated the service high, you can describe what you liked about it. If you rated it low, you can explain what issues you encountered.
 
 ### 3. **Was the communication with the delivery person clear and helpful?** (Optional)
-* **Was the communication with the delivery person clear and helpful?** (`select_one`, Optional): This field asks about the effectiveness of communication with the delivery person. Select 'True' if the communication was clear and helpful, 'False' if it was not, or 'Not Sure' if you're not sure.
+* **Was the communication with the delivery person clear and helpful?** (`select_one`, Optional): This field asks about the effectiveness of communication with the delivery person. Select Yes if the communication was clear and helpful, No if it was not, or 'Not Sure' if you're not sure.
 
 ### 4. **How fast was the delivery?** (Optional)
 * **How fast was the delivery?** (`select_one`, Optional): This field asks about the speed of the delivery. Select 'Fast' if the delivery was quick, 'Average' if it was standard, or 'Slow' if it took longer than expected.
 
 ### 5. **Was the packaging of the delivered product good?** (Optional)
-* **Was the packaging of the delivered product good?** (`select_multiple`, Optional): This field asks about the condition and quality of the packaging. Select all options that apply (e.g., 'True', 'True', 'True').
+* **Was the packaging of the delivered product good?** (`select_multiple`, Optional): This field asks about the condition and quality of the packaging. Select all options that apply (e.g., Yes, Yes, Yes).
 
 ### 6. **Did you experience any issues with customer support?** (Optional)
-* **Did you experience any issues with customer support?** (`select_one`, Optional): This field asks about any difficulties you encountered with customer support. Select 'True' if you experienced issues, 'False' if you didn't, or 'Not Sure' if you're not sure.
+* **Did you experience any issues with customer support?** (`select_one`, Optional): This field asks about any difficulties you encountered with customer support. Select Yes if you experienced issues, No if you didn't, or 'Not Sure' if you're not sure.
 
 ### 7. **Was the product as expected?** (Optional)
-* **Was the product as expected?** (`select_one`, Optional): This field asks about the quality of the product received. Select 'True' if it matched your expectations, 'False' if it didn't, or 'Not Sure' if you're not sure.
+* **Was the product as expected?** (`select_one`, Optional): This field asks about the quality of the product received. Select Yes if it matched your expectations, No if it didn't, or 'Not Sure' if you're not sure.
 
 ### 8. **What was your overall experience?** (Required)
 * **What was your overall experience?** (`select_one`, Required): This field asks about your overall impression of the logistics service. Select one of the provided options: 'Excellent', 'Good', 'Fair', or 'Poor'.

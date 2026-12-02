@@ -35,7 +35,7 @@ This form is designed to collect information about potential new members of the 
 * **Can you read sheet music (Required)**: Select your level of reading ability.
 	+ Yes, fluently
 	+ Yes, but need practice
-	+ 'False'
+	+ No
 * **Do you play any musical instruments (Optional)**: Select all instruments you play.
 	+ Piano
 	+ Guitar
@@ -58,7 +58,7 @@ This form is designed to collect information about potential new members of the 
 	+ Only occasionally
 	+ No, regular rehearsals only
 * **Would you be interested in becoming a section leader (Optional)**: Select your interest level.
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Maybe in the future
 * **Emergency Contact Name and Phone (Required)**: Provide the name and phone number of an emergency contact.

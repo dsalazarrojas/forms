@@ -32,7 +32,7 @@ This form is a quiz designed to test your knowledge of the Clinical Document Arc
 	+ MedicalRecord
 * **What does OID stand for in the context of CDA?** (`oid_definition`, text, required): Enter your answer in text form.
 * **The Continuity of Care Document (CCD) is a specific implementation of CDA** (`ccd_vs_cda`, select_one, required): Select the most accurate answer:
-	+ True
+	+ Yes
 	+ False
 * **A structured CDA body consists of which elements?** (`cda_body_structure`, select_multiple, required): Select all that apply:
 	+ Section
@@ -49,7 +49,7 @@ This form is a quiz designed to test your knowledge of the Clinical Document Arc
 	+ Clinical Information Model (CIM)
 	+ Fast Healthcare Model (FHM)
 * **CDA is a part of the HL7 Version 3 family of standards** (`importance_of_v3`, select_one, required): Select the most accurate answer:
-	+ True
+	+ Yes
 	+ False
 * **Years of experience working with HL7 standards** (`participant_experience_level`, number, required): Enter your years of experience working with HL7 standards.
 * **Any comments or feedback on this quiz or training session?** (`quiz_feedback_request`, text, optional): Enter any comments or feedback you may have.

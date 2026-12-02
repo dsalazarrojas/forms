@@ -13,7 +13,7 @@ This form is designed to collect information about your nail health routines, re
 * **Product Use** (`product_use`, select_multiple, optional): Please select all the products you currently use for your nail health routine, such as Lacquer, Nail Polish, Cuticle Oil, Nail Strengthening Treatment, or Nail Polish Remover.
 * **Recovery Habits** (`recovery_habits`, select_one, optional): This field is where you can select how often you perform nail recovery habits, such as Daily, Weekly, or Monthly.
 * **Nail Health Routine Frequency** (`nail_health_routine_frequency`, number, optional): This field is where you can enter how often you perform your nail health routines, such as 1-2 times a week.
-* **Current Product Use** (`current_product_use`, select_one, optional): Please select whether you currently use any nail health products, such as 'True' or 'False'.
+* **Current Product Use** (`current_product_use`, select_one, optional): Please select whether you currently use any nail health products, such as Yes or No.
 * **Nail Health Issue** (`nail_health_issue`, select_multiple, optional): Please select all the nail health issues you currently experience, such as Brittle Nails, Yellow Nails, Fungal Nails, etc.
 * **Recovery Method** (`recovery_method`, select_multiple, optional): Please select all the methods you use for nail recovery, such as Moisturizer, Cuticle Oil, Nail Strengthening Treatment, or Nail Polish Remover.
 * **Current Recovery Habits** (`current_recovery_habits`, select_multiple, optional): Please select how often you currently perform nail recovery habits, such as Daily, Weekly, or Monthly.

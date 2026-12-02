@@ -129,8 +129,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: why_were_you_banned_from_twitch
@@ -187,7 +187,7 @@ inputSchema:
       type: select_one
       options:
       - Never
-      - 'True'
+      - 'Yes'
       required: false
     - id: 24
       name: have_you_been_kicked_from_another_twitch_streamer
@@ -196,7 +196,7 @@ inputSchema:
       type: select_one
       options:
       - Never
-      - 'True'
+      - 'Yes'
       required: false
     - id: 25
       name: have_you_been_terminated_from_another_twitch_streamer
@@ -205,5 +205,5 @@ inputSchema:
       type: select_one
       options:
       - Never
-      - 'True'
+      - 'Yes'
       required: false

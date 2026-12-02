@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 * **Perceived fairness of the split (1-10)** (`perceived_fairness_rating`, `integer`, required): Rate the perceived fairness of the 50:50 arrangement on a scale of 1-10.
 * **Primary concerns about the 50:50 arrangement (select all that apply)** (`primary_concerns`, `select_multiple`, optional): Select any concerns you have about the 50:50 agreement.
 * **Suggested adjustments or alternative proposals** (`suggested_adjustments`, `text`, optional): Enter any suggested adjustments or alternative proposals you have for the 50:50 agreement.
-* **Would you be willing to proceed under the current 50:50 terms?** (`willingness_to_proceed`, `select_one`, required): Select one of the options: True, False, or Conditional on revisions.
+* **Would you be willing to proceed under the current 50:50 terms?** (`willingness_to_proceed`, `select_one`, required): Select one of the options: Yes, No, or Conditional on revisions.
 * **Preferred compensation/equity handling (select all that apply)** (`compensation_or_equity_preferences`, `select_multiple`, optional): Select any preferred compensation or equity handling options. Leave blank if not applicable.
 * **Respondent email address** (`respondent_email`, `email`, required): Enter your email address for follow-up.
 * **Additional comments or context** (`additional_comments`, `text`, optional): Enter any extra information to help decision-makers.

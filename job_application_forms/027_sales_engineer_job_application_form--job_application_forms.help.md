@@ -27,9 +27,9 @@ The Sales Engineer Job Application Form is designed for job applicants to submit
 * **Company Website**: Enter your company website (if applicable).
 * **Job Salary**: Enter the salary you are expecting.
 * **Job Salary Frequency**: Enter the frequency of your salary (e.g., weekly, monthly, annually).
-* **Benefits**: Select one or multiple options (True, False, Not Specified) to indicate the benefits you are offering.
+* **Benefits**: Select one or multiple options (Yes, No, Not Specified) to indicate the benefits you are offering.
 * **Job Status Update**: A note field to provide any additional information about the job status.
 * **Job Status Update Frequency**: Enter the frequency of the job status update (if applicable).
 * **Job Status Update Date**: Enter the date of the last job status update (if applicable).
 * **Additional Comments**: A note field to provide any additional comments.
-* **Submission Confirmation**: Select one of the available options (True, False) to confirm that you have submitted the form correctly.
+* **Submission Confirmation**: Select one of the available options (Yes, No) to confirm that you have submitted the form correctly.

@@ -58,12 +58,12 @@ To complete this form, follow these steps:
 * **9. Project Management Process Innovation Plan**: This section asks about the existence of a plan for implementing project management process innovation.
 	+ Please select the most accurate option that describes your organization's project management process innovation plan.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **10. Project Management Process Innovation Implemented**: This section asks about the implementation of project management process innovation.
 	+ Please select the most accurate option that describes the implementation of project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **11. Project Management Process Innovation Success**: This section asks about the success of project management process innovation.
 	+ Please select the most accurate option that describes the success of project management process innovation.
@@ -86,17 +86,17 @@ To complete this form, follow these steps:
 * **14. Project Management Process Innovation Sustainability Roadmap**: This section asks about the roadmap for sustaining project management process innovation.
 	+ Please select the most accurate option that describes the roadmap for sustaining project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **15. Project Management Process Innovation Sustainability Plan**: This section asks about the plan for sustaining project management process innovation.
 	+ Please select the most accurate option that describes the plan for sustaining project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **16. Project Management Process Innovation Sustainability Roadmap Implemented**: This section asks about the implementation of the sustainability roadmap for project management process innovation.
 	+ Please select the most accurate option that describes the implementation of the sustainability roadmap for project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **17. Project Management Process Innovation Sustainability Success**: This section asks about the success of project management process innovation sustainability.
 	+ Please select the most accurate option that describes the success of project management process innovation sustainability.
@@ -113,17 +113,17 @@ To complete this form, follow these steps:
 * **19. Project Management Process Innovation Roadmap**: This section asks about the existence of a roadmap for project management process innovation.
 	+ Please select the most accurate option that describes the existence of a project management process innovation roadmap.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **20. Project Management Process Innovation Sustainability Roadmap 2**: This section asks about the second sustainability roadmap for project management process innovation.
 	+ Please select the most accurate option that describes the second sustainability roadmap for project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **21. Project Management Process Innovation Sustainability Roadmap Implemented 2**: This section asks about the implementation of the second sustainability roadmap for project management process innovation.
 	+ Please select the most accurate option that describes the implementation of the second sustainability roadmap for project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **22. Project Management Process Innovation Sustainability Success 2**: This section asks about the success of the second sustainability roadmap for project management process innovation.
 	+ Please select the most accurate option that describes the success of the second sustainability roadmap for project management process innovation.
@@ -140,17 +140,17 @@ To complete this form, follow these steps:
 * **24. Project Management Process Innovation Sustainability Success Implemented**: This section asks about the implemented success of project management process innovation.
 	+ Please select the most accurate option that describes the implemented success of project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **25. Project Management Process Innovation Success Implemented**: This section asks about the success implemented of project management process innovation.
 	+ Please select the most accurate option that describes the success implemented of project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 * **26. Organizational Change Adoption Implemented**: This section asks about the implementation of organizational change in support of project management process innovation.
 	+ Please select the most accurate option that describes the implementation of organizational change in support of project management process innovation.
 	+ Options:
-		+ True
+		+ Yes
 		+ False
 
 ## Tips

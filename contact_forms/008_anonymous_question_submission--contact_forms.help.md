@@ -8,7 +8,7 @@ To complete this form, follow these steps:
 1. Choose the most relevant topic from the provided options.
 2. Type in the question you would like to have answered in the provided text box.
 3. (Optional) If you'd like to provide additional context or background information to help answer your question, you can do so in the optional text box.
-4. (Optional) If you're willing to be contacted for follow-up questions, select "True" in the "Allow anonymous follow-up" dropdown.
+4. (Optional) If you're willing to be contacted for follow-up questions, select Yes in the "Allow anonymous follow-up" dropdown.
 5. (Optional) Select the urgency level of your question (Low, Medium, High).
 6. Click "Submit" to submit your question.
 

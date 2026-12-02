@@ -113,7 +113,7 @@ To complete this form, follow these steps:
 *   **Deficiencies Found** (`deficiencies_found`, text, optional): Enter any issues found during inspection.
 *   **Corrective Actions Required** (`corrective_actions`, text, optional): Enter any corrective actions needed.
 *   **Reinspection Required** (`reinspection_required`, select_one, required): Select if a follow-up inspection is needed:
-    +   True
+    +   Yes
     +   False
 *   **Reinspection Date** (`reinspection_date`, date, optional): Enter the scheduled date for a follow-up inspection (if applicable).
 *   **Inspector Signature** (`inspector_signature`, text, required): Electronic signature of the inspector.

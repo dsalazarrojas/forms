@@ -33,9 +33,9 @@ The Caregiver Termination Form is used to document the details of a caregiver's 
 * **Type of Termination** (`Type of Termination`, select_one, required): Choose the category that best describes the termination. Options: Voluntary Resignation, Involuntary Termination, End of Contract, Retirement, Other.
 * **Primary Reason for Separation** (`Primary Reason for Separation`, select_one, required): Identify the main cause of termination. Options: Performance Issues, Policy Violation, Better Opportunity, Relocation, Client Death, Personal Reasons, Mutual Agreement.
 * **Provide details about the separation reason** (`Provide details about the separation reason`, text, required): Explain the circumstances of the termination in detail.
-* **Resignation letter received?** (`Resignation letter received?`, select_one, required): Indicate whether a resignation letter was received. Options: True, False, N/A.
-* **Is the employee eligible for unemployment?** (`Is the employee eligible for unemployment?`, select_one, required): Determine if the employee is eligible for unemployment based on company policy and termination reason. Options: True, False, Unsure.
-* **Is the employee eligible for rehire?** (`Is the employee eligible for rehire?`, select_one, required): Decide if the employee is eligible for rehire. Options: True, False, Depends.
+* **Resignation letter received?** (`Resignation letter received?`, select_one, required): Indicate whether a resignation letter was received. Options: Yes, No, N/A.
+* **Is the employee eligible for unemployment?** (`Is the employee eligible for unemployment?`, select_one, required): Determine if the employee is eligible for unemployment based on company policy and termination reason. Options: Yes, No, Unsure.
+* **Is the employee eligible for rehire?** (`Is the employee eligible for rehire?`, select_one, required): Decide if the employee is eligible for rehire. Options: Yes, No, Depends.
 * **Facility or Client keys returned?** (`Facility or Client keys returned?`, select_one, required): Confirm that all items have been returned.
 * **ID badge returned?** (`ID badge returned?`, select_one, required): Check if the ID badge was returned.
 * **Laptops, Tablets, or other devices returned?** (`Laptops, Tablets, or other devices returned?`, select_one, required): Check if electronic devices were returned.

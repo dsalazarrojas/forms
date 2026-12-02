@@ -35,7 +35,7 @@ To complete this form, follow these steps:
 * **Known Medical Conditions** (`medical_conditions_quest`, `text`, ): Enter any known medical conditions of the participant (e.g., Asthma, epilepsy, heart concerns).
 * **Known Allergies** (`allergies_list_quest`, `text`, *): Enter any known allergies of the participant (e.g., food, medicine, environmental).
 * **Does the Participant Carry an Epi-Pen?** (`epi_pen_carrier`, `select_one`, *): Choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Dietary Requirements** (`dietary_requirements_quest`, `select_multiple`, ): Choose one or more of the following options:
 	+ Vegetarian

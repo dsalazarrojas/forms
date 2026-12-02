@@ -81,7 +81,7 @@ This survey is designed to gather information about the challenges and experienc
 * **Training Provided** (`<training>`, `select_one`, required: true): Select one of the following training options:
 	+ Yes Comprehensive
 	+ Yes Basic
-	+ False
+	+ No
 	+ Planning To
 * **Skills Gap** (`<gap>`, `select_one`, required: true): Select one of the following skill gaps:
 	+ Severe Gap

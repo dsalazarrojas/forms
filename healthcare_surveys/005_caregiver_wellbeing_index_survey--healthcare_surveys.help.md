@@ -66,7 +66,7 @@ This is the introductory page of the survey. No action is required here.
 * Label: Need for additional support services
 * Type: Select One
 * Required: True
-* Explanation: Indicate if you would like to be contacted about support options (True, False).
+* Explanation: Indicate if you would like to be contacted about support options (Yes, No).
 
 ### 11. **Immediate concerns or safety risks**
 * Label: Immediate concerns or safety risks

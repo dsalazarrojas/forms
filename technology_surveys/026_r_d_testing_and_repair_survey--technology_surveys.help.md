@@ -29,7 +29,7 @@ To complete this form, follow the steps below:
 * **Test and Repair Additional Comments** (`test_and_repair_additional_comments`): This field is used to enter any additional comments about the testing and repair process.
 * **Test and Repair Additional Notes** (`test_and_repair_additional_notes`): This field is used to enter any additional notes about the testing and repair process.
 * **Test and Repair Test Outcome Notes** (`test_and_repair_test_outcome_notes`): This field is used to enter any additional notes about the test outcome.
-* **Recurring Issue** (`recurring_issue`): This field is used to select if the issue is recurring. You can select from the following options: 'True', 'False', Unknown.
+* **Recurring Issue** (`recurring_issue`): This field is used to select if the issue is recurring. You can select from the following options: Yes, No, Unknown.
 * **Previous Issue ID** (`previous_issue_id`): This field is used to enter the ID of the previous issue.
 * **Previous Issue Description** (`previous_issue_description`): This field is used to enter a description of the previous issue.
 * **Last Tested Date** (`last_tested_date`): This field is used to enter the date of the last test.

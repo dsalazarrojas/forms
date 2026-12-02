@@ -29,8 +29,8 @@ To complete this form, follow these steps:
 	+ Bank transfer
 	+ Credit card
 * **Note** (`note`, note, optional): Enter any additional message or note about your donation.
-* **Confirm Donation** (`confirm_donation`, select_one, optional): Confirm that you are making a donation by selecting "True".
-* **Confirm Donation 2** (`confirm_donation2`, select_one, optional): Confirm that you have read and understood the donation terms by selecting "True".
+* **Confirm Donation** (`confirm_donation`, select_one, optional): Confirm that you are making a donation by selecting Yes.
+* **Confirm Donation 2** (`confirm_donation2`, select_one, optional): Confirm that you have read and understood the donation terms by selecting Yes.
 
 ## Tips
 - Please ensure that you have entered accurate and up-to-date information to ensure that your donation is processed correctly.

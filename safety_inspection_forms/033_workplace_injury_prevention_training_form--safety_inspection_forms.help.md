@@ -17,8 +17,8 @@ To complete this form, please follow these steps:
 * **Training Status** (`3`, select_multiple, required/optional): Select all applicable options (Completed, In Progress, Not Started).
 * **Training Feedback** (`4`, text, required/optional): Enter any feedback or comments about the training session.
 * **Training Comments** (`5`, text, required/optional): Enter any additional comments about the training session.
-* **Who Attended** (`6`, select_multiple, required/optional): Select all applicable options (True, False).
-* **Who Is Responsible** (`7`, select_multiple, required/optional): Select all applicable options (True, False).
+* **Who Attended** (`6`, select_multiple, required/optional): Select all applicable options (Yes, No).
+* **Who Is Responsible** (`7`, select_multiple, required/optional): Select all applicable options (Yes, No).
 * **Notes** (`8`, text, required/optional): Enter any additional information about the training session.
 * **Additional Comments** (`9`, text, required/optional): Enter any additional comments or questions about the training session.
 * **Date Completed** (`10`, date, required/optional): Choose the date the training was completed.

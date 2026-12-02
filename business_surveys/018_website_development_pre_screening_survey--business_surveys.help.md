@@ -23,7 +23,7 @@ This form is designed to help project managers and team members quickly screen a
 * **Business Hours**: A time field to input the business hours of operation (optional).
 * **Work Experience**: A text field for the contact person's work experience (optional).
 * **Project Priority**: A dropdown menu with three options, indicating the project's priority level: High, Medium, or Low.
-* **Follow Up**: A dropdown menu with two options, indicating whether to follow up on the project (True) or not (False).
+* **Follow Up**: A dropdown menu with two options, indicating whether to follow up on the project (Yes) or not (No).
 * **Assigned Tool**: A text field to input the tool assigned to the project (optional).
 * **Assigned To**: A text field for the person assigned to the project (optional).
 * **Assigned At**: A date field to input the date the project was assigned (optional).

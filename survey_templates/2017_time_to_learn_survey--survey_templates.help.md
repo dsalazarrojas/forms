@@ -60,7 +60,7 @@ To complete this form, please follow these steps:
 	+ Reduced special education support
 	+ Increased dropout risk
 * **Consent to share** (`consent_share`, Select One, Required): Choose whether you consent to share your anonymized responses with partner organizations:
-	+ True
+	+ Yes
 	+ False
 * **Improvement suggestions** (`improvement_suggestions`, Text, Optional): Provide specific suggestions on how to improve or change the 2017 Time To Learn Survey.
 * **Additional comments or notes** (`additional_comments`, Text, Optional): Enter any additional comments or thoughts you have about the 2017 Time To Learn Survey.

@@ -61,8 +61,8 @@ inputSchema:
       hint: Select to pay with Afterpay
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: installation_required
@@ -70,8 +70,8 @@ inputSchema:
       hint: Does the item require professional setup
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: delivery_address

@@ -57,7 +57,7 @@ To complete this form, please follow these steps:
 * **Historical Data Availability** (`historical_data_availability`, Select One, Required): Confirm if you have at least 12 months of historical data available:
 	+ Yes, structured and digital
 	+ Yes, but needs cleaning
-	+ 'False'
+	+ No
 * **Proposed Pilot Start Date** (`proposed_pilot_start_date`, Date, Required): Choose a date for the pilot to start.
 * **Estimated Staff Involvement** (`staff_involvement_count`, Number, Required): Estimate the number of staff participating in the pilot.
 * **Expected Success Metrics** (`expected_outcomes`, Text, Required): Describe what constitutes a "successful" pilot for your organization.
@@ -66,5 +66,5 @@ To complete this form, please follow these steps:
 	+ Seeking Approval / Research phase
 	+ Requesting Fully Funded Pilot (Grant)
 * **NDA Acceptance** (`nda_acceptance`, Select One, Required): Confirm if you are willing to sign a Non-Disclosure Agreement (NDA):
-	+ True
+	+ Yes
 	+ No / Need Legal Review

@@ -20,6 +20,6 @@ To complete this form, please follow these steps:
 * **Medications** (`medications`, text, optional): Enter any medications you are currently taking.
 * **Medical History** (`medical_history`, note, required): Describe your medical history in as much detail as possible.
 * **Emergency Contacts** (`emergency_contacts`, select_multiple, optional): Select all the emergency contacts you have provided.
-* **Consent** (`consent`, select_one, optional): Select your consent status. You can select 'True' if you agree to the treatment, 'False' if you do not, 'Maybe' if you are unsure, 'Not Now' if you are not ready to provide consent, or 'Other' if you have other concerns.
+* **Consent** (`consent`, select_one, optional): Select your consent status. You can select Yes if you agree to the treatment, No if you do not, 'Maybe' if you are unsure, 'Not Now' if you are not ready to provide consent, or 'Other' if you have other concerns.
 * **Signature** (`signature`, text, required): Enter your signature to confirm your consent.
 * **Date Signed** (`date_signed`, date, required): Enter the date you signed the form.

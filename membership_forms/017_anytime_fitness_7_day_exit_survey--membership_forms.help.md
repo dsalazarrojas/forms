@@ -98,12 +98,12 @@ The Anytime Fitness 7 Day Exit Survey is a form designed to gather feedback from
 	+ Yes, definitely
 	+ Possibly
 	+ Unlikely
-	+ False
+	+ No
 * **Would you recommend Anytime Fitness to others?** (`recommend_gym`, `select_one`, required): Choose whether you'd recommend us to others:
 	+ Yes, definitely
 	+ Possibly
 	+ Unlikely
-	+ False
+	+ No
 * **Overall experience rating** (`overall_experience`, `select_one`, required): Rate your overall experience with Anytime Fitness:
 	+ Very satisfied
 	+ Satisfied

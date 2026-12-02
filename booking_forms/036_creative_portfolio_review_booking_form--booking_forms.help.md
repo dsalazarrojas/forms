@@ -35,7 +35,7 @@ To complete this form, follow these steps:
 - **Comments** (`form_comments`, text, required: false): If you have any specific comments or instructions for our team, please add them here.
  
 - **Agreement** (`form_agreement`, select one, required: false): Please indicate your agreement for our review session. Options: 
-  - 'True'
+  - Yes
   - 'False'
  
 - **Terms and Conditions** (`form_terms`, text, required: false): If you have any questions or concerns, please refer to our terms and conditions.

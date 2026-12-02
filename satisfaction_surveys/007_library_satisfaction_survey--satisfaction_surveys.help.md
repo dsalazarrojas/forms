@@ -18,7 +18,7 @@ The Library Satisfaction Survey is designed for users to provide feedback and ex
 	- Never
 - **What do you enjoy most about our library?** (`page3`, text, optional): This question helps us understand what you value most about our library. Please be as specific as possible in your answer.
 - **Have you had any issues with our library?** (`page4`, select_one, optional): This question helps us identify any problems you have encountered with our library. Please select one of the options provided:
-	- True
+	- Yes
 	- False
 - **Why do you visit the library?** (`page5`, text, optional): This question helps us understand why you visit our library. Be as specific as possible in your answer.
 - **How satisfied are you with our library?** (`page6`, select_one, optional): This question helps us understand your level of satisfaction with our library. Please select one of the options provided:

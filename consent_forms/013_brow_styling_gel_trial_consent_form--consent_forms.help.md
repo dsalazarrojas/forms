@@ -36,14 +36,14 @@ To complete this form, please provide the following information for each field:
 * **Are you pregnant or nursing** (`pregnancy`, select_one, required): Select your current status:
 	+ Yes, pregnant
 	+ Yes, nursing
-	+ False
+	+ No
 * **Your expectations for this trial** (`expectations`, text, optional): Please describe your expectations for this trial.
 * **Risks and benefits have been explained** (`risks_understood`, select_one, required): Select your understanding:
 	+ Yes, I understand
 	+ I have questions
 * **I consent to participate in this gel trial** (`trial_consent`, select_one, required): Select your consent:
 	+ Yes, I consent
-	+ False
+	+ No
 * **Date of Consent** (`signature_date`, date, required): Enter the date you are signing this form.
 
 ## Tips

@@ -15,7 +15,7 @@ To complete this form, select the correct answers to each question based on your
 * **colorants_selection** (`colorants`, `select_multiple`, not required): Select one or more colorants you have experience with. Options include Pigments, Dyes, Interlayers, Other, Pint.
 * **finish_selection** (`finish`, `select_one`, not required): Select the finish type you are most familiar with. This may include options like Matte, Gloss, Semi Gloss.
 * **pigment_selection** (`pigment`, `select_multiple`, not required): Select one or more pigments you have experience with. Options include Titanium Dioxide, Iron Oxide, Carbon Black, Other.
-* **primer_selection** (`primer`, `select_one`, not required): Select the type of primer you are most familiar with. This may include options like True, False, Not Applicable.
+* **primer_selection** (`primer`, `select_one`, not required): Select the type of primer you are most familiar with. This may include options like Yes, No, Not Applicable.
 * **filler_ratio** (`filler ratio`, `number`, not required): Enter the ratio of filler you are most familiar with.
 * **colorants_ratio** (`colorants ratio`, `number`, not required): Enter the ratio of colorants you are most familiar with.
 * **color_value** (`color value`, `number`, not required): Enter the color value you are most familiar with.

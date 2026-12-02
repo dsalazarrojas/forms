@@ -14,7 +14,7 @@ To complete this form, simply follow these steps:
 ## Field-by-Field Explanation
 * **Parent Name** (`parent_name`, text, required: false): Enter the name of the parent or guardian who is signing this form.
 * **Guardian Permission** (`guardian_permission`, select_multiple, required: false): Select all applicable options that apply to your child's participation in the program. Options are:
-	+ True
+	+ Yes
 	+ False
 * **School Program** (`school_program`, select_one, required: false): Select the school program that your child is participating in from the options provided.
 	+ Program 1

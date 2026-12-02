@@ -5,7 +5,7 @@ This form is designed to gather information on the health and recent travel hist
 ## How To Complete This Form
 1.  Answer each question carefully and honestly.
 2.  Select all that apply for the select_multiple questions.
-3.  If you do not have any symptoms or recent travel, select the corresponding option (e.g., "None" or "False").
+3.  If you do not have any symptoms or recent travel, select the corresponding option (e.g., "None" or No).
 4.  Ensure you have reviewed all fields before submitting the form.
 
 ## Field-by-Field Explanation

@@ -21,7 +21,7 @@ To complete this form, follow these steps:
 * **Stool Consistency** (3, Stool Consistency, Optional): What is the consistency of your stool? Select one of the options: Normal, Loose, Pellet, Mucous, Undigested, Other.
 * **Symptoms** (4, Symptoms, Optional): Please describe any symptoms you are experiencing.
 * **Medical Conditions** (5, Medical Conditions, Optional): Have you been diagnosed with any medical conditions related to bowel health? Select one of the options: Diarrhea, Constipation, Blood in stool, Mucous, Other.
-* **Medication** (6, Medication, Optional): Are you taking any medication that may affect bowel health? Select one of the options: True, False, Unsure.
+* **Medication** (6, Medication, Optional): Are you taking any medication that may affect bowel health? Select one of the options: Yes, No, Unsure.
 * **Follow-up** (7, Follow-up, Optional): Enter the date of your last follow-up appointment or check-up.
 * **Time of Last Stool** (8, Time of Last Stool, Optional): Enter the date of your last bowel movement.
 * **Time of Last Stool** (9, Time of Last Stool, Optional): Enter the time of your last bowel movement.

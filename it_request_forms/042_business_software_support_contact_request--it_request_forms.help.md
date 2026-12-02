@@ -33,4 +33,4 @@ This form is designed to gather detailed information from users to efficiently a
 * **Business Impact** (`business_impact`, text, optional): Explain how the issue affects your operations.
 * **Number of Users Affected** (`number_of_users_affected`, number, optional): If possible, provide the number of people affected.
 * **Preferred Contact Method** (`preferred_contact_method`, select_one, options: Email, Phone, Video Call, Chat, optional): Choose how you prefer to be contacted.
-* **Attachments Available** (`attachments_available`, select_one, options: True, False, optional): Decide if you have documentation or screenshots to share.
+* **Attachments Available** (`attachments_available`, select_one, options: Yes, No, optional): Decide if you have documentation or screenshots to share.

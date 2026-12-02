@@ -19,20 +19,20 @@ To complete this form, please follow these steps:
 * **What is the contact information for the nonprofit featured in this ad?** (`contact_info`, text, optional): Provide the contact information for the nonprofit.
 * **What is the website of the nonprofit featured in this ad?** (`non_profit_website`, text, optional): Provide the website of the nonprofit.
 * **What is the social media handle of the nonprofit featured in this ad?** (`non_profit_social_media`, text, optional): Provide the social media handle of the nonprofit.
-* **Is the nonprofit on Facebook?** (`non_profit_facebook`, select_one, optional): Select 'True' if the nonprofit has a presence on Facebook.
-* **Is the nonprofit on Twitter?** (`non_profit_twitter`, select_one, optional): Select 'True' if the nonprofit has a presence on Twitter.
-* **Is the nonprofit on Instagram?** (`non_profit_instagram`, select_one, optional): Select 'True' if the nonprofit has a presence on Instagram.
-* **Is the nonprofit on LinkedIn?** (`non_profit_linkedin`, select_one, optional): Select 'True' if the nonprofit has a presence on LinkedIn.
-* **Is the nonprofit on YouTube?** (`non_profit_youtube`, select_one, optional): Select 'True' if the nonprofit has a presence on YouTube.
-* **Is the nonprofit on Pinterest?** (`non_profit_pinterest`, select_one, optional): Select 'True' if the nonprofit has a presence on Pinterest.
-* **Is the nonprofit on Tumblr?** (`non_profit_tumblr`, select_one, optional): Select 'True' if the nonprofit has a presence on Tumblr.
-* **Is the nonprofit on Flickr?** (`non_profit_flickr`, select_one, optional): Select 'True' if the nonprofit has a presence on Flickr.
-* **Is the nonprofit on Etsy?** (`non_profit_etsy`, select_one, optional): Select 'True' if the nonprofit has a presence on Etsy.
-* **Is the nonprofit on Wordpress?** (`non_profit_wordpress`, select_one, optional): Select 'True' if the nonprofit has a presence on Wordpress.
-* **Is the nonprofit on Blogger?** (`non_profit_blogger`, select_one, optional): Select 'True' if the nonprofit has a presence on Blogger.
-* **Is the nonprofit on Medium?** (`non_profit_medium`, select_one, optional): Select 'True' if the nonprofit has a presence on Medium.
-* **Is the nonprofit on Quora?** (`non_profit_quora`, select_one, optional): Select 'True' if the nonprofit has a presence on Quora.
-* **Is the nonprofit on Amazon?** (`non_profit_amazon`, select_one, optional): Select 'True' if the nonprofit has a presence on Amazon.
+* **Is the nonprofit on Facebook?** (`non_profit_facebook`, select_one, optional): Select Yes if the nonprofit has a presence on Facebook.
+* **Is the nonprofit on Twitter?** (`non_profit_twitter`, select_one, optional): Select Yes if the nonprofit has a presence on Twitter.
+* **Is the nonprofit on Instagram?** (`non_profit_instagram`, select_one, optional): Select Yes if the nonprofit has a presence on Instagram.
+* **Is the nonprofit on LinkedIn?** (`non_profit_linkedin`, select_one, optional): Select Yes if the nonprofit has a presence on LinkedIn.
+* **Is the nonprofit on YouTube?** (`non_profit_youtube`, select_one, optional): Select Yes if the nonprofit has a presence on YouTube.
+* **Is the nonprofit on Pinterest?** (`non_profit_pinterest`, select_one, optional): Select Yes if the nonprofit has a presence on Pinterest.
+* **Is the nonprofit on Tumblr?** (`non_profit_tumblr`, select_one, optional): Select Yes if the nonprofit has a presence on Tumblr.
+* **Is the nonprofit on Flickr?** (`non_profit_flickr`, select_one, optional): Select Yes if the nonprofit has a presence on Flickr.
+* **Is the nonprofit on Etsy?** (`non_profit_etsy`, select_one, optional): Select Yes if the nonprofit has a presence on Etsy.
+* **Is the nonprofit on Wordpress?** (`non_profit_wordpress`, select_one, optional): Select Yes if the nonprofit has a presence on Wordpress.
+* **Is the nonprofit on Blogger?** (`non_profit_blogger`, select_one, optional): Select Yes if the nonprofit has a presence on Blogger.
+* **Is the nonprofit on Medium?** (`non_profit_medium`, select_one, optional): Select Yes if the nonprofit has a presence on Medium.
+* **Is the nonprofit on Quora?** (`non_profit_quora`, select_one, optional): Select Yes if the nonprofit has a presence on Quora.
+* **Is the nonprofit on Amazon?** (`non_profit_amazon`, select_one, optional): Select Yes if the nonprofit has a presence on Amazon.
 
 ## Tips
 * Please be honest and provide as much detail as possible in each field.

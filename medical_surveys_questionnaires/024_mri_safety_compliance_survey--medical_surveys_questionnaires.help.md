@@ -21,15 +21,15 @@ To complete this form, follow these steps:
 	+ Other
 * **Claustrophobia** (`claustrophobia`, Select Multiple, Optional):
 	+ None
-	+ True
+	+ Yes
 	+ False
 * **Ferromagnetic materials** (`ferromagnetic_materials`, Select Multiple, Optional):
 	+ None
-	+ True
+	+ Yes
 	+ False
 * **Other risks** (`other_risks`, Select Multiple, Optional):
 	+ None
-	+ True
+	+ Yes
 	+ False
 * **Claustrophobia question** (`claustrophobia_question`, Text, Optional): If you selected "Claustrophobia" under "risk_factors", describe your claustrophobia in this field.
 * **Other risks description** (`claustrophobia_question_other`, Text, Optional): If you selected "Other" under "risk_factors", describe your other risks in this field.
@@ -38,15 +38,15 @@ To complete this form, follow these steps:
 * **Date of scan question** (`mr_date_question`, Text, Optional): Confirm the date of your scheduled MRI scan.
 * **Time of scan** (`time_question`, Time, Optional): Confirm the time of your scheduled MRI scan.
 * **Claustrophobia answer** (`claustrophobia_answer`, Select One, Optional):
-	+ True
+	+ Yes
 	+ False
 	+ Unable to answer
 * **Ferromagnetic answer** (`ferromagnetic_answer`, Select One, Optional):
-	+ True
+	+ Yes
 	+ False
 	+ Unable to answer
 * **Other answer** (`other_answer`, Select One, Optional):
-	+ True
+	+ Yes
 	+ False
 	+ Unable to answer
 * **Other risks answer** (`claustrophobia_answer_other`, Text, Optional):

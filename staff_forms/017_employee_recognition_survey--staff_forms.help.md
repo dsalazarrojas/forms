@@ -30,22 +30,22 @@ This form is used to gather information about employee recognition programs, inc
 	+ Every few weeks
 * **Perceived Value Of Recognition Programs By Department** (`perceived_value_of_recognition_programs_by_department`, number, optional): Your perception of the value of recognition programs in your department on a scale of 1-5.
 * **Manager Support** (`manager_support`, select_multiple, optional): Whether your manager provides support for recognition events, such as:
-	+ True
+	+ Yes
 	+ False
 * **Recognition Events By Department** (`recognition_events_by_department`, select_multiple, optional): Whether recognition events occur in your department, such as:
-	+ True
+	+ Yes
 	+ False
 * **Total Recognition Events** (`total_recognition_events`, number, optional): The total number of recognition events you have received.
 * **Average Recognition Events** (`average_recognition_events`, number, optional): The average number of recognition events you receive per period.
 * **Average Recognition Events By Department** (`average_recognition_events_by_department`, number, optional): The average number of recognition events you receive per department.
 * **Manager Recognition Events** (`manager_recognition_events`, select_multiple, optional): Whether your manager receives recognition events, such as:
-	+ True
+	+ Yes
 	+ False
 * **Manager Recognition Events By Department** (`manager_recognition_events_by_department`, select_multiple, optional): Whether managers in your department receive recognition events, such as:
-	+ True
+	+ Yes
 	+ False
 * **Employee Recognition Events** (`employee_recognition_events`, select_multiple, optional): Whether you receive recognition events, such as:
-	+ True
+	+ Yes
 	+ False
 * **Date** (`date`, date, optional): The date you are filling out the form.
 * **Time** (`time`, time, optional): The time you are filling out the form.

@@ -134,8 +134,8 @@ inputSchema:
       hint: Did anyone see the accident
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 14
       name: witness_names
@@ -204,7 +204,7 @@ inputSchema:
       - Yes, Immediately
       - Yes, Within 1 Hour
       - Yes, Later
-      - 'False'
+      - 'No'
       required: true
     - id: 21
       name: photos_available
@@ -212,8 +212,8 @@ inputSchema:
       hint: Do you have photos of the incident
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 22
       name: reporter_name

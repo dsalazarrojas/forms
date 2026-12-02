@@ -42,7 +42,7 @@ To complete the form, follow these steps:
 * **Services You Are Interested In** (`services_interested`, select_multiple, required): Select the services you are interested in (Maintenance Scheduling, Tenant Portal, Work Order Management, Financial Management, Compliance Tracking, Energy Management, Reporting and Analytics).
 
 ### Currently Using Management System
-* **Currently Using Management System** (`current_system`, select_one, optional): If you are currently using a management system, select 'True', otherwise select 'False' or 'Unsure'.
+* **Currently Using Management System** (`current_system`, select_one, optional): If you are currently using a management system, select Yes, otherwise select No or 'Unsure'.
 
 ### Estimated Timeline
 * **Estimated Timeline for Full Setup** (`estimated_timeline`, select_one, optional): Select when you are ready to go live (Immediately, Within 1 Month, 1-3 Months, 3-6 Months, More than 6 Months).

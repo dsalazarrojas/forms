@@ -45,7 +45,7 @@ To complete this form, follow these steps:
 	+ Difficulty breathing
 * **Have you traveled outside of the home recently?** (`travel_history`, select_one, required): Answer 'True' if you have traveled outside of your home recently, or 'False' if you have not.
 * **Have you had contact with a person who tested positive for COVID-19?** (`contact_history`, select_one, required): Answer 'True' if you have had contact with someone who tested positive, or 'False' if not.
-* **Do you have any other health issues that you are not experiencing today?** (`symptoms_2`, select_one, optional): Answer 'True' if you have other health issues, or 'False' if not.
+* **Do you have any other health issues that you are not experiencing today?** (`symptoms_2`, select_one, optional): Answer Yes if you have other health issues, or No if not.
 * **Medical Condition** (`medical_condition`, text, optional): If you have a pre-existing medical condition, provide details here.
 * **Medication** (`medication`, text, optional): If you are taking any medication, provide details here.
 * **Vaccination** (`vaccination`, text, optional): If you have received any vaccinations, provide details here.

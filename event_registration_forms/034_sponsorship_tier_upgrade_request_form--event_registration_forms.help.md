@@ -28,4 +28,4 @@ To complete this form, follow these steps:
 * **Sponsor phone** (text, optional): This field is used to enter your phone number for the sponsor (if applicable).
 * **Upgrade details** (text, optional): This field is used to provide any additional information about your upgrade request.
 * **Review and comment** (text, optional): This field is used to add any review or comment for the event organizers.
-* **Confirm upgrade** (select_one, optional): This field is used to confirm that you're requesting a sponsorship tier upgrade by selecting "True" or "False".
+* **Confirm upgrade** (select_one, optional): This field is used to confirm that you're requesting a sponsorship tier upgrade by selecting Yes or No.

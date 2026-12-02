@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 	+ Excellent: The course was outstanding and exceeded your expectations.
 * **Comments**: This is the opportunity to provide any additional comments or thoughts about the course. Be as specific as possible to help improve future courses.
 * **Would you recommend this course?**: Indicate whether or not you would recommend the course to others. You can select one or more of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Additional Comments**: This is the opportunity to provide any additional comments or thoughts about the course that did not fit in the previous field. Be as specific as possible to help improve future courses.

@@ -11,7 +11,7 @@ To complete the leadership_network_feedback form, follow these steps:
 
 ## Field-by-Field Explanation
 * **Leadership Program Feedback** (`Leadership Program Feedback`, text, optional): This field is for providing general feedback about the leadership program. Please share your thoughts, suggestions, or comments about the program.
-* **Event Attendance** (`Event Attendance`, select_one, optional): This field asks if you attended the event or program. Select 'True' if you attended, 'False' if you did not.
+* **Event Attendance** (`Event Attendance`, select_one, optional): This field asks if you attended the event or program. Select Yes if you attended, No if you did not.
 * **Communication Channels** (`Communication Channels`, select_multiple, optional): This field asks which communication channels you have used or would like to use for future communication. Please select all that apply.
 * **Event Satisfaction** (`Event Satisfaction`, number, optional): This field asks you to rate your satisfaction with the event or program on a numerical scale. Please respond with a number between 1 and 5.
 * **Communication Effectiveness** (`Communication Effectiveness`, text, optional): This field is for providing feedback about the effectiveness of our communication. Please share your thoughts or suggestions.

@@ -43,14 +43,14 @@ To complete this form, simply answer each question honestly and thoroughly. If y
 	+ Other
 * **What do you like or dislike about the product?** (`question6`): Please enter your honest opinion about the product, including anything you liked or disliked about it.
 * **Can we use this information for marketing purposes?** (`question7`): Please select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **How did you contact us?** (`contact_info`): This field is optional and allows you to specify any contact method you used to reach out to us.
 * **Is this your first time purchasing from us?** (`question9`): Please select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **Can we follow up with you about your experience?** (`question10`): Please select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **How likely is it that you will recommend our product?** (`question11`): Please select one of the options:
 	+ Very likely

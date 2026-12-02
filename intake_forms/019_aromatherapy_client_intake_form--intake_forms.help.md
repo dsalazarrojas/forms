@@ -25,8 +25,8 @@ To complete this form, please follow these steps:
 * **Skin Type (14)** (`skin_type`, select_one, required): Select your skin type from the options: Normal, Dry, Oily, Combination, Sensitive, or Other.
 * **Skin Conditions or Sensitivities (15)** (`skin_conditions`, text, optional): If you have any skin conditions or sensitivities, such as eczema or psoriasis, please list them here.
 * **Cosmetic or Skincare Product Use (16)** (`cosmetic_use`, text, optional): If you use any cosmetics or skincare products, please list them here.
-* **Pregnancy Status (18)** (`pregnancy_status`, select_one, optional): Select your current pregnancy status from the options: False, True, Not sure, or Prefer not to say.
-* **Breastfeeding (19)** (`breastfeeding`, select_one, optional): Select your current breastfeeding status from the options: False, True, or Prefer not to say.
+* **Pregnancy Status (18)** (`pregnancy_status`, select_one, optional): Select your current pregnancy status from the options: No, Yes, Not sure, or Prefer not to say.
+* **Breastfeeding (19)** (`breastfeeding`, select_one, optional): Select your current breastfeeding status from the options: No, Yes, or Prefer not to say.
 * **Menstrual Cycle Status (20)** (`menstrual_cycle`, select_one, optional): Select your current menstrual cycle status from the options: Regular, Irregular, Irregular periods, Menopausal, or Post-menopausal.
 * **Contraindications Check (21)** (`contraindications_understand`, select_one, required): Select "Yes, I understand" if you're aware of aromatherapy contraindications.
 * **Awareness of Potential Medication Interactions (22)** (`medication_interactions`, select_one, required): Select "Yes, aware" if you're aware of potential medication interactions.

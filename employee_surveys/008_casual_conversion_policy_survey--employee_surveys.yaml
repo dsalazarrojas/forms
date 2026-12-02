@@ -26,8 +26,8 @@ inputSchema:
       hint: Are you aware of the conversion policy
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 4
@@ -70,8 +70,8 @@ inputSchema:
       hint: May an HR representative contact you
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
       name: anonymous_submission
@@ -79,8 +79,8 @@ inputSchema:
       hint: Select yes to withhold your name
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: additional_comments

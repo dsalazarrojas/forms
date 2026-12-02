@@ -50,7 +50,7 @@ To complete this form, follow these steps:
 * **Should Notification Be Sent** (`notification_sent`, select_one, optional): Select "Yes - In Honor" or "Yes - In Memory" if you want to send notification to the family of the person being honored.
 * **Notification Address** (`notification_address`, text, optional): If you selected "Yes - In Honor" or "Yes - In Memory", enter the address for the notification to be sent to.
 * **Is Your Employer Matching Gift** (`employer_match`, select_one, required): Select "True" if your employer is matching your donation.
-* **Employer Name** (`employer_name`, text, optional): If you selected "True" in the "Is Your Employer Matching Gift" field, enter the name of your employer.
+* **Employer Name** (`employer_name`, text, optional): If you selected Yes in the "Is Your Employer Matching Gift" field, enter the name of your employer.
 * **Are You Interested in Volunteering** (`volunteer_interest`, select_one, required): Select "True" if you are interested in volunteering.
 * **Volunteer Areas of Interest** (`volunteer_areas`, select_multiple, optional): Select all the areas you are interested in volunteering from the options provided.
 * **Communication Preferences** (`communication_preferences`, select_multiple, required): Select how you would like to receive updates from us.

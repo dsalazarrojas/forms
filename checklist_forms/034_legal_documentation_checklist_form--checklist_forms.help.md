@@ -9,7 +9,7 @@ To complete this form, follow these steps:
 
 1. Enter the **Company Name** (Field 1) - This is the name of the company or entity associated with the legal document.
 2. Enter the **Document Name and Version** (Field 2) - This is the title and version of the document being documented.
-3. Select the **Document Type and Status** (Field 3) - Choose the type and status of the document from the provided options (Active, Inactive, True, or False).
+3. Select the **Document Type and Status** (Field 3) - Choose the type and status of the document from the provided options (Active, Inactive, Yes, or No).
 4. Enter the **Date Created** (Field 4) - This is the date the document was created.
 5. Enter the **Date Due** (Field 5) - This is the date the document is due to be reviewed or completed.
 6. Enter the **Date Review** (Field 6) - This is the date the document was reviewed.

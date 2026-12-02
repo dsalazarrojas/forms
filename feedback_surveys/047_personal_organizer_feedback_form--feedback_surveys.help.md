@@ -38,7 +38,7 @@ To complete this form, simply fill out each field as follows:
   * **<name> how_would_you_rate </name>** (<type> number): This question asks about your rating of the Personal Organizer. Please rate your experience on a scale of 1-5.
 * **Have you used the Personal Organizer before?**
   * **<name> have_used_organizer_before </name>** (<type> select_one): This question is to check if you've used the Personal Organizer in the past.
-    + True
+    + Yes
     + False
 * **Email**
   * **<name> email </name>** (<type> email): If you'd like to be contacted for follow-up questions or discussions, enter your email address here.

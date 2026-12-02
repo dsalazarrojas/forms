@@ -117,8 +117,8 @@ inputSchema:
       hint: Previous noise complaints
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 12
       name: complaint_response
@@ -168,9 +168,9 @@ inputSchema:
       hint: Can you help address noise
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Maybe
-      - 'False'
+      - 'No'
       required: false
     - id: 17
       name: overall_satisfaction

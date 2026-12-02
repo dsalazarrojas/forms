@@ -35,7 +35,7 @@ This form is used to provide a detailed description of the goods being sold and 
 * **Return Policy**: (`return_policy`, `select_one`, `required`): Select the return policy.
 *   Options: No Returns, 7 Days, 14 Days, 30 Days, As Is Sale
 * **Warranty Included**: (`warranty_included`, `select_one`, `optional`): Select whether the purchase includes a warranty.
-*   Options: True, False, Partial
+*   Options: Yes, No, Partial
 * **I Acknowledge and Agree**: (`acknowledgment`, `select_one`, `required`): Confirm agreement to the terms of the sale.
 *   Options: I Agree, I Do Not Agree
 

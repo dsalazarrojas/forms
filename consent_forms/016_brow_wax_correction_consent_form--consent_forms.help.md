@@ -32,7 +32,7 @@ This form is designed for clients to provide informed consent for a brow wax cor
 * **Are you currently pregnant or nursing (Select One, Required)**: Choose one of the following options:
 	+ Yes, pregnant
 	+ Yes, nursing
-	+ False
+	+ No
 * **Your desired brow shape (Text, Optional)**: Describe the shape you want to achieve with your brow correction.
 * **Pain Sensitivity Level (Select One, Required)**: Choose one of the following options:
 	+ Low
@@ -43,6 +43,6 @@ This form is designed for clients to provide informed consent for a brow wax cor
 	+ I have questions
 * **I consent to the brow wax correction (Select One, Required)**: Choose one of the following options:
 	+ Yes, I consent
-	+ False
+	+ No
 * **Date of Consent (Date, Required)**: Enter the date you are giving consent for the brow wax correction.
 * **Note**: This form must be signed and dated by you to confirm your agreement to the brow wax correction.

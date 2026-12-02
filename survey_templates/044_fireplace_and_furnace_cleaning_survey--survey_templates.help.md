@@ -13,7 +13,7 @@ To complete this form, simply follow these steps:
 ## Field-by-Field Explanation
 - **Introduction** (`Introduction`, `note`, optional): This is a brief introduction to the survey. Please take a moment to read it and then proceed to the questions that follow.
 - **Satisfaction** (`Satisfaction`, `number`, optional): This question asks you to rate your level of satisfaction with the service. Please choose a rating from 1 (poor) to 10 (excellent).
-- **Repeat Booking** (`Repeat Booking`, `select_one`, optional): Please indicate if you would like to book the service again in the future. You can choose between "True" and "False".
+- **Repeat Booking** (`Repeat Booking`, `select_one`, optional): Please indicate if you would like to book the service again in the future. You can choose between Yes and No.
 - **Rating** (`Rating`, `number`, optional): This question allows you to provide a numerical rating of your experience. Please keep it brief and to the point.
 - **Comments** (`Comments`, `select_multiple`, optional): Share your thoughts and experiences with us. You can select multiple options from the list provided.
 - **Schedule Next** (`Schedule Next`, `date`, optional): If you'd like to book another appointment with us, please enter a date and time that suits you best.

@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 - **Preferred learning style** (`preferred_learning_style`, `select_one`, optional): Choose your preferred learning style (Visual, Auditory, Kinesthetic, Reading/Writing).
 - **Preferred feedback channels** (`feedback_channel_preference`, `select_multiple`, optional): Select your preferred channels for future feedback (Email, Chat, In-person, Survey).
 - **Recommend onboarding** (`would_recommend`, `select_one`, required): Indicate whether you would recommend this onboarding program to new hires (True, False).
-- **Anonymous feedback preference** (`anonymous_feedback`, `select_one`, optional): Choose whether you prefer to submit feedback anonymously (True, False).
+- **Anonymous feedback preference** (`anonymous_feedback`, `select_one`, optional): Choose whether you prefer to submit feedback anonymously (Yes, No).
 - **Improvement suggestions** (`improvement_suggestions`, `text`, optional): Provide any suggestions to improve the onboarding program.
 - **Additional comments or notes** (`additional_comments`, `text`, optional): Add any additional comments or notes.
 - **Feedback submission date** (`feedback_submission_date`, `date`, optional): Enter the date you're submitting this feedback.

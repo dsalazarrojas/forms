@@ -58,7 +58,7 @@ This survey is designed to gather information about your experiences, preference
 * **have_you_watched_history_documents** (select_multiple): Have you watched history documentaries? Please select all that apply (True, False, or Other (please specify)).
 
 ### 16. Do You Believe History is Fun?
-* **do_you_believe_history_is_fun** (select_one): Do you believe history is fun? Please select one of the following options: True, False.
+* **do_you_believe_history_is_fun** (select_one): Do you believe history is fun? Please select one of the following options: Yes, No.
 
 ### 17. Have You Participated in History Festivals?
 * **have_you_participated_in_history_festivals** (select_multiple): Have you participated in history festivals? Please select all that apply (True, False, or Other (please specify)).

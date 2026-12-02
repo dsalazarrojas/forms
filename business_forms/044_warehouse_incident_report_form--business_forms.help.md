@@ -39,8 +39,8 @@ To complete this form, follow these steps:
 * **Supervisor** (text): Sign and date the report with your supervisor's name and date.
 * **Incident Report Date** (date): Enter the date the report was completed.
 * **Incident Report Completed** (select_one): Confirm that the report is completed and accurate:
-	+ True
+	+ Yes
 	+ False
 * **Incident Report Review** (select_one): Confirm that the report has been reviewed:
-	+ True
+	+ Yes
 	+ False

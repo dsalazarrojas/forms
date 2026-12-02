@@ -7,7 +7,7 @@ The slate of officers voting form is designed for users to select their preferre
 To complete the form, follow these steps:
 
 1. Review and select the candidates you wish to vote for in the "Candidate List" field.
-2. Make your vote choice in the "Cast Vote" field, by selecting "True" or "False" depending on whether you want to vote for the selected candidate or not.
+2. Make your vote choice in the "Cast Vote" field, by selecting Yes or No depending on whether you want to vote for the selected candidate or not.
 3. Add any comments in the "Comments" field if desired.
 4. Review the form again and make sure all necessary information is filled out.
 5. Submit the form when ready by selecting "Submit Voting Form".

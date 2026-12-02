@@ -23,7 +23,7 @@ To complete this form, please follow these steps:
 * **Project Duration** (`Project Duration`, `number`, required): Enter the duration of the project in days.
 
 ### Page 5: Project Type
-* **Project Type** (`Project Type`, `select_one`, optional): Select 'True' if the project is a type of project that is relevant to this survey.
+* **Project Type** (`Project Type`, `select_one`, optional): Select Yes if the project is a type of project that is relevant to this survey.
 
 ### Page 6: Project Status
 * **Project Status** (`Project Status`, `select_one`, optional): Select 'Active' if the project is active, 'Inactive' otherwise.
@@ -35,25 +35,25 @@ To complete this form, please follow these steps:
 * **Time Period** (`Time Period`, `time`, required): Enter the time period for which the cost efficiency score is valid.
 
 ### Page 9: Cost Center
-* **Cost Center** (`Cost Center`, `select_one`, optional): Select 'True' if the project has a cost center.
+* **Cost Center** (`Cost Center`, `select_one`, optional): Select Yes if the project has a cost center.
 
 ### Page 10: Cost
 * **Cost** (`Cost`, `number`, required): Enter the cost of the project.
 
 ### Page 11: Efficiency
-* **Efficiency** (`Efficiency`, `select_multiple`, optional): Select 'True' if the project has efficiency.
+* **Efficiency** (`Efficiency`, `select_multiple`, optional): Select Yes if the project has efficiency.
 
 ### Page 12: Additional Comments
 * **Additional Comments** (`Additional Comments`, `note`, required): Enter any additional comments about the project.
 
 ### Page 13: Project Manager
-* **Project Manager** (`Project Manager`, `select_one`, optional): Select 'True' if the project is managed by a project manager.
+* **Project Manager** (`Project Manager`, `select_one`, optional): Select Yes if the project is managed by a project manager.
 
 ### Page 14: Project Team
-* **Project Team** (`Project Team`, `select_multiple`, optional): Select 'True' if the project team is involved.
+* **Project Team** (`Project Team`, `select_multiple`, optional): Select Yes if the project team is involved.
 
 ### Page 15: Project Location
-* **Project Location** (`Project Location`, `select_one`, optional): Select 'True' if the project is located.
+* **Project Location** (`Project Location`, `select_one`, optional): Select Yes if the project is located.
 
 ### Page 16: Page 16
 * **Page 16** (`Page 16`, `number`, required): Enter the page number 16.

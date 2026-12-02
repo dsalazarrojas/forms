@@ -36,57 +36,57 @@ To complete this form, simply select the appropriate answers to each question ba
   - Yes, thoroughly
   - Yes, adequately
   - Partially
-  - False
+  - No
 - **I understand the procedure and its steps** (`procedure_understanding`, select_one, required): Check if you understand the procedure:
-  - True
+  - Yes
   - Mostly
   - Somewhat
   - False
 - **Expected results have been discussed** (`expected_results`, select_one, required): Check if expected results have been discussed:
-  - True
+  - Yes
   - Partially
   - False
 - **I have realistic expectations about results** (`results_expectations`, select_one, required): Check if you have realistic expectations about results:
-  - True
+  - Yes
   - Mostly
   - Somewhat
   - False
 - **Recovery time has been explained** (`recovery_time`, select_one, required): Check if recovery time has been explained:
-  - True
+  - Yes
   - False
   - Partially
 - **I understand the recovery process** (`recovery_understanding`, select_one, required): Check if you understand the recovery process:
-  - True
+  - Yes
   - Mostly
   - Somewhat
   - False
 - **Risks and complications have been discussed** (`risks_discussed`, select_one, required): Check if risks and complications have been discussed:
   - Yes, thoroughly
   - Yes, briefly
-  - False
+  - No
 - **I understand the risks and complications** (`risks_understanding`, select_one, required): Check if you understand the risks and complications:
-  - True
+  - Yes
   - Mostly
   - Somewhat
   - False
 - **Common side effects explained** (`common_side_effects`, select_one, required): Check if common side effects have been explained:
-  - True
+  - Yes
   - Partially
   - False
 - **Downtime requirements have been explained** (`downtime_requirements`, select_one, required): Check if downtime requirements have been explained:
-  - True
+  - Yes
   - False
   - Partially
 - **I have disclosed my complete medical history** (`medical_history_disclosure`, select_one, required): Check if you have disclosed your complete medical history:
-  - True
+  - Yes
   - False
   - Mostly
 - **I have disclosed all current medications** (`medications_disclosed`, select_one, required): Check if you have disclosed all current medications:
-  - True
+  - Yes
   - False
   - Partially
 - **I have disclosed all known allergies** (`allergies_disclosed`, select_one, required): Check if you have disclosed all known allergies:
-  - True
+  - Yes
   - False
   - Have No Known Allergies
 - **I am not pregnant or nursing** (`pregnancy_status`, select_one, required): Check if you are not pregnant or nursing:
@@ -95,11 +95,11 @@ To complete this form, simply select the appropriate answers to each question ba
   - Incorrect - I am Nursing
   - Not Applicable
 - **Alternative treatment options have been discussed** (`alternative_options_discussed`, select_one, required): Check if alternative treatment options have been discussed:
-  - True
+  - Yes
   - False
   - Not Applicable
 - **All my questions have been answered** (`questions_answered`, select_one, required): Check if all your questions have been answered:
-  - True
+  - Yes
   - False
   - Have No Further Questions
 - **I give informed consent for this procedure** (`informed_consent`, select_one, required): Check if you give your informed consent:

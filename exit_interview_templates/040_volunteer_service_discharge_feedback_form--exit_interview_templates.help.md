@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 * **Reason For Leaving** (`reason_for_leaving`, `text`, **required**): Please enter a brief description of why you are discharging your volunteer service.
 * **Comments** (`comments`, `text`, **required**): Please provide any additional comments or suggestions for improvement.
 * **Would you recommend this volunteer opportunity?** (`recommendation`, `select_one`, **required**): Choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

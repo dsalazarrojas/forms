@@ -37,9 +37,9 @@ inputSchema:
       hint: Yes likely maybe no
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Maybe
-      - 'False'
+      - 'No'
       required: false
     - id: 6
       name: redeem_method
@@ -56,8 +56,8 @@ inputSchema:
       hint: Optional subscription
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 8
       name: terms_acknowledgement

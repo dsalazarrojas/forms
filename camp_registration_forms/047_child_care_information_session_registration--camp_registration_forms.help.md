@@ -42,7 +42,7 @@ To complete this form, follow the instructions below:
 	+ Group information session
 	+ No preference
 * **Facility tour** (`facility_visit`, select_one): Select whether you would like a facility tour:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Type of care interested in** (`care_type_interest`, select_multiple): Select all the types of care you are interested in:

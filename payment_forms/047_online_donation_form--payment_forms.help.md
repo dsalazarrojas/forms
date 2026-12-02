@@ -23,4 +23,4 @@ To complete the form, follow these steps:
 	+ **Check**: A payment made via check, which will be mailed to our organization.
 	+ **Credit Card**: A payment made using your credit card.
 * **Notes** (`notes`, note, optional): If you have any additional comments or notes regarding your donation, you may enter them here.
-* **Confirm Donation** (`confirm_donation`, select_one, optional): To confirm your donation, select "True" from the dropdown.
+* **Confirm Donation** (`confirm_donation`, select_one, optional): To confirm your donation, select Yes from the dropdown.

@@ -35,7 +35,7 @@ To complete this form, simply fill out the required fields with your information
 	+ Only With Approval
 * **Allow Photo With Testimonial** (`testimonial_use`, `select_one`, not required): If you would like to be quoted in photos, please select 'True'.
 * **Allow Commercial Use** (`commercial_use`, `select_one`, required): Please select whether you are comfortable with commercial use of your photos:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Duration of Release** (`duration_of_release`, `select_one`, required): Please select the duration of this authorization:
 	+ One Year
@@ -60,6 +60,6 @@ To complete this form, simply fill out the required fields with your information
 	+ No Please Explain
 * **Liability Release** (`liability_release`, `select_one`, required): Please select whether you release the space from photo-related claims:
 	+ Yes I Release
-	+ 'False'
+	+ No
 * **Date of Agreement** (`agreement_date`, `date`, required): Please select the current date as the date of this agreement.
 * **Additional Comments or Restrictions** (`additional_comments`, `text`, not required): If you have any specific conditions or concerns, please enter them here.

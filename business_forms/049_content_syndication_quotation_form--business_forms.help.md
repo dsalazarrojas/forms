@@ -69,7 +69,7 @@ To complete this form, please fill out all the required fields. The form has mul
 - **SEO Requirements** (15, select_one, required): Choose your SEO preferences.
   * Yes, full SEO
   * Yes, basic SEO
-  * 'False'
+  * No
   * Not Sure
 - **Analytics and Reporting** (16, select_one, required): Select your analytics and reporting preferences.
   * Comprehensive analytics

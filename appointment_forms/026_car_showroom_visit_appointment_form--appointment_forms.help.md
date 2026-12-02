@@ -13,7 +13,7 @@ To complete this form, please follow these steps:
 7. Select the type of vehicle you are looking for from the options provided in the "Preferred vehicle type" field.
 8. Choose your budget range from the options provided in the "Budget range" field.
 9. Indicate if you have a vehicle to trade-in by selecting "True" or "False" in the "Do you have a vehicle to trade in?" field.
-10. Check if you are interested in financing options by selecting "True" or "False" in the "Interested in financing options?" field.
+10. Check if you are interested in financing options by selecting Yes or No in the "Interested in financing options?" field.
 11. Select your preferred salesperson (if desired) in the "Salesperson preference" field.
 12. Choose your preferred vehicle type (new or used) in the "New or used vehicle?" field.
 13. If desired, specify up to 3 most important features in the "Most important features" field.

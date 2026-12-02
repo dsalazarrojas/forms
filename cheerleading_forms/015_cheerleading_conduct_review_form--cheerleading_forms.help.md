@@ -114,10 +114,10 @@ To complete this form, please follow these steps:
 * **26. Cheerleader Response**: Write a response from the cheerleader, if applicable.
 * **27. Reviewer Confirmation**: Select one of the following:
 	+ Yes, I confirm
-	+ 'False'
+	+ No
 * **28. Cheerleader Acknowledgment**: Select one of the following:
 	+ Yes, I acknowledge
-	+ 'False'
+	+ No
 	+ Not available
 
 ## Tips

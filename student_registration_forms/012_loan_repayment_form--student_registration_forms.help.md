@@ -8,18 +8,18 @@ To complete this form, please follow the steps outlined above. Review the loan a
 
 ## Field-by-Field Explanation
 
-* **loan_amount** (Loan Amount, Number, Required/Optional: False): The total amount of the loan being repaid. This should be filled out accurately and clearly.
-* **issuer** (Issuer, Select One, Required/Optional: False): The name of the issuer of the loan. Please select the appropriate issuer from the dropdown list.
-* **interest_rate** (Interest Rate, Number, Required/Optional: False): The interest rate of the loan. This field is not applicable for many types of loans.
-* **repayment_date** (Repayment Date, Date, Required/Optional: False): The date of the loan repayment. Please ensure this date is accurate and corresponds to the actual repayment date.
-* **repayment_frequency** (Repayment Frequency, Select Multiple, Required/Optional: False): The frequency of the loan repayment. Please select one or more of the options provided.
-* **total_repayment** (Total Repayment, Number, Required/Optional: False): The total amount repaid for the loan. This field is not necessary for many types of loans.
-* **additional_info** (Additional Information, Note, Required/Optional: False): Any additional information about the loan repayment. Please use this field to provide any relevant details.
-* **issuer_email** (Issuer Email, Email, Required/Optional: False): The email address of the issuer of the loan. Please ensure this email is accurate and up-to-date.
-* **issuer_phone** (Issuer Phone, Text, Required/Optional: False): The phone number of the issuer of the loan. Please enter the correct phone number.
-* **issuer_name** (Issuer Name, Text, Required/Optional: False): The name of the issuer of the loan. Please enter the correct name.
-* **issuer_address** (Issuer Address, Text, Required/Optional: False): The address of the issuer of the loan. Please enter the correct address.
-* **issuer_note** (Issuer Note, Note, Required/Optional: False): Any additional information about the issuer. Please use this field to provide any relevant details.
+* **loan_amount** (Loan Amount, Number, Required/Optional: No): The total amount of the loan being repaid. This should be filled out accurately and clearly.
+* **issuer** (Issuer, Select One, Required/Optional: No): The name of the issuer of the loan. Please select the appropriate issuer from the dropdown list.
+* **interest_rate** (Interest Rate, Number, Required/Optional: No): The interest rate of the loan. This field is not applicable for many types of loans.
+* **repayment_date** (Repayment Date, Date, Required/Optional: No): The date of the loan repayment. Please ensure this date is accurate and corresponds to the actual repayment date.
+* **repayment_frequency** (Repayment Frequency, Select Multiple, Required/Optional: No): The frequency of the loan repayment. Please select one or more of the options provided.
+* **total_repayment** (Total Repayment, Number, Required/Optional: No): The total amount repaid for the loan. This field is not necessary for many types of loans.
+* **additional_info** (Additional Information, Note, Required/Optional: No): Any additional information about the loan repayment. Please use this field to provide any relevant details.
+* **issuer_email** (Issuer Email, Email, Required/Optional: No): The email address of the issuer of the loan. Please ensure this email is accurate and up-to-date.
+* **issuer_phone** (Issuer Phone, Text, Required/Optional: No): The phone number of the issuer of the loan. Please enter the correct phone number.
+* **issuer_name** (Issuer Name, Text, Required/Optional: No): The name of the issuer of the loan. Please enter the correct name.
+* **issuer_address** (Issuer Address, Text, Required/Optional: No): The address of the issuer of the loan. Please enter the correct address.
+* **issuer_note** (Issuer Note, Note, Required/Optional: No): Any additional information about the issuer. Please use this field to provide any relevant details.
 
 ## Tips
 - Double-check your entries for accuracy before submitting the form.

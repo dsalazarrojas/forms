@@ -54,7 +54,7 @@ To complete this form, please follow these steps:
 	+ Not yet scheduled
 * **Data Security Agreement** (`security_agreement`, select_one, required): Acknowledge that you have read and understood the data security agreement. Options are:
 	+ Yes, acknowledged
-	+ False
+	+ No
 * **Multi-Factor Authentication** (`multi_factor_auth`, select_one, required): Confirm that you have enabled multi-factor authentication. Options are:
 	+ Yes, enabled
 	+ Will enable during onboarding

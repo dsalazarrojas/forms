@@ -47,7 +47,7 @@ This form is designed to assist contractors in submitting their construction bid
 	+ Yes, 1 Year
 	+ Yes, 2 Years
 	+ Yes, 5 Years
-	+ False
+	+ No
 * **Bid Validity Period** (`bid_validity`): How long this bid remains valid. (Select from dropdown menu.)
 	+ 30 days
 	+ 60 days

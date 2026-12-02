@@ -30,7 +30,7 @@ To complete this form, follow the steps below:
 * **Additional comments** (`additional_comments`, text, optional): Use this field to provide any additional information or feedback.
 * **Feedback** (`feedback`, text, optional): Provide any feedback or suggestions you may have.
 * **Follow up** (`follow_up`, select_one, optional): Select when you would like to be followed up.
-	+ True
+	+ Yes
 	+ False
 * **Comments** (`comments`, text, optional): Provide any additional comments or feedback.
 * **Contact person** (`contact_person`, select_one, optional): Select who the contact person should be.

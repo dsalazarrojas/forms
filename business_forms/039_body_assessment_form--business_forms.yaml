@@ -187,7 +187,7 @@ inputSchema:
       hint: Are you pregnant or nursing?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, Pregnant
       - Yes, Nursing
       - Not Applicable
@@ -198,8 +198,8 @@ inputSchema:
       hint: Do you need a consultation?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: terms_acceptance

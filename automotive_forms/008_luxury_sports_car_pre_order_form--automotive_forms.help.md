@@ -33,11 +33,11 @@ The Luxury Sports Car Pre Order Form is designed to collect information from cus
 * **Deposit** (number): Enter the deposit amount you are willing to pay.
 * **Total Price** (number): Enter the total price you are willing to pay.
 * **Is Ready to Drive** (select_one): Check if you are ready to drive the vehicle.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Is Insurance** (select_one): Check if you have insurance.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Is Fleet Owned** (select_one): Check if you own a fleet.
-	+ Options: True, False
+	+ Options: Yes, No
 * **Date** (date): Enter the date you would like to take delivery of the vehicle.
 * **Time** (time): Enter the time you would like to take delivery of the vehicle.
 * **Message** (note): Enter any additional comments or messages you may have.

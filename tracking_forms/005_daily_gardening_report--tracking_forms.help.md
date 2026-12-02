@@ -29,7 +29,7 @@ To complete this form, follow these steps:
 * **Watering Amount** (7, number, required): Enter the amount of water used.
 * **Site Details** (8, text, required): Enter any site details, such as weather conditions or observations.
 * **Photo Taken** (9, select_one, required): Was a photo taken?
-	+ True
+	+ Yes
 	+ False
 * **Site Notes** (10, select_multiple, required): Check any site notes:
 	+ Good

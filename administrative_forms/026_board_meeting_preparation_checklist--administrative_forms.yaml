@@ -30,8 +30,8 @@ inputSchema:
       hint: Has agenda been sent to members
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: materials_prepared
@@ -39,8 +39,8 @@ inputSchema:
       hint: All supporting materials ready
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: room_booked
@@ -48,8 +48,8 @@ inputSchema:
       hint: Confirm venue booking
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: av_checked
@@ -57,8 +57,8 @@ inputSchema:
       hint: Audio visual readiness
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: refreshments_arranged
@@ -66,8 +66,8 @@ inputSchema:
       hint: Catering or refreshments arranged
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 9
       name: additional_notes

@@ -10,16 +10,16 @@ The "stem_trip_passport_information" form is designed to collect critical inform
 ## Field-by-Field Explanation
 
 ### Passport Details (Page 1, Field 1)
-* **Passport Details** (`Passport Details`, `text`, required/optional: False): This field is for collecting passport details. Please enter your passport number, country of issue, and any other relevant information.
+* **Passport Details** (`Passport Details`, `text`, required/optional: No): This field is for collecting passport details. Please enter your passport number, country of issue, and any other relevant information.
 
 ### Participant Contact (Page 1, Field 2)
-* **Participant Contact** (`Participant Contact`, `text`, required/optional: False): This field is for providing contact information of the participant. Enter the participant's name, phone number, and email address to keep them in touch.
+* **Participant Contact** (`Participant Contact`, `text`, required/optional: No): This field is for providing contact information of the participant. Enter the participant's name, phone number, and email address to keep them in touch.
 
 ### Emergency Contact (Page 1, Field 3)
-* **Emergency Contact** (`Emergency Contact`, `text`, required/optional: False): In the event of an emergency, enter the contact information of a person who should be contacted.
+* **Emergency Contact** (`Emergency Contact`, `text`, required/optional: No): In the event of an emergency, enter the contact information of a person who should be contacted.
 
 ### Participant Emergency (Page 1, Field 4)
-* **Participant Emergency** (`Participant Emergency`, `text`, required/optional: False): If you have any medical conditions or other critical information, please provide it here to ensure proper emergency response.
+* **Participant Emergency** (`Participant Emergency`, `text`, required/optional: No): If you have any medical conditions or other critical information, please provide it here to ensure proper emergency response.
 
 ## Tips
 * Use clear and concise language when filling out the form.

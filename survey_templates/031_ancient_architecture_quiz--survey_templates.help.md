@@ -25,4 +25,4 @@ This form is a quiz designed to test your knowledge of ancient architectural str
 * **What is a widely accepted theory for the purpose of Stonehenge?** (`purpose_of_stonehenge`, Select One, required): Choose a widely accepted theory for the purpose of Stonehenge. The options are: Astronomical Observatory, Burial Site, Market, and Palace.
 * **Briefly describe the impact of the Roman Arch on ancient construction.** (`describe_the_roman_arch_impact`, Text, required): Provide a brief explanation of the impact of the Roman Arch on ancient construction.
 * **-- Finalize --** (`section_finalize`, Note, None): This section indicates the end of the quiz.
-* **Would you like to see your score immediately after submission?** (`send_score_immediately`, Select One, required): Choose whether you want to see your score immediately after submission. The options are: True and False.
+* **Would you like to see your score immediately after submission?** (`send_score_immediately`, Select One, required): Choose whether you want to see your score immediately after submission. The options are: Yes and No.

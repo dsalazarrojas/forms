@@ -43,11 +43,11 @@ To complete this form, please follow these steps:
 	+ On time
 	+ Delayed
 * **Was the packaging intact upon arrival?** (`packaging_condition`, select_one, required): Was the packaging of the chips intact upon arrival:
-	+ True
+	+ Yes
 	+ False
 * **Would you recommend our chips to others?** (`recommend_friends`, select_one, required): Rate how likely you are to recommend our chips:
 	+ Definitely
 	+ Probably
 	+ Not sure
-	+ False
+	+ No
 * **Any suggestions for improvement?** (`improvement_suggestions`, text, optional): If you have any other comments or suggestions, please enter them here.

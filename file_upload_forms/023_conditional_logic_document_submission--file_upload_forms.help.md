@@ -23,7 +23,7 @@ The "Conditional Logic Document Submission" form is designed to gather and manag
 * **Upload instructions** (4, note, required if document type selected): Provide specific instructions for the upload based on the selected document type.
 * **File upload reference** (5, text, required): Enter the reference or identifier of the uploaded file.
 * **Description of document** (6, text, optional): Briefly describe the uploaded document.
-* **Do you require assistance with your upload** (7, select_one, optional): If you need help with the upload, select "True".
+* **Do you require assistance with your upload** (7, select_one, optional): If you need help with the upload, select Yes.
 * **Additional documents** (8, text, optional): List any other files to be submitted.
 * **Confidentiality notice** (9, note, optional): Read and acknowledge the notice about document handling.
 * **Submission reference** (10, text, optional): Provide a unique reference for tracking purposes.

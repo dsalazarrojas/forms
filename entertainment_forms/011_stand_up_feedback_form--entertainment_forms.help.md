@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 - **What was the quality of the performance?** (`stand_up_feedback_form_1`, text, required): Answer this question to let us know how much you enjoyed the performance. Please provide a brief description of your experience.
-- **Were the performers funny?** (`stand_up_feedback_form_2`, select_one, optional): Choose 'True' if you found the performers funny, or 'False' if you didn't.
+- **Were the performers funny?** (`stand_up_feedback_form_2`, select_one, optional): Choose Yes if you found the performers funny, or No if you didn't.
 - **Date** (`stand_up_feedback_form_3`, date, optional): Enter the date of the event you attended.
 - **Time** (`stand_up_feedback_form_4`, time, required): Enter the time of the event you attended.
 - **Your Email** (`stand_up_feedback_form_5`, email, required): Enter your email address so we can follow up with you.

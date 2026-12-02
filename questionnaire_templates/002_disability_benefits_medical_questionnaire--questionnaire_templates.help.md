@@ -42,7 +42,7 @@ This form is used to collect information about an individual's medical history a
 * **Job Title** (`job_title`, text, optional): Enter your job title.
 * **Job Duties** (`job_duties`, text, optional): Describe your job duties or responsibilities.
 * **Benefits Enrolled** (`benefits_enrolled`, select_multiple, optional): Select from the options:
-	+ True
+	+ Yes
 	+ False
 	+ Undetermined
 

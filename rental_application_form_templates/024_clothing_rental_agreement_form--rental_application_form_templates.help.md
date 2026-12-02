@@ -40,7 +40,7 @@ To complete this form, follow these steps:
 * **-- Rental Terms and Conditions --** (`section_terms`, note, required): This section contains important terms and conditions.
 * **Damage Assessment** (`damage_assessment`, select_one, required): Agree to return the item in the same condition.
 	+ Yes, I agree
-	+ False
+	+ No
 * **Late Return Policy** (`late_return_policy`, number, optional): Enter the late return charge per day.
 * **Who is Responsible for Cleaning** (`cleaning_responsibility`, select_one, required): Choose who is responsible for cleaning the garment.
 	+ Renter responsible

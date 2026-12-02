@@ -19,7 +19,7 @@ This form is designed to collect information from individuals interested in prom
 * **Tell us more about your background in promotion or community work** (`background_experience_text`, text, required): Share with us your experience in promotion or community work.
 * **Weekly hours you can dedicate to promotion** (`weekly_hours_dedication`, select_one, required): Choose how many hours you can dedicate to promotion per week.
 * **Do you have a significant social media following?** (`social_media_following_check`, select_one, required): Answer 'True' if you have a significant social media following.
-* **Please provide your social media handles** (`social_media_handles_info`, text, optional): If you answered 'True' above, please provide your social media handles.
+* **Please provide your social media handles** (`social_media_handles_info`, text, optional): If you answered Yes above, please provide your social media handles.
 * **Would you like to join our promotional strategy team?** (`strategy_team_interest`, select_one, required): Help us plan and coordinate campaigns by answering 'Yes - I'm in!'.
 * **Other ways you'd like to support the community** (`additional_support_ideas_text`, text, optional): Share with us any other ways you'd like to support the community.
 * **I agree to be contacted for promotional opportunities** (`contact_consent_agreement`, select_one, required): Confirm that you're willing to be contacted for promotional opportunities.

@@ -65,8 +65,8 @@ inputSchema:
       hint: Is there a follow-up action item?
       type: checkbox
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 10
       name: next_meeting_date
@@ -88,8 +88,8 @@ inputSchema:
       hint: Is there a meeting location change?
       type: checkbox
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 13
       name: meeting_topic
@@ -104,8 +104,8 @@ inputSchema:
       hint: What is the meeting question?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: question_15

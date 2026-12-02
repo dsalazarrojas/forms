@@ -23,7 +23,7 @@ The Basketball Camp Registration Form is used to collect information about stude
 * **Camp session** (`camp_session_select`, select_one, required): Select the camp session the student will attend (Morning, Afternoon, Full Day, or Multi-Week).
 * **Camp start date** (`camp_start_date`, date, required): Enter the start date of the camp session.
 * **Skill level** (`skill_level`, select_one, required): Choose the student's skill level (Beginner, Intermediate, or Advanced).
-* **Attended basketball camp before?** (`previous_camp`, select_one, optional): Select 'True' if the student has attended a basketball camp before. Otherwise, select 'False'.
+* **Attended basketball camp before?** (`previous_camp`, select_one, optional): Select Yes if the student has attended a basketball camp before. Otherwise, select No.
 * **Any health conditions or injuries?** (`health_conditions`, text, optional): Provide information about any health conditions or injuries the student may have.
 * **Allergies (if any)** (`allergies`, text, optional): List any allergies the student may have.
 * **Any medication needed during camp?** (`medication_needed`, text, optional): List any medication the student may need during the camp.

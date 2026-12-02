@@ -40,16 +40,16 @@ Please follow these steps to complete the form:
 	+ Other Vision Condition 2
 	+ Other Vision Condition 3
 * **Do You Smoke** (`glaucoma_and_vision_screening_form_page11`): Please select:
-	+ True
+	+ Yes
 	+ False
 * **Do You Drink** (`glaucoma_and_vision_screening_form_page12`): Please select:
-	+ True
+	+ Yes
 	+ False
 * **Do You Have A Family History Of Diabetes** (`glaucoma_and_vision_screening_form_page13`): Please select:
-	+ True
+	+ Yes
 	+ False
 * **Do You Have A Family History Of Heart Disease** (`glaucoma_and_vision_screening_form_page14`): Please select:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

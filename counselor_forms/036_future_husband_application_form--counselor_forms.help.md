@@ -55,4 +55,4 @@ To complete this form, simply follow these steps:
 * **Future Husband Couch Potato Status**: Choose a level of physical activity you prefer for your future husband.
 	+ Options: Active, Somewhat Active, Very Inactive
 * **Future Husband Ever Married**: Select a status regarding marriage.
-	+ Options: True, False, Undecided
+	+ Options: Yes, No, Undecided

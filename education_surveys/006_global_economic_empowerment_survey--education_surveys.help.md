@@ -57,7 +57,7 @@ The Global Economic Empowerment Survey is designed to collect data on household 
 	+ Informal
 	+ Other (please specify)
 * **Financial Support** (`financial_support`, select_multiple, required: false): This question asks about the household's access to financial support. Please select all that apply:
-	+ True
+	+ Yes
 	+ False
 * **Income** (`income`, number, required: false): This question asks for the household income. Please enter a numerical value.
 

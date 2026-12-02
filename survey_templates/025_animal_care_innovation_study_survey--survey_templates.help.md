@@ -84,7 +84,7 @@ The Animal Care Innovation Study Survey is designed to gather insights from anim
 	+ Yes - actively participate
 	+ Yes - if relevant
 	+ Maybe - depends on study
-	+ False
+	+ No
 * **Are You Interested in Collaborating with Other Professionals?** (`collaboration_interest`, `select_one`, Optional): Select your collaboration level:
 	+ Yes - very interested
 	+ Yes - somewhat interested
@@ -111,7 +111,7 @@ The Animal Care Innovation Study Survey is designed to gather insights from anim
 * **Would You Be Willing to Share Your Experiences in an Interview?** (`willing_share`, `select_one`, Optional): Select your willingness to share your experiences:
 	+ Yes - happy to share
 	+ Yes - with conditions
-	+ False
+	+ No
 * **Additional Comments or Insights** (`additional_comments`, `text`, Optional): Provide any additional comments or insights about the survey or your experiences.
 
 ## Tips

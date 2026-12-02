@@ -39,7 +39,7 @@ The Blood Pressure Calculator is a form designed to help individuals track and a
 * **Pulse Pressure** (`pulse_pressure`, number, optional): Calculate as the difference between systolic and diastolic pressures.
 * **Mean Arterial Pressure** (`map_calculation`, number, optional): The calculated mean arterial pressure.
 * **Current Symptoms** (`symptoms`, select_multiple, optional): Select all symptoms you are currently experiencing (None, Headache, Dizziness, Chest Pain, Shortness of Breath, Blurred Vision, Nausea).
-* **Blood Pressure Medications** (`medications`, select_one, optional): Indicate whether you are taking blood pressure medication (True, False).
+* **Blood Pressure Medications** (`medications`, select_one, optional): Indicate whether you are taking blood pressure medication (Yes, No).
 * **Medication List** (`medication_list`, text, optional): List the blood pressure medications you are currently taking.
 * **Medical Conditions** (`medical_conditions`, text, optional): List any related medical conditions.
 * **Notify Doctor** (`doctor_notification`, select_one, optional): Indicate whether your doctor should be notified (Yes Please Notify, No I Will Contact, Not Needed).

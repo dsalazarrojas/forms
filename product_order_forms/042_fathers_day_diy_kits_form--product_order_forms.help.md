@@ -12,8 +12,8 @@ To complete this form, please follow these steps:
 5. Once you've filled out all fields, click the "Submit" button to send us your details.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, Text, Required/Optional: False): Please enter your first name as it appears on your identification documents. This will help us personalize your gift.
-* **Last Name** (`last_name`, Text, Required/Optional: False): Please enter your last name as it appears on your identification documents. This will help us personalize your gift.
-* **Address** (`address`, Text, Required/Optional: False): Please enter your full address to ensure we can contact you with any updates or information about your order.
-* **Email** (`email`, Email, Required/Optional: False): Please enter a valid email address where we can send you confirmation emails about your order.
-* **Phone** (`phone`, Text, Required/Optional: False): If you have a phone number, please enter it to help us contact you quickly about your order.
+* **First Name** (`first_name`, Text, Required/Optional: No): Please enter your first name as it appears on your identification documents. This will help us personalize your gift.
+* **Last Name** (`last_name`, Text, Required/Optional: No): Please enter your last name as it appears on your identification documents. This will help us personalize your gift.
+* **Address** (`address`, Text, Required/Optional: No): Please enter your full address to ensure we can contact you with any updates or information about your order.
+* **Email** (`email`, Email, Required/Optional: No): Please enter a valid email address where we can send you confirmation emails about your order.
+* **Phone** (`phone`, Text, Required/Optional: No): If you have a phone number, please enter it to help us contact you quickly about your order.

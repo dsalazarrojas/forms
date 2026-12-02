@@ -36,7 +36,7 @@ The Appliance Security Inspection Checklist is a tool for security inspectors to
 
 13. Select the **Priority Level**: Choose the urgency level for corrective actions from the options (Critical - Immediate Action Required, High - Action Within 24 Hours, Medium - Action Within 7 Days, Low - Schedule for Maintenance).
 
-14. Check if a **Follow-up Required**: Select whether a follow-up inspection is needed from the options (True, False).
+14. Check if a **Follow-up Required**: Select whether a follow-up inspection is needed from the options (Yes, No).
 
 15. Schedule a **Follow-up Date**: Enter the scheduled date for a follow-up inspection, if necessary.
 

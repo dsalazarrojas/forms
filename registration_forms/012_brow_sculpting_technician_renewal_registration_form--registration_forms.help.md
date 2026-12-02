@@ -53,6 +53,6 @@ This form is designed to collect and validate information from brow sculpting te
 	+ PayPal
 * **Renewal Registration Fee** (`renewal_fee`, number, *): Enter the amount due for the renewal registration.
 * **Background Check Status** (`background_check`, select_one, *): Confirm the status of your background check.
-	+ 'True'
+	+ Yes
 	+ In Progress
 	+ Need to Complete

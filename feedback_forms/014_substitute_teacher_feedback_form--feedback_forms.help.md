@@ -22,10 +22,10 @@ To complete this form, simply follow these steps:
   - Poor
 - **Additional Feedback** (`feedback`, `text`, required/optional): Provide any additional comments or suggestions you have about your experience with the teacher.
 - **Lesson Plan Provided** (`lesson_plan`, `select_multiple`, required/optional): Check the options that best describe the quality of the lesson plan provided by the teacher. Options include:
-  - True
+  - Yes
   - False
 - **Materials Provided** (`materials`, `select_multiple`, required/optional): Check the options that best describe the quality of the materials provided by the teacher. Options include:
-  - True
+  - Yes
   - False
 - **Classroom Environment** (`classroom_environment`, `select_multiple`, required/optional): Check the options that best describe the classroom environment during your experience with the teacher. Options include:
   - Good
@@ -49,7 +49,7 @@ To complete this form, simply follow these steps:
   - Neutral
   - Poor
 - **Feedback to Principal** (`feedback_to_principal`, `select_multiple`, required/optional): Check if you would like to provide feedback to the principal about your experience. Options include:
-  - True
+  - Yes
   - False
 
 ## Tips

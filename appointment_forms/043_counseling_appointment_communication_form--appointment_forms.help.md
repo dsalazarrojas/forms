@@ -22,5 +22,5 @@ The Counseling Appointment Communication Form is used to collect and document in
 * **Reason for Visit** (Text, Required): Specify the reason for your visit.
 * **Preferred Contact Method** (Select Multiple, Optional): Select how you'd like to be contacted (Email, Phone, or SMS).
 * **Additional Comments** (Text, Optional): Add any additional comments or information.
-* **Insurance Status** (Select Multiple, Optional): Indicate your insurance status (True, False, or Pending).
+* **Insurance Status** (Select Multiple, Optional): Indicate your insurance status (Yes, No, or Pending).
 * **Appointment Status** (Select Multiple, Optional): Indicate the status of your appointment (Confirmed, Pending, or Cancelled).

@@ -31,7 +31,7 @@ This form is designed to gather information and document the process of an emplo
     *   onhold
 *   **Investigation Notes** (`investigation_notes`, `note`, required/optional): Add any relevant notes or observations during the investigation.
 *   **Action Taken** (`action_taken`, `select_multiple`, required/optional): Choose from the list:
-    *   True
+    *   Yes
     *   False
 *   **Outcome** (`outcome`, `select_one`, required/optional): Select the outcome of the investigation:
     *   resolved

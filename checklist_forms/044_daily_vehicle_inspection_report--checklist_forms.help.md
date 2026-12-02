@@ -19,7 +19,7 @@ The Daily Vehicle Inspection Report form is designed to gather information about
 * **exterior_condition** (`exterior_condition`, select_multiple, optional): Select the current exterior condition: "clean", "dirty", "not applicable".
 * **wheel_tire_pressure** (`wheel_tire_pressure`, select_one, optional): Choose the wheel tire pressure from the options: "correct", "under inflated", "not specified".
 * **brake_pads_worn** (`brake_pads_worn`, select_multiple, required): Select whether the brake pads are worn: "True", "False".
-* **air_leak_in_system** (`air_leak_in_system`, select_multiple, optional): Select whether there's an air leak in the system: "True", "False".
+* **air_leak_in_system** (`air_leak_in_system`, select_multiple, optional): Select whether there's an air leak in the system: Yes, No.
 * **transmission_fluid_condition** (`transmission_fluid_condition`, select_one, required): Choose the transmission fluid condition from the options: "good", "poor", "not applicable".
 * **engine_performance** (`engine_performance`, note, optional): Enter any notable information about the engine performance.
 * **exhaust_condition** (`exhaust_condition`, select_one, required): Choose the exhaust condition from the options: "good", "fair", "poor".

@@ -101,6 +101,6 @@ The Alcohol Use Disorders Identification Test (AUDIT) is a screening tool used t
 ### Page 25: first_audited_ever
 * **first_audited_ever** (`select_one`, optional): Have you ever used alcohol: 
   • Never 
-  • True 
+  • Yes
 
 This guide will help you navigate the Alcohol Use Disorders Identification Test (AUDIT). Please answer each question honestly and to the best of your ability. If you have any questions or concerns, please ask your healthcare provider or mental health professional for guidance.

@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **Client Environment** (Client Environment, select_one, required/optional): Select the level of safety in the client's environment (Safe, Not Safe, Unable to Determine).
 * **Client Culture** (Client Culture, select_multiple, required/optional): Select any cultural factors that may impact the client's well-being (Safe, Not Safe, Unable to Determine).
 * **Home Visit Notes** (Home Visit Notes, text, required/optional): Enter any notes or observations from the home visit.
-* **Home Visit Photos** (Home Visit Photos, select_multiple, required/optional): Select if any photos were taken during the visit (True, False, Unable to Determine).
+* **Home Visit Photos** (Home Visit Photos, select_multiple, required/optional): Select if any photos were taken during the visit (Yes, No, Unable to Determine).
 * **Additional Comments** (Additional Comments, note, required/optional): Enter any additional comments or concerns.
-* **Follow Up Recommendations** (Follow Up Recommendations, select_multiple, required/optional): Select if follow-up recommendations are needed (True, False, Unable to Determine).
+* **Follow Up Recommendations** (Follow Up Recommendations, select_multiple, required/optional): Select if follow-up recommendations are needed (Yes, No, Unable to Determine).
 * **Review Status** (Review Status, select_one, required/optional): Select the review status (Review Needed, Completed, Not Started).

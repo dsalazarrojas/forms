@@ -25,7 +25,7 @@ To complete this form, follow the instructions below:
 * **Benefits Understanding**: Confirm that you have read and understood the potential benefits of the transfusion by selecting "Yes I Understand".
 * **Risks Acknowledged**: Confirm that you have read and understood the potential risks of the transfusion by selecting "Yes I Understand".
 * **Risk Details**: If you have any allergies or reactions, provide a description of the risks you have identified.
-* **Alternatives Discussed**: Confirm that you have discussed alternative options with your healthcare provider by selecting "True".
+* **Alternatives Discussed**: Confirm that you have discussed alternative options with your healthcare provider by selecting Yes.
 * **Questions Answered**: Confirm that you have had all your questions answered by selecting "Yes All Answered".
 * **Voluntary Consent**: Confirm that you are providing consent voluntarily by selecting "Yes Voluntary".
 * **Right to Refuse**: Confirm that you understand you have the right to refuse the transfusion by selecting "Yes I Understand".

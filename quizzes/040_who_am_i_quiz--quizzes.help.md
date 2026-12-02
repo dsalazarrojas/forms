@@ -19,21 +19,21 @@ The "Who Am I Quiz" form is designed to provide a fun and engaging personality a
 * **What is your favorite sport** (`who_am_i_quiz_page_8`, select_one, optional): Choose one of the following options: Football, Basketball, or Baseball.
 * **What type of music do you like** (`who_am_i_quiz_page_9`, select_one, optional): Choose one of the following options: Rock, Jazz, or Classical.
 * **What do you like to do at night** (`who_am_i_quiz_page_10`, text, optional): Type a brief answer to this question.
-* **Do you like to read books?** (`who_am_i_quiz_page_11`, select_one, optional): Choose 'True' or 'False'.
+* **Do you like to read books?** (`who_am_i_quiz_page_11`, select_one, optional): Choose Yes or No.
 * **How often do you eat out?** (`who_am_i_quiz_page_12`, select_one, optional): Choose one of the following options: Daily, Weekly, or Rarely.
-* **Do you have a job?** (`who_am_i_quiz_page_13`, select_one, optional): Choose 'True' or 'False'.
+* **Do you have a job?** (`who_am_i_quiz_page_13`, select_one, optional): Choose Yes or No.
 * **How many hours a week do you work?** (`who_am_i_quiz_page_14`, select_one, optional): Choose one of the following options: Less than 5, 5-10, or More than 10.
-* **Do you like to exercise?** (`who_am_i_quiz_page_15`, select_one, optional): Choose 'True' or 'False'.
+* **Do you like to exercise?** (`who_am_i_quiz_page_15`, select_one, optional): Choose Yes or No.
 * **How many hours a week do you exercise?** (`who_am_i_quiz_page_16`, select_one, optional): Choose one of the following options: Less than 1, 1-2, or 2-5.
-* **Do you like to travel?** (`who_am_i_quiz_page_17`, select_one, optional): Choose 'True' or 'False'.
+* **Do you like to travel?** (`who_am_i_quiz_page_17`, select_one, optional): Choose Yes or No.
 * **How often do you travel?** (`how_often_travel_page_18`, select_one, optional): Choose one of the following options: Monthly, Quarterly, or Rarely.
 * **What type of food do you like?** (`who_am_i_quiz_page_19`, select_multiple, optional): Select all the foods you like: Fast Food, Italian, or Mexican.
 * **What do you prefer?** (`what_do_you_prefer_page_20`, text, optional): Type a brief answer to this question.
-* **Do you have a family?** (`who_am_i_quiz_page_21`, select_one, optional): Choose 'True' or 'False'.
+* **Do you have a family?** (`who_am_i_quiz_page_21`, select_one, optional): Choose Yes or No.
 * **How many family members do you have?** (`how_many_family_members_page_22`, select_one, optional): Choose one of the following options: Less than 2, 2-3, or More than 3.
-* **Do you like to dance?** (`who_am_i_quiz_page_23`, select_one, optional): Choose 'True' or 'False'.
+* **Do you like to dance?** (`who_am_i_quiz_page_23`, select_one, optional): Choose Yes or No.
 * **What type of dance do you like?** (`what_type_of_dance_page_24`, select_multiple, optional): Select all the dances you like: Hip-Hop, Salsa, or Waltz.
-* **Do you like to play sports?** (`who_am_i_quiz_page_25`, select_one, optional): Choose 'True' or 'False'.
+* **Do you like to play sports?** (`who_am_i_quiz_page_25`, select_one, optional): Choose Yes or No.
 
 ## Tips
 

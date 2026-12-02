@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 * **Event Date**: A date picker field to select the date of the event.
 * **Event Time**: A time picker field to select the time of the event.
 * **Event Location**: A text field to enter the location of the event.
-* **Media Permission**: A select-one field with three options: True, False, or Not Applicable.
+* **Media Permission**: A select-one field with three options: Yes, No, or Not Applicable.
 * **Attendee Count**: A number field to enter the number of attendees.
 * **Attendee Details**: A text field to enter any details about the attendees.
 * **Special Request**: A text field for any special requests related to the event.

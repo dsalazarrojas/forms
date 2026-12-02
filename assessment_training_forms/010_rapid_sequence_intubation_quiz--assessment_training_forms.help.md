@@ -34,14 +34,14 @@ To complete this form, follow these steps:
 * **RSI type (id: 4)** (`select_multiple`, optional): Choose the type of RSI: Rapid sequence intubation, Non-rapid sequence intubation.
 * **RSI success (id: 5)** (`select_one`, optional): Indicate whether the RSI was successful or not: Failed, Success.
 * **RSI comments (id: 6)** (`note`, optional): Add any additional comments about the RSI.
-* **RSI important information (id: 7)** (`select_one`, optional): Check if important information is present: True, False.
+* **RSI important information (id: 7)** (`select_one`, optional): Check if important information is present: Yes, No.
 * **RSI next steps (id: 8)** (`select_multiple`, optional): Select the next steps to be taken: Complete next step 1, Complete next step 2, Complete next step 3, Complete next step 4, Do not know.
 * **RSI total time (id: 10)** (`number`, optional): Enter the total time taken for the RSI.
 * **RSI total success (id: 11)** (`select_one`, optional): Indicate how often the RSI was successful: Never, Rarely, Occasionally, Sometimes, Almost always.
 * **RSI total attempts (id: 12)** (`number`, optional): Enter the total attempts made for the RSI.
 * **RSI total failures (id: 13)** (`number`, optional): Enter the total failures made for the RSI.
-* **RSI form completed (id: 16)** (`select_one`, optional): Confirm that the form is complete: True, False.
-* **RSI form reviewed (id: 17)** (`select_one`, optional): Confirm that the form has been reviewed: True, False.
+* **RSI form completed (id: 16)** (`select_one`, optional): Confirm that the form is complete: Yes, No.
+* **RSI form reviewed (id: 17)** (`select_one`, optional): Confirm that the form has been reviewed: Yes, No.
 * **RSI completed by (id: 18)** (`select_multiple`, optional): Select the person who completed the form: Name, Role, Date, Time, Comments.
 * **RSI reviewed by (id: 19)** (`select_multiple`, optional): Select the person who reviewed the form: Name, Role, Date, Time, Comments.
 * **RSI next steps 2 (id: 20)** (`select_multiple`, optional): Select the next steps to be taken: Next step 1, Next step 2, Do not know.

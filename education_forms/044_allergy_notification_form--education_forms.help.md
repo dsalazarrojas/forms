@@ -55,7 +55,7 @@ To complete this form, please follow these steps:
 * **Current Medications** (`current_medications`, `text`, required): List all medications the student or patient is currently taking.
 * **Epinephrine Auto-Injector** (`epinephrine_auto_injector`, `text`, required): Describe the type and dosage of epinephrine auto-injector.
 * **Epinephrine Location** (`epinephrine_location`, `text`, required): Specify the storage location for the epinephrine auto-injector.
-* **Backup Epinephrine** (`backup_epinephrine`, `select_one`, required): Indicate whether there's a backup epinephrine available (Option 1, False).
+* **Backup Epinephrine** (`backup_epinephrine`, `select_one`, required): Indicate whether there's a backup epinephrine available (Option 1, No).
 * **Authorized to Carry/ Administer Epinephrine** (`self_carry_administer`, `select_one`, required): Indicate whether the student or patient is authorized to carry or administer epinephrine (Yes, No, not authorized).
 * **Dietary Accommodations Needed** (`dietary_accommodations`, `text`, optional): Specify any special meal requirements.
 * **Classroom Accommodations Needed** (`classroom_accommodations`, `text`, optional): Describe any special classroom needs.

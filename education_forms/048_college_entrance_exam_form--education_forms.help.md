@@ -32,7 +32,7 @@ The College Entrance Exam Form is a collection of questions designed to gather e
 * **Preferred Exam Location** (`exam_location`, select_one, required): Select a testing center or location where you wish to take the exam.
 * **Preferred Exam Time** (`exam_time`, select_one, required): Select a time of day to take the exam.
 * **Testing Accommodations Needed** (`accommodations_needed`, select_one, required): If you require accommodations, select "True".
-* **Type of Accommodations** (`accommodations_type`, select_multiple, optional): If you selected "True", select the type of accommodations you need.
+* **Type of Accommodations** (`accommodations_type`, select_multiple, optional): If you selected Yes, select the type of accommodations you need.
 * **Accommodations Documentation** (`accommodations_documentation`, text, optional): Upload supporting documentation for your accommodations.
 * **Current GPA** (`gpa`, number, optional): Enter your current unweighted GPA.
 * **Class Rank** (`class_rank`, text, optional): If available, enter your class rank.
@@ -45,8 +45,8 @@ The College Entrance Exam Form is a collection of questions designed to gather e
 * **Upload Photo** (`photo_upload`, text, required): Upload a photo for exam identification purposes.
 * **ID Type** (`id_type`, select_one, required): Select the type of ID you will bring.
 * **ID Number** (`id_number`, text, required): Enter your ID number.
-* **Will You Use a Calculator** (`calculator_use`, select_one, optional): If allowed, select "True".
-* **Have You Taken Exam Prep Courses** (`prep_courses`, select_one, optional): If applicable, select "True" or "Planning To".
+* **Will You Use a Calculator** (`calculator_use`, select_one, optional): If allowed, select Yes.
+* **Have You Taken Exam Prep Courses** (`prep_courses`, select_one, optional): If applicable, select Yes or "Planning To".
 * **Number of Previous Exam Attempts** (`previous_attempts`, number, optional): If applicable, enter the number of attempts.
 * **How Did You Hear About This Exam** (`how_heard`, select_one, required): Select how you heard about the exam.
 * **Terms and Conditions** (`terms_accepted`, select_one, required): Select "Yes I Accept" to agree to exam policies.

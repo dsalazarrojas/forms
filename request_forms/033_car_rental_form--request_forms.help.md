@@ -46,15 +46,15 @@ To complete this form, follow these steps:
 * **License State** (`license_state`, text, required): Enter the state that issued your license.
 * **License Expiration** (`license_expiry`, date, required): Enter the date of your license expiration.
 * **Date of Birth** (`date_of_birth`, date, required): Enter your date of birth.
-* **Additional Drivers** (`additional_drivers`, select_one, required): Select one of the following options: True, False.
+* **Additional Drivers** (`additional_drivers`, select_one, required): Select one of the following options: Yes, No.
 * **Additional Driver Names** (`additional_driver_names`, text, optional): Enter names of additional drivers.
 * **Payment Preference** (`payment_preference`, select_one, required): Select one of the following payment options: Credit Card, Debit Card, Corporate Account, Cash Deposit, Undecided.
 * **Loyalty Program** (`loyalty_program`, select_one, optional): Select one of the following options: Yes - member, No - want to join, False.
 * **Loyalty Number** (`loyalty_number`, text, optional): Enter your loyalty number (if applicable).
-* **Corporate Account** (`corporate_account`, select_one, optional): Select one of the following options: True, False.
+* **Corporate Account** (`corporate_account`, select_one, optional): Select one of the following options: Yes, No.
 * **Corporate Account Name** (`corporate_account_name`, text, optional): Enter the name of your corporate account.
 * **How Did You Hear About Us** (`how_heard_about_us`, select_one, optional): Select one of the following sources: Website, Mobile app, Search engine, Social media, Friend/Family, Travel agent, Advertisement, Previous customer, Other.
-* **Special Occasion** (`special_occasion`, select_one, optional): Select one of the following options: False, Wedding, Business trip, Vacation, Anniversary, Other.
+* **Special Occasion** (`special_occasion`, select_one, optional): Select one of the following options: No, Wedding, Business trip, Vacation, Anniversary, Other.
 * **Additional Comments** (`additional_comments`, text, optional): Enter any other information.
 * **Terms Agreement** (`terms_agreement`, select_one, required): Select one of the following options: I agree to the rental terms and conditions, I do not agree.
 * **Request Date** (`request_date`, date, required): Enter the current date.

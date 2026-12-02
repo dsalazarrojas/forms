@@ -36,6 +36,6 @@ This form is designed to gather feedback from attendees of a professional confer
 * **Expected attendees in the next 6 months** (`attendee_diet`, `number`, `required: false`): Indicate approximately how many people you would expect to attend in the next 6 months.
 * **Budget** (`budget`, `select_one`, `required: false`): Choose your expected budget for future conferences. Choose one of the options: Low, Medium, High, Very High.
 * **Event type** (`event_type`, `select_one`, `required: false`): Choose the type of event this conference was. Choose one of the options: Conference, Seminar, Meeting, Webinar.
-* **Are you interested in this type of event?** (`attendees_interest`, `select_multiple`, `required: false`): If you would attend future conferences of this type, choose all that apply from the options: True, False.
-* **Would you come back?** (`repeat_attendance`, `select_multiple`, `required: false`): If you would attend future conferences of this type, choose all that apply from the options: True, False.
+* **Are you interested in this type of event?** (`attendees_interest`, `select_multiple`, `required: false`): If you would attend future conferences of this type, choose all that apply from the options: Yes, No.
+* **Would you come back?** (`repeat_attendance`, `select_multiple`, `required: false`): If you would attend future conferences of this type, choose all that apply from the options: Yes, No.
 * **Next event** (`next_event`, `date`, `required: false`): This field is not currently used but may be used in the future to track when the next conference will be.

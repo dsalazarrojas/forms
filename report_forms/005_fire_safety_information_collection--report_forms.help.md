@@ -16,10 +16,10 @@ To complete this form, follow the steps below:
 * **Site Details** (text, required/optional): Enter the site details, including the location, address, or any other relevant information.
 
 ### Equipment Status
-* **Equipment Status** (select_multiple, required/optional): Check the status of fire equipment on the site, selecting 'True' for equipment that is currently functioning and 'False' for equipment that is not functioning.
+* **Equipment Status** (select_multiple, required/optional): Check the status of fire equipment on the site, selecting Yes for equipment that is currently functioning and No for equipment that is not functioning.
 
 ### Exits
-* **Exits** (select_multiple, required/optional): Check the number and status of exits on the site, selecting 'True' for exits that are currently functioning and 'False' for exits that are not functioning.
+* **Exits** (select_multiple, required/optional): Check the number and status of exits on the site, selecting Yes for exits that are currently functioning and No for exits that are not functioning.
 
 ### Last Inspection Date
 * **Last Inspection Date** (date, required/optional): Enter the date of the last fire safety inspection, if applicable.

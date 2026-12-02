@@ -24,9 +24,9 @@ The Classical Music Performance Request form is designed to gather all necessary
 * **Expected Audience Size** (`Expected Audience Size`, optional): Estimate the number of attendees.
 * **Music Style or Composer Preferences** (`Music Style or Composer Preferences`, optional): Indicate any specific pieces, composers, or styles you desire.
 * **Ensemble Type Preferred** (`Ensemble Type Preferred`, required): Choose the type of musicians you need (e.g., Solo Pianist, String Quartet, etc.).
-* **Custom Arrangements** (`Custom Arrangements`, optional): If you need custom arrangements or special pieces, select 'True' (default is 'False').
+* **Custom Arrangements** (`Custom Arrangements`, optional): If you need custom arrangements or special pieces, select Yes (default is No).
 * **Piano or Sound System Available at Venue** (`Piano or Sound System Available at Venue`, required): Select how you will provide a piano or sound system.
 * **Parking Available for Performers** (`Parking Available for Performers`, optional): Indicate if parking is free, paid, or limited.
-* **Accommodation Needed** (`Accommodation Needed`, optional): If performers need lodging, select 'True'.
+* **Accommodation Needed** (`Accommodation Needed`, optional): If performers need lodging, select Yes.
 * **Performance Budget Range** (`Performance Budget Range`, required): Choose your budget range for the performance.
 * **Special Requests or Additional Notes** (`Special Requests or Additional Notes`, optional): Provide any other relevant information we should know.

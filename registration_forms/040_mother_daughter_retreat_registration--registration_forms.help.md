@@ -22,7 +22,7 @@ This form is for mothers and daughters to register for a mother-daughter retreat
 * **Email** (`email`, email, required/optional): Enter your email address.
 * **Phone** (`phone`, text, required/optional): Enter your phone number.
 * **Special Needs** (`special_needs`, text, required/optional): If you have any special needs or requirements, please describe them here.
-* **Consent** (`consent`, select_one, required/optional): Check "True" if you give your consent for us to contact you and "False" otherwise.
+* **Consent** (`consent`, select_one, required/optional): Check Yes if you give your consent for us to contact you and No otherwise.
 * **Number of Guests** (`number_of_guests`, number, required/optional): Enter the number of guests you would like to bring with you.
 
 ## Tips

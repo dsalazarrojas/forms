@@ -46,19 +46,19 @@ To complete the form, follow these steps:
 	+ Both
 * **What do you like or dislike about the school's social media presence?** (`student_survey_17`, text, optional): Please share your thoughts about the school's social media presence.
 * **What would you like to see change in the school's social media presence?** (`student_survey_18`, text, optional): If you have any suggestions, please share them here.
-* **Do you follow the school's social media accounts?** (`student_survey_19`, select_multiple, optional): If you follow the school's social media accounts, choose "True." Otherwise, choose "False."
+* **Do you follow the school's social media accounts?** (`student_survey_19`, select_multiple, optional): If you follow the school's social media accounts, choose "Yes." Otherwise, choose "No."
 * **How would you rate the school's online community engagement?** (`student_survey_20`, select_multiple, optional): Please choose the quality of online community engagement.
 	+ Good
 	+ Fair
 	+ Poor
 * **What do you like or dislike about the student portal?** (`student_survey_21`, text, optional): Please share your thoughts about the student portal.
 * **What would you like to see change in the student portal?** (`student_survey_22`, text, optional): If you have any suggestions, please share them here.
-* **Do you use the student portal regularly?** (`student_survey_23`, select_multiple, optional): If you use the student portal, choose "True." If not, choose "False."
+* **Do you use the student portal regularly?** (`student_survey_23`, select_multiple, optional): If you use the student portal, choose "Yes." If not, choose "No."
 * **How would you rate the student portal's user experience?** (`student_survey_24`, select_multiple, optional): Please choose the user experience of the student portal.
 	+ Good
 	+ Fair
 	+ Poor
-* **Would you like to receive emails from the school?** (`student_survey_25`, select_multiple, optional): If you would like to receive emails, choose "True." If not, choose "False."
+* **Would you like to receive emails from the school?** (`student_survey_25`, select_multiple, optional): If you would like to receive emails, choose "Yes." If not, choose "No."
  
 ## Tips
 * Answer all required questions truthfully.

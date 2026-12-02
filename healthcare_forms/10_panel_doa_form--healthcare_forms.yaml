@@ -118,8 +118,8 @@ inputSchema:
       hint: For urine samples, confirm temperature strip reading (90-100°F / 32-38°C)
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - N/A (Non-urine specimen)
       required: true
     - id: 16
@@ -164,8 +164,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: list_current_medications
@@ -181,8 +181,8 @@ inputSchema:
       hint: This information is for medical context only.
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Prefer not to say
       required: true
     - id: 23
@@ -198,8 +198,8 @@ inputSchema:
       hint: e.g., unusual color, odor, foreign objects, or patient behavior
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: collector_notes

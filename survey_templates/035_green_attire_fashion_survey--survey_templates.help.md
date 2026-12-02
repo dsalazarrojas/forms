@@ -64,6 +64,6 @@ To complete this form, follow these steps:
 	+ Friends and family
 
 * **Do you prefer a certain brand over others** (`brand_affiliation`): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure

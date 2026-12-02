@@ -50,7 +50,7 @@ To complete this form, follow these steps:
 
 ### **11. Have you read and understood the terms and conditions?** (Terms and Conditions)
 * A select one field with two options:
-	+ True
+	+ Yes
 	+ False
 
 ### **12. What date did you complete this survey?** (Date Completed)

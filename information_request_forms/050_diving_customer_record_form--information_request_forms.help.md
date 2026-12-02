@@ -55,7 +55,7 @@ The Diving Customer Record Form is used to collect and update detailed informati
 ### Medical Clearance
 * **Medical Clearance**: Select from the options provided:
 	+ none
-	+ True
+	+ Yes
 	+ False
 * **Required**: Yes
 

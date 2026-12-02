@@ -23,11 +23,11 @@ This form is designed to collect patient information for cardiology consultation
 	+ During sleep
 * **Medical History** (`medical_history_header`, `note`, Optional): This is a header for the next section, please do not fill out this field.
 * **High Blood Pressure History** (`high_blood_pressure_history`, `select_one`, Required): Select one of the options to indicate your history of high blood pressure.
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 * **Family History of Heart Disease** (`family_heart_disease_history`, `select_one`, Required): Select one of the options to indicate your family history of heart disease.
-	+ True
+	+ Yes
 	+ False
 * **Smoking History** (`smoking_history_status`, `select_one`, Required): Select one of the options to indicate your current smoking status.
 	+ Current Smoker

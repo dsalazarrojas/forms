@@ -9,7 +9,7 @@ The corporate travel policy verification form is used to verify that employees h
 1. **Company Travel Policy**: Enter a brief description of the company's travel policy.
 2. **Travel Policies**: List the specific travel policies that you have reviewed, such as "Compliance and Responsibility" or "Acceptance of Travel Policy".
 3. **Date of Acknowledgement**: Enter the date you signed the travel policy acknowledgement.
-4. **Travel Policies Reviewed**: Indicate whether you have reviewed the travel policies or not. Options: "True" or "False".
+4. **Travel Policies Reviewed**: Indicate whether you have reviewed the travel policies or not. Options: Yes or No.
 5. **Understanding of Travel Policy**: Provide a brief explanation of your understanding of the travel policy.
 6. **Conduct of Travel Policy**: Describe how you conduct yourself according to the travel policy.
 7. **Reviewed By**: If applicable, enter the name of the person who reviewed the travel policies.
@@ -23,7 +23,7 @@ The corporate travel policy verification form is used to verify that employees h
 * **Travel Policies** (`travel_policies`, text, required): List the specific travel policies that you have reviewed, such as "Compliance and Responsibility" or "Acceptance of Travel Policy".
 * **Employee Acknowledgement** (`employee_acknowledgement`, select_one, required): Select "Compliance and Responsibility" or "Acceptance of Travel Policy" to indicate your understanding and acceptance of the travel policy.
 * **Date of Acknowledgement** (`acknowledgement_date`, date, required): Enter the date you signed the travel policy acknowledgement.
-* **Travel Policies Reviewed** (`travel_policies_reviewed`, select_multiple, required): Indicate whether you have reviewed the travel policies or not. Options: "True" or "False".
+* **Travel Policies Reviewed** (`travel_policies_reviewed`, select_multiple, required): Indicate whether you have reviewed the travel policies or not. Options: Yes or No.
 * **Understanding of Travel Policy** (`understanding`, text, required): Provide a brief explanation of your understanding of the travel policy.
 * **Conduct of Travel Policy** (`conduct`, text, required): Describe how you conduct yourself according to the travel policy.
 * **Reviewed By** (`reviewed_by`, text, optional): If applicable, enter the name of the person who reviewed the travel policies.

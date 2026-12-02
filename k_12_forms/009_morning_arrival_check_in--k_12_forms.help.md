@@ -18,7 +18,7 @@ To complete this form accurately, please follow these steps:
 *   **Health Status** (`health_status`, optional): Choose your current health status from "Good", "Sick", or "Out".
 *   **Student Id** (`student_id`, optional): Enter your student ID number if you are a student.
 *   **Notes** (`notes`, optional): Provide any additional comments or information.
-*   **Morning Arrival Check In Form Request** (`morning_arrival_check_in_form_request`, optional): Select "True" to confirm that you have submitted the form.
+*   **Morning Arrival Check In Form Request** (`morning_arrival_check_in_form_request`, optional): Select Yes to confirm that you have submitted the form.
 *   **Morning Arrival Time** (`morning_arrival_time`, optional): Enter your morning arrival time.
 *   **Morning Arrival Date** (`morning_arrival_date`, optional): Enter your morning arrival date.
 *   **Email Address** (`email_address`, optional): Enter your email address for contact purposes.

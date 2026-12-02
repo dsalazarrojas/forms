@@ -24,8 +24,8 @@ To complete this form, follow these steps:
 	+ No
 * **image, audio, or video consent** (`image_audio_video_consent`, note, required: false): Check the box to indicate your consent.
 * **location data consent** (`location_data_consent`, select_one, required: false): Check one of the following:
-	+ True
+	+ Yes
 	+ False
 * **consent given** (`consent_given`, select_one, required: false): Check one of the following:
-	+ True
+	+ Yes
 	+ False

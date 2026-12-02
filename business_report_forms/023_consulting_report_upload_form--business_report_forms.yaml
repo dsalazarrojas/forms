@@ -153,8 +153,8 @@ inputSchema:
       hint: Select if appendices are attached
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
       name: executive_summary_separate
@@ -162,7 +162,7 @@ inputSchema:
       hint: Select if executive summary is a separate file
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No, Included in Report
       required: false
     - id: 21
@@ -171,8 +171,8 @@ inputSchema:
       hint: Will you present this report
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 22
       name: presentation_date

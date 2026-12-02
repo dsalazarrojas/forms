@@ -39,7 +39,7 @@ To complete this form, please follow these steps:
 
 ### Medical Condition
 * **Do you have any medical conditions that may be a risk to your health while participating in our services?** (`medical_condition`, select_multiple, required/optional): Check all applicable medical conditions that may affect your health:
-	+ False
+	+ No
 	+ Yes - High Blood Pressure
 	+ Yes - High Cholesterol
 	+ Yes - Diabetes
@@ -60,5 +60,5 @@ To complete this form, please follow these steps:
 
 ### Membership Terms Agreed
 * **I have read and agreed to the terms and conditions of the membership.** (`membership_terms_agreed`, select_one, required/optional): Confirm that you have read and agreed to the terms and conditions of the membership.
-	+ False
+	+ No
 	+ True

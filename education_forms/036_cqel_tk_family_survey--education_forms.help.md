@@ -50,7 +50,7 @@ The CQEL TK Family Survey is designed to gather information about families' know
 
 ### Understand Benefits of TK Program (10)
 * **Understand Benefits of TK Program** (`tk_benefit_understanding`, select_one, required): Select your level of understanding about the benefits of TK:
-	+ True
+	+ Yes
 	+ Somewhat
 	+ False
 
@@ -108,12 +108,12 @@ The CQEL TK Family Survey is designed to gather information about families' know
 
 ### Would You Like More Information About TK (18)
 * **Would You Like More Information About TK** (`more_information`, select_one, required): Select if you would like more information about TK:
-	+ True
+	+ Yes
 	+ False
 
 ### Willing to Share Information About TK with Other Families (19)
 * **Willing to Share Information About TK with Other Families** (`willing_advocate`, select_one, optional): If you're willing to share information about TK with other families, select:
-	+ True
+	+ Yes
 	+ Maybe
 	+ False
 

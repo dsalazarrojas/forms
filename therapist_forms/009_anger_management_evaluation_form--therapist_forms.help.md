@@ -84,7 +84,7 @@ This form helps therapists and counselors assess an individual's anger managemen
 	+ Significant difficulties
 	+ Job loss or academic consequences
 * **15. Have you had Legal Issues related to Anger** (`select_one`, `Have you had Legal Issues related to Anger`, `required`): Select whether you have had legal issues related to anger.
-	+ False
+	+ No
 	+ Yes - minor incidents
 	+ Yes - charges filed
 	+ Yes - court-mandated treatment
@@ -104,7 +104,7 @@ This form helps therapists and counselors assess an individual's anger managemen
 	+ Yes - other family members
 	+ Unsure
 * **18. Do you use Alcohol or Drugs** (`select_one`, `Do you use Alcohol or Drugs`, `required`): Select whether you use alcohol or drugs.
-	+ False
+	+ No
 	+ Occasionally
 	+ Regularly
 	+ Daily

@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 * **evaluated by** (`evaluated by`, text, optional): Specify who completed the evaluation.
 * **evaluated at** (`evaluated at`, date, optional): Enter the date the evaluation was completed.
 * **follow up** (`follow up`, select_one, optional): Indicate if follow-up is required. Choose "True" for follow-up.
-* **follow up reason** (`follow up reason`, text, optional): Provide a reason for the follow-up if "True" is selected.
+* **follow up reason** (`follow up reason`, text, optional): Provide a reason for the follow-up if Yes is selected.
 
 Tips:
 

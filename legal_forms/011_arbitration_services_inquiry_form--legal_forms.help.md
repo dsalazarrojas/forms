@@ -28,7 +28,7 @@ To complete this form, please follow these steps:
 * **Brief Description of Dispute** (`dispute_description`, text, required): Describe the dispute in a few sentences.
 * **Estimated Claim Amount** (`dispute_amount`, number, optional): If applicable, enter the approximate value of the dispute.
 * **Prior Arbitration Experience** (`arbitration_experience`, select_one, required): Select your experience with arbitration:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 * **Preferred Method of Contact** (`callback_preference`, select_one, required): Select how you would like to be contacted:

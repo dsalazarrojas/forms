@@ -17,7 +17,7 @@ To complete this form, follow the instructions below:
 	+ Aspirin
 	+ Ibuprofen
 	+ Acetaminophen
-* **Medical Conditions** (Select One, Optional): Check "True" if you have any medical conditions, such as diabetes, heart disease, etc. If not, select "False".
+* **Medical Conditions** (Select One, Optional): Check Yes if you have any medical conditions, such as diabetes, heart disease, etc. If not, select No.
 * **Family History** (Text, Optional): Provide information about your family medical history, including any known medical conditions or allergies in your immediate family members.
 
 Note: Please fill in all fields that apply to you, and do not worry about leaving any fields blank if they are not relevant to you.

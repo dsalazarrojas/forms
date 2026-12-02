@@ -67,27 +67,27 @@ The Digital Health Adoption Strategy Evaluation Form is designed to help organiz
 * **Have you received training on digital health adoption?**
 	+ A select-multiple question to identify whether you've received training on digital health adoption.
 	+ Please choose one or more of the following options:
-		- True
+		- Yes
 		- False
 * **Are you interested in learning more about digital health adoption?**
 	+ A select-one question to identify your interest in learning more about digital health adoption.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Would you like to stay updated on digital health adoption news and best practices?**
 	+ A select-one question to identify whether you'd like to stay updated on digital health adoption news and best practices.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Have you ever attended a conference or workshop on digital health?**
 	+ A select-one question to identify whether you've attended a conference or workshop on digital health.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Have you ever participated in online courses or training on digital health?**
 	+ A select-one question to identify whether you've participated in online courses or training on digital health.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **How often do you stay up-to-date on the latest digital health information?**
 	+ A select-one question to identify how often you stay up-to-date on the latest digital health information.
@@ -114,32 +114,32 @@ The Digital Health Adoption Strategy Evaluation Form is designed to help organiz
 * **Are you interested in exploring further opportunities for digital health adoption?**
 	+ A select-one question to identify whether you're interested in exploring further opportunities for digital health adoption.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Would you like to learn more about digital health adoption through our community or online discussion forums?**
 	+ A select-one question to identify whether you'd like to learn more about digital health adoption through our community or online discussion forums.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Would you like to participate in our online discussion forums or webinars on digital health adoption?**
 	+ A select-one question to identify whether you'd like to participate in our online discussion forums or webinars on digital health adoption.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Have you ever participated in digital health adoption-related projects or initiatives?**
 	+ A select-multiple question to identify whether you've participated in digital health adoption-related projects or initiatives.
 	+ Please choose one or more of the following options:
-		- True
+		- Yes
 		- False
 * **Have you ever received any awards or recognition for your digital health adoption efforts?**
 	+ A select-one question to identify whether you've received any awards or recognition for your digital health adoption efforts.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Would you like to participate in a digital health adoption project with us?**
 	+ A select-one question to identify whether you'd like to participate in a digital health adoption project with us.
 	+ Please choose one of the following options:
-		- True
+		- Yes
 		- False
 
 ## Tips

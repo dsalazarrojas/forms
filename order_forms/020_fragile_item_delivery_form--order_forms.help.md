@@ -71,7 +71,7 @@ To complete this form, follow these steps:
   * Required: false
 - **Shipping Insurance** (shipping_insurance): Select whether shipping insurance is required or not.
   * Type: select_one
-  * Options: True, False
+  * Options: Yes, No
   * Required: false
 - **Customer Signature** (customer_signature): Ensure the customer signs this field to confirm their understanding of the delivery details.
   * Type: note

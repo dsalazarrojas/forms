@@ -11,13 +11,13 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 ### Customer Info (Customer Info)
-* **Customer Info** (Text, Required/Optional: False): This field is where you can input your name.
+* **Customer Info** (Text, Required/Optional: No): This field is where you can input your name.
 ### Order Details (Order Details)
-* **Order Details** (Text, Required/Optional: False): This field is where you can specify the type and quantity of vegetables you want to order. For example, you can input "Carrots (3)" or "Spinach (2)".
+* **Order Details** (Text, Required/Optional: No): This field is where you can specify the type and quantity of vegetables you want to order. For example, you can input "Carrots (3)" or "Spinach (2)".
 ### Delivery Info (Delivery Info)
-* **Delivery Info** (Text, Required/Optional: False): This field is where you can provide your delivery address. Please make sure to include your house number and street name.
+* **Delivery Info** (Text, Required/Optional: No): This field is where you can provide your delivery address. Please make sure to include your house number and street name.
 ### Delivery Time (Delivery Time)
-* **Delivery Time** (Time, Required/Optional: False): This field is where you can select your desired delivery time. Please choose a specific time of day for your delivery.
+* **Delivery Time** (Time, Required/Optional: No): This field is where you can select your desired delivery time. Please choose a specific time of day for your delivery.
 
 ## Tips
 - Make sure to fill out all required fields to ensure your order is processed correctly.

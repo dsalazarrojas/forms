@@ -17,7 +17,7 @@ This form is designed to collect feedback from youth ministers about their exper
 	+ It’s okay I guess
 * **Comments?** (text): This field is for any additional comments or suggestions you may have.
 * **Would you like to be contacted?** (select_multiple): This field allows you to select how you would like to be contacted.
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **How would you like to be contacted?** (select_multiple): This field allows you to select how you would like to be contacted.

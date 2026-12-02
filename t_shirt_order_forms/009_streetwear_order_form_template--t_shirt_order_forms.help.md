@@ -57,5 +57,5 @@ To fill out the form, follow these steps:
 * **Store Close Time** (`store_close_time`, time, optional): Enter the store close time.
 * **Store Hours** (`store_hours`, time, optional): Enter the store hours.
 * **Confirm Terms** (`confirm_terms`, select_one, optional): Confirm acceptance of terms and conditions:
-	+ True
+	+ Yes
 	+ False

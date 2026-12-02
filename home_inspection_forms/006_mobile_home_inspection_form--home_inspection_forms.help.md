@@ -36,13 +36,13 @@ The Mobile Home Inspection Form is used to gather information about a mobile hom
 * **Plumbing** (`plumbing`, `select_multiple`, optional): Select all that apply for the status of the plumbing systems (e.g., Working, Not Working, Needs Repair, etc.).
 * **Heating** (`heating`, `select_multiple`, optional): Select all that apply for the status of the heating systems (e.g., Working, Not Working, Needs Repair, etc.).
 * **Safety Equipment** (`safety_equipment`, `select_multiple`, optional): Select all that apply for the status of the safety equipment (e.g., Working, Not Working, Needs Repair, etc.).
-* **Exterior Paint** (`exterior_paint`, `select_multiple`, optional): Select all that apply for the status of the exterior paint (e.g., True, False, Needs Repair, etc.).
-* **Interior Paint** (`interior_paint`, `select_multiple`, optional): Select all that apply for the status of the interior paint (e.g., True, False, Needs Repair, etc.).
+* **Exterior Paint** (`exterior_paint`, `select_multiple`, optional): Select all that apply for the status of the exterior paint (e.g., Yes, No, Needs Repair, etc.).
+* **Interior Paint** (`interior_paint`, `select_multiple`, optional): Select all that apply for the status of the interior paint (e.g., Yes, No, Needs Repair, etc.).
 * **Electrical Outlets** (`electrical_outlets`, `select_multiple`, optional): Select all that apply for the status of the electrical outlets (e.g., Working, Not Working, Needs Repair, etc.).
 * **Electrical Fixtures** (`electrical_fixtures`, `select_multiple`, optional): Select all that apply for the status of the electrical fixtures (e.g., Working, Not Working, Needs Repair, etc.).
 * **Plumbing Fixtures** (`plumbing_fixtures`, `select_multiple`, optional): Select all that apply for the status of the plumbing fixtures (e.g., Working, Not Working, Needs Repair, etc.).
 * **Heating Fixtures** (`heating_fixtures`, `select_multiple`, optional): Select all that apply for the status of the heating fixtures (e.g., Working, Not Working, Needs Repair, etc.).
-* **Appliances** (`appliances`, `select_multiple`, optional): Select all that apply for the status of the appliances (e.g., True, False, Needs Repair, etc.).
+* **Appliances** (`appliances`, `select_multiple`, optional): Select all that apply for the status of the appliances (e.g., Yes, No, Needs Repair, etc.).
 * **Additional Comments** (`additional_comments`, `text`, optional): Add any additional comments or concerns you may have about the property.
 
 ## Tips

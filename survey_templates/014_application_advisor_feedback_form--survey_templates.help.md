@@ -43,7 +43,7 @@ The "Application Advisor Feedback Form" is designed to collect feedback from stu
   • Unprofessional
 * **On a scale of 1-10, how helpful was the advising session?** (Number, Required): Rate your experience based on a scale of 1-10.
 * **Would you recommend this advisor to other students?** (Select One, Required):
-  • True
+  • Yes
   • False
   • Maybe
 * **What did the advisor do particularly well?** (Text, Optional): Describe any strengths or improvements the advisor showed during the session.

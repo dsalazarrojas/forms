@@ -19,7 +19,7 @@ The Elderly Care Check In Form is a tool used to collect important information f
 * **Care Updates** (`care_updates`, text, optional): Please provide any relevant updates about the patient's condition or recent events.
 * **Daily Activities** (`daily_activities`, select_one, optional): Check 'True' if the patient has had a normal day with no issues, or 'False' if there were any concerns or changes.
 * **Changes In Condition** (`changes_in_condition`, text, optional): Describe any changes or concerns about the patient's condition.
-* **Medication Reminders** (`medication_reminders`, select_multiple, optional): Check all medications the patient is taking, including 'True' if a medication is due or overdue.
+* **Medication Reminders** (`medication_reminders`, select_multiple, optional): Check all medications the patient is taking, including Yes if a medication is due or overdue.
 * **Vital Signs** (`vital_signs`, select_one, optional): Select 'Fever' if the patient has a fever, 'No Fever' if they are fever-free, or 'Other' if there's another medical concern.
 * **Medical Notes** (`medical_notes`, note, optional): Add any additional medical notes or comments about the patient's condition.
 * **Emergency Contact** (`emergency_contact`, text, optional): Provide the name and contact information of the patient's emergency contact person.

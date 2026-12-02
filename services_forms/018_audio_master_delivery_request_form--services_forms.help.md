@@ -45,7 +45,7 @@
 * **Delivery Address** (`delivery_address`, text, optional): If applicable, enter the delivery address for physical delivery.
 * **Deadline** (`deadline`, date, required): Enter the delivery deadline.
 * **ISRC Codes** (`isrc_codes`, select_one, required): Select whether you have ISRC codes ready from the available options: "Yes, will provide", "No, need assistance", or "Not applicable".
-* **CD Text Required** (`cd_text_required`, select_one, required): Choose whether CD text is required for physical release from the available options: "True", "False", or "Not applicable".
+* **CD Text Required** (`cd_text_required`, select_one, required): Choose whether CD text is required for physical release from the available options: Yes, No, or "Not applicable".
 * **Special Instructions** (`special_instructions`, text, optional): If you have any special instructions or notes, enter them here.
 * **Revision Rounds** (`revision_rounds`, select_one, required): Select the number of revision rounds from the available options: "1 round", "2 rounds", "3 rounds", or "Unlimited".
 * **Rush Service** (`rush_service`, select_one, required): Indicate whether a rush service is required in the available options: "Yes, rush service needed", "No, standard timeline".

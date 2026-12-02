@@ -21,7 +21,7 @@ Rate the clinic staff's performance using the options: Excellent, Good, Poor.
 * **Overall Experience** (`Overall Experience`, `number`, required: false):
 Rate your overall experience with the clinic on a scale of 0 to 10.
 * **Would Recommend** (`Would Recommend`, `select_multiple`, required: false):
-Select all the reasons you would recommend or not recommend the clinic using the options: True, False, Unlikely.
+Select all the reasons you would recommend or not recommend the clinic using the options: Yes, No, Unlikely.
 * **Date** (`Date`, `date`, required: false):
 Provide the date of your visit.
 * **Time** (`Time`, `time`, required: false):

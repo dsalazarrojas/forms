@@ -31,7 +31,7 @@ To complete this form, follow these steps:
     - Fair
     - Poor
   - **Were there enough staff members available to assist you during the event?** (multiple select): Check if you found the staff helpful and available during the event.
-    - True
+    - Yes
     - False
   - **Contact Name** (text): Enter your name so we can follow up with you.
   - **Contact Email** (email): Enter your email address so we can contact you for follow-up questions.

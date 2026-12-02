@@ -23,5 +23,5 @@ To complete this form, follow these steps:
 * **Sessions to attend** (`sessions_selected`, select_multiple, required): Select all sessions you plan to attend.
 * **Attendance type** (`attendance_type`, select_one, required): Choose between "In person", "Virtual", or "Hybrid".
 * **Dietary restrictions** (`dietary_restrictions`, text, optional): List any food allergies or preferences you have.
-* **Require invoice for payment** (`require_invoice`, select_one, optional): Select "True" if you require an official invoice for payment.
+* **Require invoice for payment** (`require_invoice`, select_one, optional): Select Yes if you require an official invoice for payment.
 * **Emergency contact phone number** (`emergency_contact`, text, optional): Provide a contact phone number in case of an emergency.

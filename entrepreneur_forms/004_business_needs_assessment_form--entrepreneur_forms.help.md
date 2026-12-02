@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 * **Financial Management Needs** (`select_multiple`, optional): If needed, specify the financial management support you require: Accounting Services, Tax Planning, Bookkeeping, Financial Forecasting, or Funding or Capital.
 * **Growth Goals for Next 12 Months** (`text`, optional): Describe your specific growth goals for the next 12 months.
 * **Revenue Target for Next Year** (`number`, optional): Enter your revenue target for the next year (in dollars).
-* **Planning Market Expansion** (`select_one`, optional): If you're planning to enter new markets, select True, False, or Unsure.
+* **Planning Market Expansion** (`select_one`, optional): If you're planning to enter new markets, select Yes, No, or Unsure.
 * **Technology and Software Needs** (`select_multiple`, optional): If needed, specify the technology or software systems you require: CRM System, Project Management, Accounting Software, E-commerce Platform, Communication Tools, or Automation Solutions.
 * **Training and Development Needs** (`select_multiple`, optional): If needed, specify the training needs for your employees: Leadership Development, Technical Skills, Sales Training, Customer Service, or Compliance Training.
 * **Contact Person Name** (`text`, required): Enter the name of the person completing this form or the decision-maker.

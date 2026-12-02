@@ -23,7 +23,7 @@ To complete the Public Health Data Ethics Survey, please follow these steps:
 	+ No
 * **What Is Your Level Of Awareness About The Importance Of Data Privacy?** (`demographic_info_question1`): Enter your level of awareness on a scale of 1-10.
 * **Have You Participated In An Informed Consent Process?** (`demographic_info_question2`): Select the correct answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Do You Agree With The Following Statement?** (`demographic_info_question3`): Select all that apply:
@@ -32,36 +32,36 @@ To complete the Public Health Data Ethics Survey, please follow these steps:
 	+ Unsure
 * **How Would You Like To Be Contacted?** (`contact_info2`): Enter your preferred method of contact.
 * **Have You A Medical History?** (`demographic_info_question5`): Select the correct answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Have You Any Other Health Conditions?** (`demographic_info_question6`): Select all that apply:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Do You Talk To Your Doctor About Data Sharing?** (`demographic_info_question7`): Select the correct answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Do You Agree To Share Your Data?** (`demographic_info_question8`): Select the correct answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Do You Have A Preferred Method Of Contact?** (`demographic_info_question9`): Enter your preferred method of contact.
 * **Do You Want To Be Contacted By Email?** (`demographic_info_question10`): Select the correct answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Do You Want To Be Contacted By Phone?** (`demographic_info_question11`): Select the correct answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 *   **Do You Want To Be Contacted By Post?** (`demographic_info_question12`): Select the correct answer:
-      + True
+      + Yes
       + False
       + Unsure
 *  **Do You Want To Be Contacted By SMS?** (`demographic_info_question13`): Select the correct answer:
-      + True
+      + Yes
       + False
       + Unsure
 *  **How To Be Contacted** (`contact_info2`): Enter your preferred method of contact.

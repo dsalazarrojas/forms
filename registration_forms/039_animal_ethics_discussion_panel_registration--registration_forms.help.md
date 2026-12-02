@@ -63,10 +63,10 @@ This guide will walk you through the process of registering for the Animal Ethic
 * **Are You Interested in Networking Opportunities** (`18`, `Are You Interested in Networking Opportunities`, optional): Select one of the options provided:
 	+ Yes - very interested
 	+ Yes - somewhat interested
-	+ False
+	+ No
 * **Do You Need Continuing Education Credits** (`19`, `Do You Need Continuing Education Credits`, optional): Select one of the options provided:
 	+ Yes - please provide
-	+ False
+	+ No
 * **What Type of CE Credits** (`20`, `What Type of CE Credits`, optional): Enter the type of CE credits you need.
 * **Registration Fee Category** (`21`, `Registration Fee Category`, required): Select one of the options provided:
 	+ Professional - full price
@@ -91,7 +91,7 @@ This guide will walk you through the process of registering for the Animal Ethic
 * **Additional Comments** (`25`, `Additional Comments`, optional): Enter any additional comments or information.
 * **I Accept the Event Terms and Conditions** (`26`, `I Accept the Event Terms and Conditions`, required): Select one of the options provided:
 	+ Yes - I accept
-	+ False
+	+ No
 * **Attendee Signature** (`27`, `Attendee Signature`, required): Enter your full name.
 * **Date** (`28`, `Date`, required): Enter today's date.
 

@@ -16,14 +16,14 @@ To complete this form, follow these steps:
 	+ Partially cleaned
 	+ Not cleaned
 * **Gutter Clogged** (`gutter_clogged`): This field is a single-choice question that asks whether the gutter is clogged or not. Choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Gutter Damaged** (`gutter_damaged`): This field is a multiple-choice question that asks about the status of gutter damage. Choose one or more of the following options:
 	+ Damaged section found
 	+ Partially damaged
 	+ No damage
 * **Debris Collected** (`debris_collected`): This field is a multiple-choice question that asks whether debris was collected or not. Choose one or more of the following options:
-	+ True
+	+ Yes
 	+ False
 * **Notes** (`notes`): This field is for adding any additional comments or notes about the gutter cleaning process. Enter your comments here.
 * **Date Completed** (`date_completed`): This field is a date field where you can enter the date when the gutter cleaning was completed.

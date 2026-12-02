@@ -33,7 +33,7 @@ This survey is designed to gather your feedback on the community listening sessi
 * **Change for Future Sessions** (`session_change`): If you have any suggestions for improvements, enter them here.
 * **Overall Satisfaction with the Listening Session Format** (`overall_format_satisfaction`): Rate your satisfaction with the format of the session, using the same scale as above.
 * **Interested in Future Listening Sessions?** (`future_attendance_interest`): Select if you're interested in attending future listening sessions:
-	+ True
+	+ Yes
 	+ False
 * **Best Way to Reach You** (`follow_up_method`): Choose the best way to contact you for session follow-up and notes:
 	+ Email (Preferred)

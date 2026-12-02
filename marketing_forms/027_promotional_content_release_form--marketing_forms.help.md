@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 5. Add any additional contact information for the content owner in the **contact_info** field.
 6. Enter the email address of the content owner in the **email** field.
 7. Confirm your consent to release the content by selecting the appropriate option in the **consent** field:
-	* True
+	* Yes
 	* False
 8. If applicable, enter the date you wish to release the content on in the **date** field.
 9. Add the time you wish to release the content on, if different from 12:00 AM in the **time** field.
@@ -34,7 +34,7 @@ To complete this form, follow these steps:
 * **contact_info** (Text, Optional): Add any contact information for the content owner, such as a phone number or address.
 * **email** (Email, Optional): Enter the email address of the content owner.
 * **consent** (Select One, Optional): Confirm your consent to release the content:
-	+ True
+	+ Yes
 	+ False
 * **date** (Date, Optional): Enter the date you wish to release the content on.
 * **time** (Time, Optional): If you wish to release the content on a specific time, enter it here.

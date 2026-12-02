@@ -76,6 +76,6 @@ This form is designed to evaluate your knowledge of accounting and IFRS (Interna
 	+ Not very confident
 	+ Not confident at all
 * **Would You Be Interested in Further IFRS Training?**: Choose one of the provided options to indicate your interest in further IFRS training.
-	+ 'True'
+	+ Yes
 	+ Maybe
 	+ 'False'

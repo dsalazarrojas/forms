@@ -33,7 +33,7 @@ The Accounting Ethics Survey is designed to gather information on your experienc
 	+ Moderately
 	+ Significantly
 * **Are you aware of your firm's whistleblower policy?** (`awareness_of_whistleblower_policy`, select_one, required: true): Select the option that best describes your awareness:
-	+ True
+	+ Yes
 	+ False
 	+ Not Sure
 * **Rate the effectiveness of recent ethics training** (`effectiveness_of_ethics_training`, select_one, required: true): Rate the effectiveness of the recent ethics training:

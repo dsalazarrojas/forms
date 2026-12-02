@@ -12,7 +12,7 @@ This form is for confirming the receipt of a scholarship award. It helps ensure 
 * **Award Confirmation** (`award_confirmation`, select_one, required/optional): Choose the correct option from the list to confirm receipt of the scholarship.
 * **Recipient Information** (`recipient_info`, text, required/optional): Enter the recipient's name and other relevant details as it appears on the official scholarship documents.
 * **Scholarship Details** (`scholarship_details`, text, required/optional): Provide a brief description of the scholarship, including the award amount and any other relevant details.
-* **Confirm Scholarship** (`confirm_scholarship`, select_one, required/optional): Select "True" to confirm that the recipient has accepted the scholarship, or "False" to decline it.
+* **Confirm Scholarship** (`confirm_scholarship`, select_one, required/optional): Select Yes to confirm that the recipient has accepted the scholarship, or No to decline it.
 
 ## Tips
 * Please ensure that the recipient's information is accurate and up-to-date.

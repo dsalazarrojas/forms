@@ -14,7 +14,7 @@ To complete this form, simply fill out the required fields:
     + Other
 *   **Next Steps** (`title`, `text`, `optional`): If you have any additional information or next steps you'd like to share, you can provide it here.
 *   **Follow-up** (`title`, `select_multiple`, `optional`): If you'd like to be followed up on, select one or more options from the provided list. You can choose:
-    + True
+    + Yes
     + False
     + Maybe
 *   **Additional Notes** (`title`, `note`, `optional`): If you have any additional comments or information you'd like to share, you can do so here.

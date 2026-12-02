@@ -31,7 +31,7 @@ To complete the form, please follow these steps:
 * **Email** (`email`, `email`, optional): If you would like to be contacted for future sessions, please enter your email address.
 * **Phone** (`phone`, `text`, optional): If you would like to be contacted for future sessions, please enter your phone number.
 * **Would you like to schedule next session** (`would_like_to_schedule_next_session`, `select_one`, optional): Indicate if you would like to schedule a next session:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 

@@ -61,7 +61,7 @@ To complete this form accurately and efficiently, please follow these steps:
 * **Any Other Accommodation Needs?** (<code>accommodation_needs</code>, <type>text</type>): If you have any other accommodation needs, please specify.
 * **Current Research Focus or Interest** (<code>research_focus</code>, <type>text</type>): Please specify your current research focus or interest.
 * **Interested in Networking Opportunities?** (<code>networking_interest</code>, <type>select_one</type>): Indicate your interest in networking opportunities, such as:
-	+ True
+	+ Yes
 	+ Maybe
 	+ False
 * **Additional Comments or Questions** (<code>additional_comments</code>, <type>text</type>): If you have any additional comments or questions, please provide them here.

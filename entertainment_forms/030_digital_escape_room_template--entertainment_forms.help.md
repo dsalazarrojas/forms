@@ -68,7 +68,7 @@ To complete this form, follow these steps:
 	+ Label: submit_button
 	+ Type: select_one
 	+ Hint: null
-	+ Options: True, False, pending
+	+ Options: Yes, No, pending
 * **email** (email, required: false): Enter your email address.
 	+ Label: email
 	+ Type: email

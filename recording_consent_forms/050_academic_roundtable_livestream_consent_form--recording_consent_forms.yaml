@@ -41,8 +41,8 @@ inputSchema:
       hint: Permission for streaming to public channels
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: consent_to_record
@@ -50,8 +50,8 @@ inputSchema:
       hint: Permission to retain recording for archive
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: restrictions_on_use

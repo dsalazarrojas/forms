@@ -16,7 +16,7 @@ To complete the form, follow these steps:
 * **Trainer Communication** (Page 1, Field 2): Describe the trainer's communication style, including how well they explained exercises, provided feedback, and kept you engaged.
 * **Motivation** (Page 1, Field 3): Describe what motivated you to come to the gym and start a training program. This can include your fitness goals, reasons for joining the gym, or any specific goals you wanted to achieve.
 * **Overall Satisfaction** (Page 1, Field 4): Rate your overall satisfaction with the training session, from 1 (very dissatisfied) to 5 (very satisfied).
-* **Would Recommend Trainer** (Page 1, Field 5): Indicate whether you would recommend this trainer to a friend, with options for "True", "False", or "maybe".
+* **Would Recommend Trainer** (Page 1, Field 5): Indicate whether you would recommend this trainer to a friend, with options for Yes, No, or "maybe".
 * **Comments** (Page 1, Field 6): Provide any additional comments or feedback about the trainer or your experience.
 * **Gym Name** (Page 1, Field 7): Please enter the name of the gym you visited.
 * **Overall Satisfaction** (Page 1, Field 8): This field is optional and allows you to provide any additional details about your overall satisfaction.

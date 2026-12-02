@@ -9,7 +9,7 @@ This form is used to record the attendance of members at a monthly meeting of a 
 3.  Select the correct meeting date from the calendar provided in the "Meeting Date" field.
 4.  In the "Member Name" field, type the name of the member who attended the meeting.
 5.  Select "Yes" or "No" from the options for "Member Position" to indicate whether the member attended their position at the meeting.
-6.  For "Attendance Status", select all relevant options for the member, such as "True" for attending, "False" for not attending, and "Maybe" for unsure attendance.
+6.  For "Attendance Status", select all relevant options for the member, such as Yes for attending, No for not attending, and "Maybe" for unsure attendance.
 
 ## Field-by-Field Explanation
 

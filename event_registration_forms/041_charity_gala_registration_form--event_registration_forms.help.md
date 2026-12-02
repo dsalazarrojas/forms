@@ -68,7 +68,7 @@ This form is used to register for the charity gala event. It will ask for your c
 * Interested in Auction (`<id: 13`, `label: Interested in Auction`, `type: select_one`, `required: true>`): Let us know if you are interested in participating in the auction:
   - Yes definitely
   - Maybe
-  - False
+  - No
 
 ### Additional Donation
 * Additional Donation (`<id: 14`, `label: Additional Donation`, `type: select_one`, `required: false>`): You can also contribute extra funds to support the cause if you wish:

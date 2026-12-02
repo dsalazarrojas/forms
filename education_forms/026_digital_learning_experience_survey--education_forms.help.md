@@ -16,7 +16,7 @@ This form is designed to gather data on the digital learning experience of stude
 * **Class Name** (`class_name`, text, optional): Please provide the name of your class or the course you are taking.
 * **Survey Start Date** (`survey_start_date`, date, optional): This field is not used in this form. Please leave it blank.
 * **Survey End Date** (`survey_end_date`, date, optional): This field is not used in this form. Please leave it blank.
-* **Have you ever taken an online course?** (`question1`, select_one, optional): Please answer with either 'True' or 'False'. 
+* **Have you ever taken an online course?** (`question1`, select_one, optional): Please answer with either Yes or No. 
 * **How often do you take online courses?** (`question2`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Rarely, Occasionally, Frequently).
 * **What type of device do you use most frequently for taking online courses?** (`question3`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Laptop, Tablet, Phone, Other).
 * **Notes** (`notes`, note, optional): Please provide any additional information or comments about your learning experience.
@@ -34,8 +34,8 @@ This form is designed to gather data on the digital learning experience of stude
 * **How do you usually access online courses?** (`question13`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Computer, Phone, Tablet, Other).
 * **What do you usually do after an online course?** (`question14`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Apply what I learned, Discuss with others, Do nothing, Other).
 * **What do you usually do after an online course?** (`question15`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Apply what I learned, Discuss with others, Do nothing, Other).
-* **Do you usually have any difficulties with taking online courses?** (`question16`, select_multiple, optional): Please select all applicable options that apply to you (e.g., 'True', 'False', Other).
-* **Do you usually take breaks while taking online courses?** (`question17`, select_multiple, optional): Please select all applicable options that apply to you (e.g., 'True', 'False', Other).
+* **Do you usually have any difficulties with taking online courses?** (`question16`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Yes, No, Other).
+* **Do you usually take breaks while taking online courses?** (`question17`, select_multiple, optional): Please select all applicable options that apply to you (e.g., Yes, No, Other).
 
 ## Tips
 

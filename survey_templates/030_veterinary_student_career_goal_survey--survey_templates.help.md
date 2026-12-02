@@ -51,10 +51,10 @@ To complete this form, follow these steps:
 	+ Job security
 	+ Job flexibility
 * **Job security** (`job_security`, select_multiple, optional): Choose one or more of the options provided that best represent your desired job security.
-	+ True
+	+ Yes
 	+ False
 * **Work flexibility** (`work_flexibility`, select_multiple, optional): Select one or more of the options provided that best represent your desired work flexibility.
-	+ True
+	+ Yes
 	+ False
 * **What certifications do you need?** (`professional_certifications`, select_multiple, optional): Choose one or more of the options provided that best represent the certifications you need for your desired career path.
 	+ Certified

@@ -24,7 +24,7 @@ The Return To School Survey is a form designed to gather information from parent
 	+ COVID-19 Concerns
 	+ Health Concerns
 * **Will the Student Return to School?** (`school_returning`, select_one, true): Please indicate whether your child will return to school or not:
-	+ False
+	+ No
 	+ True
 	+ Maybe
 

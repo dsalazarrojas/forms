@@ -13,7 +13,7 @@ To complete this form, simply follow these steps:
 
 * **User Input** (`user_input`, text, not required): This is a text field where you can provide any additional comments or thoughts about our sewing patterns.
 * **What do you think of our patterns?** (`question_1`, select_one, not required): This question asks you to rate your overall impression of our patterns. Select one of the options: Very Good, Good, Fair, or Bad.
-* **Would you like to see more patterns like this?** (`question_2`, select_multiple, not required): This question asks you if you would like to see more patterns similar to the one you are currently viewing. Choose one or more of the options: True, False, or Maybe.
+* **Would you like to see more patterns like this?** (`question_2`, select_multiple, not required): This question asks you if you would like to see more patterns similar to the one you are currently viewing. Choose one or more of the options: Yes, No, or Maybe.
 * **What do you think could be improved?** (`question_3`, text, not required): This question asks you to provide specific suggestions for improvement.
 * **What do you like about this pattern?** (`question_4`, select_one, not required): This question asks you to choose something you liked about the pattern. Select one of the options: The design was great, The instructions were clear, The materials were adequate, or Other (please specify).
 * **What do you dislike about this pattern?** (`question_5`, select_multiple, not required): This question asks you to choose one or more things you disliked about the pattern. Select one or more of the options: The design was poor, The instructions were unclear, The materials were inadequate, or Other (please specify).

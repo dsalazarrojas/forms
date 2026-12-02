@@ -22,7 +22,7 @@ The Family Reunion Checklist Form is a comprehensive tool to collect information
 * **Event Date** (`event_date`, date, required): Enter the date of the family reunion.
 * **Event Time** (`event_time`, time, required): Enter the time of the family reunion.
 * **RSVP Status** (`rsvp_status`, select_multiple, required): Choose your RSVP status:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Activity List** (`activity_list`, select_multiple, required): Choose the activities you'll be participating in.

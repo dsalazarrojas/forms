@@ -14,7 +14,7 @@ To complete this form, please follow these steps:
 * **Athlete Info** (`1`, `text`, required/optional): Provide a brief description of the athlete(s) involved in the sports team promotion.
 * **Parent Info** (`2`, `text`, required/optional): Enter information about the parent(s) related to the athlete(s).
 * **Promotion Terms** (`3`, `text`, required/optional): Explain the terms and conditions of the sports team promotion.
-* **Consent** (`4`, `select_one`, required/optional): Indicate whether you consent to the promotion of the sports team. Choose from 'True' or 'False'.
+* **Consent** (`4`, `select_one`, required/optional): Indicate whether you consent to the promotion of the sports team. Choose from Yes or No.
 * **Athlete Name** (`5`, `text`, required/optional): Enter the name of the athlete involved in the sports team promotion.
 * **Athlete Image** (`6`, `text`, required/optional): Share an image of the athlete related to the promotion (if any).
 * **Parent Name** (`7`, `text`, required/optional): Enter the name of the parent(s) related to the athlete(s).

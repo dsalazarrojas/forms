@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 * **resident_details** (`resident_details`, text, optional): This field is for any additional information about the resident that is relevant to biometric access.
 * **access_type** (`access_type`, select_one, optional): Choose which biometric access type you consent to use (Face ID, Iris Scanner, Fingerprint Reader, Retina Scanner).
 * **biometric_access_type** (`biometric_access_type`, select_multiple, optional): Choose multiple biometric access types you consent to use.
-* **consent** (`consent`, select_one, optional): Check 'True' if you give consent or 'False' if you do not consent.
+* **consent** (`consent`, select_one, optional): Check Yes if you give consent or No if you do not consent.
 * **signature** (`signature`, note, optional): Provide any additional information or comments related to biometric access.
 * **signature_date** (`signature_date`, date, optional): Enter the date of your signature.
 * **submit** (`submit`, text, optional): Click this field to submit the form.

@@ -21,5 +21,5 @@ The Client Interaction Survey is a tool used to evaluate the quality of service 
 * **Feedback** (`section_feedback`, note, Optional): This section is for providing any additional feedback or comments you may have.
 * **What did we do well during this interaction?** (`strengths`, text, Optional): Share with us what we did well during the interaction.
 * **What could we have done better?** (`improvements`, text, Optional): Share with us what we could have done better during the interaction.
-* **Would you recommend our services to others?** (`referral_likelihood`, select_one, Optional): Rate your willingness to recommend our services to others, using the scale: True, False, Maybe.
+* **Would you recommend our services to others?** (`referral_likelihood`, select_one, Optional): Rate your willingness to recommend our services to others, using the scale: Yes, No, Maybe.
 * **Any additional comments** (`additional_comments`, text, Optional): This field is for providing any additional comments or feedback you may have.

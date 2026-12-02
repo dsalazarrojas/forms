@@ -20,7 +20,7 @@ The Cervical Cancer Awareness Quiz is designed to assess your knowledge about ce
 *   **Quiz Questions (Section)**
 
     *   **Is the Human Papillomavirus (HPV) a common cause of cervical cancer?** (`quiz_hpv_cause`, select_one, required): Choose the correct option from the list.
-        - True
+        - Yes
         - False
         - Unsure
     *   **What is the primary screening test for cervical cancer?** (`quiz_screening_method`, select_one, required): Choose the correct option from the list.
@@ -30,7 +30,7 @@ The Cervical Cancer Awareness Quiz is designed to assess your knowledge about ce
         - Blood Pressure Check
     *   **Is there a vaccine available to help prevent cervical cancer?** (`quiz_prevention_vaccine`, select_one, required): Choose the correct option from the list.
         - Yes, the HPV vaccine
-        - False
+        - No
         - Only for other types of cancer
     *   **Does cervical cancer always show symptoms in its early stages?** (`quiz_symptoms_early_stage`, select_one, required): Choose the correct option from the list.
         - Yes, always

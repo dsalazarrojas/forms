@@ -55,6 +55,6 @@ This Class Enrollment Request Form is designed to gather information from studen
 * **Parent Email Address** (<name>: email, required): Enter a valid email address for your parent or guardian.
 * **I Certify** (<name>: select_one, required): Acknowledge that all information provided is accurate and complete:
 	+ Yes, I certify
-	+ False
+	+ No
 
 Note: Please ensure you complete all required fields and provide accurate information.

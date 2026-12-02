@@ -37,7 +37,7 @@ To complete this form, please provide the following information:
 * **Sampling Method Employed** (Text, Required): Describe the method used to collect the samples.
 * **Desired Review Completion Date** (Date, Required): Select a date by which you would like the review to be completed.
 * **Have Technical Specifications Been Provided?** (Select One, Required): Indicate whether technical specifications have been provided:
-	+ True
+	+ Yes
 	+ False
 	+ Included in this form
 * **Additional Technical Review Notes** (Text, Optional): Provide any additional information or notes for the review.

@@ -61,5 +61,5 @@ This form is designed to collect information about drone risks, including risk l
 	+ Enter the weight of the battery in [units].
 * **Drone Warranty** (Page 1)
 	+ Select whether the drone is under warranty:
-		- True
+		- Yes
 		- False

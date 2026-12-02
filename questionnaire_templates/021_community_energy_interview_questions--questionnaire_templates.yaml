@@ -134,9 +134,9 @@ inputSchema:
       hint: EV ownership status
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No, But Considering
-      - 'False'
+      - 'No'
       required: true
     - id: 14
       name: ev_charging_needs
@@ -146,7 +146,7 @@ inputSchema:
       options:
       - Yes, Home Charging
       - Yes, Public Charging
-      - 'False'
+      - 'No'
       - Not Applicable
       required: true
     - id: 15
@@ -181,7 +181,7 @@ inputSchema:
       - Yes, Up to 5% More
       - Yes, Up to 10% More
       - Yes, Up to 20% More
-      - 'False'
+      - 'No'
       required: true
     - id: 18
       name: additional_comments

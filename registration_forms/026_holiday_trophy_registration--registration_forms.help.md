@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 * **Participant Email** (`participant_email`, `email`, optional): Enter the participant's email address.
 * **Participant Phone** (`participant_phone`, `text`, optional): Enter the participant's phone number.
 * **Participant Email Confirmed** (`participant_email_confirmed`, `select_multiple`, optional): Select 'Yes' if the participant's email has been confirmed; otherwise, select 'No'.
-* **Yes/No** (`participant_email_confirmed_yes_no`, `select_multiple`, optional): If participant's email is confirmed, select 'True'; otherwise, select 'False'.
+* **Yes/No** (`participant_email_confirmed_yes_no`, `select_multiple`, optional): If participant's email is confirmed, select Yes; otherwise, select No.
 * **Note** (`participant_email_confirmed_note`, `note`, optional): Add any notes about the participant's email confirmation.
 * **Participant Address** (`participant_address`, `text`, optional): Enter the participant's address.
 * **Participant City** (`participant_city`, `text`, optional): Enter the participant's city.

@@ -20,7 +20,7 @@ The New Beverage Flavor Feedback Survey is a survey designed to collect feedback
 	+ No
 * **Additional comments** (`feedback`): Provide any additional comments or suggestions you may have about the drink.
 * **Have you purchased this drink?** (`drink_purchase`): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **How often do you buy this drink?** (`purchase_frequency`): Enter the frequency of your purchases (e.g., daily, weekly, monthly, never).
 * **Where do you usually buy this drink?** (`purchase_location`): Select all that apply:

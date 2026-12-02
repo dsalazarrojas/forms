@@ -135,8 +135,8 @@ inputSchema:
       hint: Previous procedures
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: previous_treatments_detail
@@ -161,7 +161,7 @@ inputSchema:
       hint: Affects treatment options
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, Pregnant
       - Yes, Breastfeeding
       - Not Applicable
@@ -172,8 +172,8 @@ inputSchema:
       hint: Affects treatment safety
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       - Not Sure
       required: true
     - id: 20
@@ -182,8 +182,8 @@ inputSchema:
       hint: Affects treatment eligibility
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 21
       name: treatment_goals

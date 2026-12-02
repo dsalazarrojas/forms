@@ -26,7 +26,7 @@ This survey is designed to gather your feedback about your experience with our w
 	+ Contact Shelter
 	+ Other
 * **Is This Your First Time on Our Website** (`first_time_visitor`, select_one, Required): Indicate if this is your first time visiting our website.
-	+ True
+	+ Yes
 	+ False
 * **Overall Website Satisfaction** (`overall_satisfaction`, select_one, Required): Rate your overall satisfaction with our website.
 	+ Very Satisfied

@@ -31,10 +31,10 @@ To complete this form, follow these steps:
 * **Number of Fireworks** (Number): Enter the number of fireworks used (if applicable).
 * **Noise Level** (Number): Enter the level of noise made during the incident (on a scale of 1-10).
 * **Did you call 911?** (Select One): Check if you called 911 after the incident. Options:
-	+ True
+	+ Yes
 	+ False
 * **Did you report to police?** (Select One): Check if you reported the incident to the police. Options:
-	+ True
+	+ Yes
 	+ False
 * **Witness Statements** (Text): Enter any witness statements about the incident.
 * **Description of Incident** (Text): Enter a detailed description of the incident.

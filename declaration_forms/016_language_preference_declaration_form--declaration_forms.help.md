@@ -16,16 +16,16 @@ This form is designed to collect information about your language preferences, sk
 * **What is your primary language?** (`primary_language`, `select_multiple`, required/optional): Please select all the languages you are fluent in, or those you use most frequently in your daily activities.
 * **What is your preferred contact language?** (`preferred_contact_language`, `select_multiple`, required/optional): Please select the language you prefer to use for contact and communication.
 * **How much translation needs do you have?** (`translation_needs`, `select_multiple`, required/optional): Please select all the languages in which you need translations.
-* **Do you have a primary English language proficiency?** (`main_english_language`, `select_one`, required/optional): Please answer True if you are proficient in English, False if you are not, or Not sure if you are unsure.
+* **Do you have a primary English language proficiency?** (`main_english_language`, `select_one`, required/optional): Please answer Yes if you are proficient in English, No if you are not, or Not sure if you are unsure.
 * **What language are documents usually in for your work?** (`language_of_documents`, `select_multiple`, required/optional): Please select the language in which documents are usually provided for your work.
 * **What is your preferred contact language?** (`preferred_language_2`, `select_multiple`, required/optional): Please select the language you prefer to use for contact and communication.
 * **Primary Language 2** (`primary_language_2`, `select_multiple`, required/optional): Please select all the languages you are fluent in, or those you use most frequently in your daily activities.
-* **Do you have a main English language proficiency?** (`main_english_language_2`, `select_one`, required/optional): Please answer True if you are proficient in English, False if you are not, or Not sure if you are unsure.
+* **Do you have a main English language proficiency?** (`main_english_language_2`, `select_one`, required/optional): Please answer Yes if you are proficient in English, No if you are not, or Not sure if you are unsure.
 * **What translation needs do you have in your work?** (`language_needs`, `select_multiple`, required/optional): Please select all the languages in which you need translations.
 * **Document Language** (`document_language`, `select_multiple`, required/optional): Please select the language in which documents are usually provided for your work.
 * **Preferred Language 2** (`preferred_language_2`, `select_multiple`, required/optional): Please select the language you prefer to use for contact and communication.
 * **Primary Language 3** (`primary_language_3`, `select_multiple`, required/optional): Please select all the languages you are fluent in, or those you use most frequently in your daily activities.
-* **Do you have a primary English language proficiency?** (`main_english_language_3`, `select_one`, required/optional): Please answer True if you are proficient in English, False if you are not, or Not sure if you are unsure.
+* **Do you have a primary English language proficiency?** (`main_english_language_3`, `select_one`, required/optional): Please answer Yes if you are proficient in English, No if you are not, or Not sure if you are unsure.
 
 **Tips**
 

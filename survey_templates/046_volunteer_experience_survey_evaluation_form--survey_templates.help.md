@@ -39,7 +39,7 @@ To complete this form, follow these steps:
 
 ### Were You a Participant Last 12 Months?
 * **Were You a Participant Last 12 Months?** (`volunteer_experience_survey_evaluation_form_were_you_a_participant_last_12_months`, `select_one`, required/optional): Choose one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 
@@ -51,12 +51,12 @@ To complete this form, follow these steps:
 
 ### Were You a Veteran?
 * **Were You a Veteran?** (`volunteer_experience_survey_evaluation_form_were_you_a_veteran`, `select_one`, required/optional): Choose one of the following:
-	+ True
+	+ Yes
 	+ False
 
 ### Were You Participating?
 * **Were You Participating?** (`volunteer_experience_survey_evaluation_form_were_you_participating`, `select_multiple`, required/optional): Choose one or more of the following:
-	+ True
+	+ Yes
 	+ False
 
 ### What Made it Hard for You?
@@ -70,13 +70,13 @@ To complete this form, follow these steps:
 
 ### Would You Participate Again?
 * **Would You Participate Again?** (`volunteer_experience_survey_evaluation_form_would_you_participate_again`, `select_one`, required/optional): Choose one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 
 ### Would You Recommend?
 * **Would You Recommend?** (`volunteer_experience_survey_evaluation_form_would_you_recommend`, `select_one`, required/optional): Choose one of the following:
-	+ True
+	+ Yes
 	+ False
 
 ### Additional Comments

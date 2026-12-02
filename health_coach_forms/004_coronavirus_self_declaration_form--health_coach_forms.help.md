@@ -34,7 +34,7 @@ To complete this form, follow these steps:
   + Never
 * **Symptom Location (text, optional): Describe the location where you are experiencing the symptoms:**
 * **HIPAA (select_one, optional): Confirm your HIPAA compliance:**
-  + True
+  + Yes
   + False
 * **Comments (note, optional): Add any comments about your symptoms or situation:**
 * **Submit (select_one, optional): Confirm your submission:**

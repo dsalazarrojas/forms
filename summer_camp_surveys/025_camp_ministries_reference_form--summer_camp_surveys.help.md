@@ -27,7 +27,7 @@ To complete the form, follow these steps:
 * **Candidate Strengths** (Optional, Text): List key strengths and qualities observed.
 * **Areas for Development** (Optional, Text): Suggest areas for growth or training.
 * **Recommendation** (Required, Select One):
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Additional Comments** (Optional, Text): Provide any other relevant information for selection.

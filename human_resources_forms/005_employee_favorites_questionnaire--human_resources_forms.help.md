@@ -26,7 +26,7 @@ To complete this form, simply fill out each field according to your preferences 
 
 ### <label>Recommend</label>
 * **Recommend** (`recommend`, select_one, required: false): Do you think you'd like to recommend us to a friend or family member? Choose from the options below:
-	+ True
+	+ Yes
 	+ False
 
 ### <label>Favorite Drink</label>

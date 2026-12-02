@@ -7,7 +7,7 @@ The workshop attendance form is designed to collect information from attendees t
 2. Select the date of the workshop from the date picker.
 3. Enter your email address in the format `name@domain.com`.
 4. Enter your name as it appears on your identification documents.
-5. If you have any other attendees with you, select the option "True" and enter their names in the field "Other attendees names".
+5. If you have any other attendees with you, select the option Yes and enter their names in the field "Other attendees names".
 6. Enter the contact phone number of the attendee.
 7. Add any comments or special requests in the "Comments" field.
 8. Enter the workshop location in the "Workshop Location" field.

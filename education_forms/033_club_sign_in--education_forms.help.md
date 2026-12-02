@@ -29,4 +29,4 @@ To complete this form, follow these steps:
 * **Interested in Committee Participation** (`interested_committees`, select_multiple, optional): Select the committees you are interested in participating with.
 * **Dietary Restrictions** (`dietary_restrictions`, select_multiple, optional): Select any dietary restrictions you have (e.g., Vegetarian, Vegan, Gluten-Free, etc.).
 * **Quick Feedback or Comments** (`feedback_comments`, text, optional): Provide any comments or feedback to help us improve.
-* **Sign Up for Newsletter** (`newsletter_signup`, select_one, optional): Select "True" to receive the club newsletter.
+* **Sign Up for Newsletter** (`newsletter_signup`, select_one, optional): Select Yes to receive the club newsletter.

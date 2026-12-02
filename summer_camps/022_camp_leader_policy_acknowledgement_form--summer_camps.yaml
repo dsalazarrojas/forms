@@ -37,8 +37,8 @@ inputSchema:
       hint: Has required training been completed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: signature
@@ -74,6 +74,6 @@ inputSchema:
       hint: Whether renewal acknowledgement is required annually
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false

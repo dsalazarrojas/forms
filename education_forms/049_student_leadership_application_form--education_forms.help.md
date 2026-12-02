@@ -31,8 +31,8 @@ The Student Leadership Application Form is a tool used to assess a student's lea
 *   **How committed are you to being a student leader?** (Text, Optional): Rate your commitment level, with 1 being low and 5 being high.
 *   **Why do you want to be a student leader?** (Text, Optional): Explain why you want to be a student leader and what motivates you.
 *   **What is your level of education?** (Select One, Optional): Choose from High School, College, or University.
-*   **Have you ever been in any student leadership role?** (Select One, Optional): Choose "True" if you have been in any student leadership role, "False" otherwise.
-*   **Have you received any leadership training?** (Select One, Optional): Choose "True" if you have received leadership training, "False" otherwise.
+*   **Have you ever been in any student leadership role?** (Select One, Optional): Choose Yes if you have been in any student leadership role, No otherwise.
+*   **Have you received any leadership training?** (Select One, Optional): Choose Yes if you have received leadership training, No otherwise.
 *   **Previous Leadership Experience** (Text, Optional): Describe your previous leadership experiences.
 *   **Leadership Skills** (Text, Optional): List your leadership skills, such as communication, decision-making, and problem-solving.
 *   **Why Leadership?** (Text, Optional): Explain why leadership is important to you and what motivates you.

@@ -30,8 +30,8 @@ inputSchema:
       hint: Do you permit this story to be stored in our permanent digital archive?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: research_consent
@@ -39,8 +39,8 @@ inputSchema:
       hint: May researchers use this story for public health studies?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: marketing_consent
@@ -48,8 +48,8 @@ inputSchema:
       hint: May we use excerpts for newsletters or social media?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 7
       name: edit_permission
@@ -57,8 +57,8 @@ inputSchema:
       hint: We may fix grammar or spelling without changing the meaning
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: anonymity_preference

@@ -20,4 +20,4 @@ To complete the form, please follow these steps:
 * **Emergency contact name and phone** (`emergency_contact`, text, required): Enter the name and phone number of an emergency contact.
 * **Insurance provider and policy number** (`insurance_details`, text, optional): If you have an insurance provider and policy number, please enter it here.
 * **Liability waiver signed** (`waiver_signed`, select_one, required): Please indicate that you have read and agreed to the liability waiver by selecting "True".
-* **Consent to use photos** (`consent_photo_release`, select_one, optional): Indicate your consent to use your photos for promotional materials by selecting "True".
+* **Consent to use photos** (`consent_photo_release`, select_one, optional): Indicate your consent to use your photos for promotional materials by selecting Yes.

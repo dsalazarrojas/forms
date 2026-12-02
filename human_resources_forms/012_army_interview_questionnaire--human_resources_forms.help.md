@@ -38,12 +38,12 @@ The Army Interview Questionnaire is a comprehensive form designed to gather info
 	+ Fair
 	+ Poor
 * **Willingness to Relocate** (Willingness to relocate, select one, required): Select one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ With conditions
 * **Availability to Start** (Availability to Start, date, required): Enter your availability to start in the format MM/DD/YYYY.
 * **Any criminal convictions or legal issues** (Any criminal convictions or legal issues, select one, required): Select one of the following options:
-	+ False
+	+ No
 	+ True
 * **What motivates you to serve in the Army** (What motivates you to serve in the Army, text, required): Explain what motivates you to serve in the Army, including any personal or professional reasons.
 

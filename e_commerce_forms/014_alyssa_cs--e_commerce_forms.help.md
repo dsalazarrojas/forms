@@ -23,7 +23,7 @@ To complete this form, follow these steps:
 * **Favorite product** (`favorite_product`, `text`, optional): Enter your favorite product of interest.
 
 ### Agree to receive marketing emails (Marketing opt in)
-* **Agree to receive marketing emails** (`marketing_opt_in`, `select_one`, optional): Agree to receive marketing emails by selecting 'True'.
+* **Agree to receive marketing emails** (`marketing_opt_in`, `select_one`, optional): Agree to receive marketing emails by selecting Yes.
 
 ### Phone number (Phone number)
 * **Phone number** (`phone`, `text`, optional): Enter your optional contact phone number.
@@ -32,4 +32,4 @@ To complete this form, follow these steps:
 * **Feedback for the team** (`feedback`, `text`, optional): Enter any optional comments for the team.
 
 ### Agree to receive marketing emails (Marketing opt in)
-* **Agree to receive marketing emails** (`marketing_opt_in`, `select_one`, optional): This question is asking you to agree to receive marketing emails by selecting 'True'. This can be useful for the team to know your preferences on receiving marketing materials.
+* **Agree to receive marketing emails** (`marketing_opt_in`, `select_one`, optional): This question is asking you to agree to receive marketing emails by selecting Yes. This can be useful for the team to know your preferences on receiving marketing materials.

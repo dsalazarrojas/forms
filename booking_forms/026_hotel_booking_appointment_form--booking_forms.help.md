@@ -26,7 +26,7 @@ The Hotel Booking Appointment Form is a tool for clients to book a hotel appoint
 	+ Gym
 * **Special Requests** (`special_requests`, note, not required): Enter any special requests.
 * **Confirm Appointment** (`confirm_appointment`, select_one, not required): Confirm your appointment details:
-	+ True
+	+ Yes
 	+ False
 * **Comments** (`comments`, note, not required): Enter any additional comments.
 

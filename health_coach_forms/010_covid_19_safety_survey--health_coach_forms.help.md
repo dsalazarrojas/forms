@@ -23,7 +23,7 @@ To complete this form, follow these steps:
 	+ Female
 	+ Other
 * **Vaccine Administered** (`vaccine_administered`, select_multiple, **optional**): Have you received the Covid-19 vaccine?:
-	+ True
+	+ Yes
 	+ False
 * **Vaccine Side Effects** (`vaccine_side_effects`, select_multiple, **optional**): If you have received the Covid-19 vaccine, have you experienced any side effects?:
 	+ None

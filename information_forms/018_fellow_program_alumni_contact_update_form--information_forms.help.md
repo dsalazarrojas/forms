@@ -14,7 +14,7 @@ This form is designed to collect and update contact information for Fellow Progr
 * **First Name** (`first_name`, text, optional): Enter the Fellow Program Alumni's first name.
 * **Last Name** (`last_name`, text, optional): Enter the Fellow Program Alumni's last name.
 * **Email** (`email`, email, optional): Enter the Fellow Program Alumni's email address.
-* **Email Confirmed** (`email_confirmed`, select_one, optional): Confirm that you've entered the correct email address. Choose "True" if you're sure, "False" otherwise.
+* **Email Confirmed** (`email_confirmed`, select_one, optional): Confirm that you've entered the correct email address. Choose Yes if you're sure, No otherwise.
 * **Phone** (`phone`, text, optional): Enter the Fellow Program Alumni's phone number.
 * **Fax** (`fax`, text, optional): Enter the Fellow Program Alumni's fax number.
 * **Address 1** (`address_1`, text, optional): Enter the Fellow Program Alumni's address line 1.

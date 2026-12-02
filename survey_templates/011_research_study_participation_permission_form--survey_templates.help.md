@@ -30,7 +30,7 @@ To complete this form, please follow the instructions below:
 * **Participant Rights** (`participant_rights`): Enter your rights as a participant, including your expectations and limitations.
 * **Research Facilities** (`research_facilities`): Select the research facilities that will be used during the study.
 * **Data Collection** (`data_collection`): Choose the data collection options that apply to you:
-	+ True
+	+ Yes
 	+ False
 * **Data Security** (`data_security`): Select the level of data security that suits your preferences:
 	+ Public

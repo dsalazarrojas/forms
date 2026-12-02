@@ -113,8 +113,8 @@ inputSchema:
       hint: Were there witnesses to the incident
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: witness_names
@@ -185,8 +185,8 @@ inputSchema:
       hint: Was a police report filed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 21

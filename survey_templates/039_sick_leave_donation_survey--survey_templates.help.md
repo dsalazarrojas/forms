@@ -54,13 +54,13 @@ To complete this form, simply follow these steps:
 ### **8. How do you think this feedback will be used to guide internal policy decisions across departments?** (`id: 8`)
 * Label: How do you think this feedback will be used to guide internal policy decisions across departments?
 * Type: Select Multiple
-* Options: True, False, Not sure
+* Options: Yes, No, Not sure
 * Purpose: Indicate how you think the feedback will be used.
 
 ### **9. Do you recommend this feedback to be used to guide internal policy decisions across departments?** (`id: 9`)
 * Label: Do you recommend this feedback to be used to guide internal policy decisions across departments?
 * Type: Select Multiple
-* Options: True, False, Not sure
+* Options: Yes, No, Not sure
 * Purpose: Decide if you recommend the feedback to be used.
 
 ### **10. What are your suggestions for improvement for internal policy decisions across departments?** (`id: 10`)

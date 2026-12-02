@@ -12,7 +12,7 @@ This form is used to obtain consent from pet owners for DNA sample testing. The 
 *   If you choose "Other" under "Pet Type", please describe the type of pet in the "Pet Breed" field.
 *   Select the "Testing Type" that applies to the pet's DNA sample testing. Options are DNA Testing, Blood Testing, or Microchip Testing.
 *   Indicate the purpose for which the DNA testing is being conducted. Select all applicable options from General Health, Insurance, Research, or Other.
-*   Decide how the test results will be reported to the pet owner. Options are True, False, or Only Owner.
+*   Decide how the test results will be reported to the pet owner. Options are Yes, No, or Only Owner.
 *   In the "Field 8" field, please enter any additional comments or details regarding the DNA testing. This field is optional.
 *   Enter the email address of the person who submitted the form. This field is not required.
 *   If you are the pet owner, please sign your name in the "Owner Signature" field to confirm that you have read and understood the consent form. If you are an authorized representative, please sign your name in this field.

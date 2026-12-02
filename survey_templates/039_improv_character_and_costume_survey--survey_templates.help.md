@@ -18,8 +18,8 @@ To complete this form, follow these steps:
 
 * **Character Details** (`character_details`, 1, Optional): This section is where you can add any additional details about the character, if needed.
 * **Character Name** (`character_name`, 2, Required): Enter the name of the character.
-* **Character Type** (`character_type`, 3, Optional): Choose the type of character (e.g., 'True' or 'False').
-* **Costume Needs** (`costume_needs`, 4, Optional): Select any necessary costumes and their corresponding needs (e.g., 'True', 'False', or 'Maybe').
+* **Character Type** (`character_type`, 3, Optional): Choose the type of character (e.g., Yes or No).
+* **Costume Needs** (`costume_needs`, 4, Optional): Select any necessary costumes and their corresponding needs (e.g., Yes, No, or 'Maybe').
 * **Experience Level** (`experience_level`, 5, Optional): Choose the experience level of the character (e.g., 'High' or 'Low').
 * **Costume Name** (`costume_name`, 6, Optional): Enter the name of the costume.
 * **Costume Type** (`costume_type`, 7, Optional): Select the type of costume (e.g., 'Yes' or 'No').

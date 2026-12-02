@@ -21,7 +21,7 @@ To fill out the form, simply select the desired date for your meeting on the fir
 * **Parent Name** (`parent_name`, text, required: false): Enter the parent's name who will attend the meeting.
 * **Teacher Name** (`teacher_name`, text, required: false): Enter the teacher's name who will attend the meeting.
 * **Schedule Next Meeting** (`schedule_next_meeting`, select_one, required: false): Decide whether you'd like to schedule the next meeting:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Schedule Next Meeting Other** (`schedule_next_meeting_other`, text, required: false): If you choose not to schedule the next meeting, you can specify your reason here.
 * **Notes** (`notes`, text, required: false): Add any additional notes about the meeting or discussion topics.

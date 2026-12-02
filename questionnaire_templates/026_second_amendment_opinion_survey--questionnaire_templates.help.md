@@ -11,7 +11,7 @@ This survey aims to gather opinions on various aspects related to gun rights, sa
 * **Introduction** (`Introduction`, `text`, optional): Briefly introduce yourself and provide any relevant context.
 * **Gun rights** (`Gun rights`, `number`, optional): Rate your level of agreement with gun rights on a scale of 1-10, where 1 is "Strongly disagree" and 10 is "Strongly agree".
 * **Safety concerns** (`Safety concerns`, `number`, optional): Rate your level of concern for gun safety on a scale of 1-10, where 1 is "Not concerned at all" and 10 is "Very concerned".
-* **Gun laws** (`Gun laws`, `select_one`, optional): Select whether you think current gun laws are effective (True) or ineffective (False) in addressing safety concerns.
+* **Gun laws** (`Gun laws`, `select_one`, optional): Select whether you think current gun laws are effective (Yes) or ineffective (No) in addressing safety concerns.
 * **Gun safety measures** (`Gun safety measures`, `select_multiple`, optional): Select one or more measures you think are essential for improved gun safety, such as Mandatory background checks, Red flag laws, or Gun safety education.
 * **Age group** (`Age group`, `select_one`, optional): Select the age group you belong to.
 * **Region** (`Region`, `select_one`, optional): Select the region where you reside.

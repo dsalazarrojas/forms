@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 * **Date Observe** (`date_observe`, `date`, not required): Provide the date when the observations were made.
 * **Caregiver Observing** (`caregiver_observing`, `select_one`, not required): Choose one of the options to indicate the caregiver's observing status:
 	+ Not Observed
-	+ True
+	+ Yes
 	+ False
 	+ No Information
 * **Gifted Toddler Age** (`gifted_toddler_age`, `number`, not required): Enter the child's age.
@@ -79,13 +79,13 @@ To complete this form, follow these steps:
 	+ No Information
 * **Gifted Toddler Parent/Child Care** (`gifted_toddler_parent_child_care`, `select_multiple`, not required): Choose one of the options to indicate the child's parent/child care status:
 	+ None
-	+ True
+	+ Yes
 	+ False
 	+ Other (Specify)
 	+ No Information
 * **Gifted Toddler Special Education Services** (`gifted_toddler_special_education_services`, `select_multiple`, not required): Select any special education services the child receives:
 	+ None
-	+ True
+	+ Yes
 	+ False
 	+ Other (Specify)
 	+ No Information

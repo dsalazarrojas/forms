@@ -98,25 +98,25 @@ To complete this form, please follow these steps:
 	+ Fair
 	+ Poor
 * **Fire Supervisor** (`fire_supervisor`, Multi-Select, Required): Select whether a fire supervisor is present.
-	+ True
+	+ Yes
 	+ False
 * **First Aid Supervisor** (`first_aid_supervisor`, Multi-Select, Required): Select whether a first aid supervisor is present.
-	+ True
+	+ Yes
 	+ False
 * **Safety Supervisor** (`safety_supervisor`, Multi-Select, Required): Select whether a safety supervisor is present.
-	+ True
+	+ Yes
 	+ False
 * **Fire Equipment Supervisor** (`fire_equipment_supervisor`, Multi-Select, Required): Select whether a fire equipment supervisor is present.
-	+ True
+	+ Yes
 	+ False
 * **Emergency Equipment Supervisor** (`emergency_equipment_supervisor`, Multi-Select, Required): Select whether an emergency equipment supervisor is present.
-	+ True
+	+ Yes
 	+ False
 * **Vehicle Equipment Supervisor** (`vehicle_equipment_supervisor`, Multi-Select, Required): Select whether a vehicle equipment supervisor is present.
-	+ True
+	+ Yes
 	+ False
 * **Site Inspector** (`site_inspector`, Multi-Select, Required): Select whether a site inspector is present.
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

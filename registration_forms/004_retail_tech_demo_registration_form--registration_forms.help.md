@@ -12,7 +12,7 @@ To complete this form, simply fill out the required fields with your information
 • **Company** (text, optional): Enter your company name, if applicable.
 • **Job Title** (text, optional): Enter your job title or role in your company.
 • **Demo Interests** (select multiple, optional): Select one or more demo sessions that interest you.
-• **Follow up consent** (select one, optional): Choose 'True' to receive follow-up information regarding the demo session.
+• **Follow up consent** (select one, optional): Choose Yes to receive follow-up information regarding the demo session.
 • **Demo session** (time, optional): Enter the time slot you are interested in, if applicable.
 • **Schedule** (time, optional): Enter the schedule you prefer for the demo session, if applicable.
 • **Notes** (note, optional): Add any additional comments or information regarding your registration.

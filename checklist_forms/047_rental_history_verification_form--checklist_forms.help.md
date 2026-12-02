@@ -37,12 +37,12 @@ The Rental History Verification Form is used to gather information about the app
 
 ### Property Details
 * **Property Details** (property_details): Check if the applicant owns property.
-    * Options: True, False
+    * Options: Yes, No
     * Required: No
 
 ### Rental Agreement
 * **Rental Agreement** (rental_agreement): Check if you had a rental agreement.
-    * Options: True, False
+    * Options: Yes, No
     * Required: No
 
 ### Lease Term

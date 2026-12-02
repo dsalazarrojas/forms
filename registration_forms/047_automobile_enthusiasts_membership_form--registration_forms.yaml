@@ -182,8 +182,8 @@ inputSchema:
       hint: Own a special car
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Planning To
       required: true
     - id: 20
@@ -221,7 +221,7 @@ inputSchema:
       type: select_one
       options:
       - Yes Will Share
-      - 'False'
+      - 'No'
       required: false
     - id: 25
       name: club_participation
@@ -252,7 +252,7 @@ inputSchema:
       type: select_one
       options:
       - Yes Interested
-      - 'False'
+      - 'No'
       - Maybe
       required: false
     - id: 28
@@ -292,7 +292,7 @@ inputSchema:
       - Yes Email
       - Yes Mail
       - Both
-      - 'False'
+      - 'No'
       required: true
     - id: 32
       name: event_notifications
@@ -303,7 +303,7 @@ inputSchema:
       - Yes Email
       - Yes Text
       - Both
-      - 'False'
+      - 'No'
       required: true
     - id: 33
       name: social_media
@@ -367,8 +367,8 @@ inputSchema:
       hint: Auto renew membership
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 39
       name: referral_info
@@ -443,8 +443,8 @@ inputSchema:
       hint: Will you follow
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 48
       name: liability_waiver
@@ -461,8 +461,8 @@ inputSchema:
       hint: OK to use photos
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 50
       name: member_signature

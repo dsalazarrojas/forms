@@ -62,8 +62,8 @@ To complete this form, follow the instructions below:
 * **Healthcare Provider Contact**: Phone or email for provider.
 * **Do You Understand the Risks**: Do you understand potential increased risk. Options: Yes - Fully Understood, Yes - Generally Understood, False.
 * **Risks Acknowledged**: Acknowledge health risks. Options: Yes - I Acknowledge Risks, False.
-* **School Policy Understood**: Do you understand school policies. Options: True, False.
-* **Will You Comply with Other Safety Measures**: Will you follow other school safety rules. Options: True, False.
+* **School Policy Understood**: Do you understand school policies. Options: Yes, No.
+* **Will You Comply with Other Safety Measures**: Will you follow other school safety rules. Options: Yes, No.
 * **Emergency Contact Name**: Name of emergency contact.
 * **Emergency Contact Phone**: Phone number for emergency contact.
 * **Parent or Guardian Signature**: Type your full name as signature.

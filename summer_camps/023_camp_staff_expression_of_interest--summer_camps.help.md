@@ -100,10 +100,10 @@ To complete this form, please follow the instructions below:
 	+ Yes - 3 references
 	+ Yes - 2 references
 	+ Yes - 1 reference
-	+ False
+	+ No
 * **Are You Willing to Undergo a Background Check** (`background_check_willing`, select_one, required): Select your willingness:
 	+ Yes - willing
-	+ False
+	+ No
 * **How Did You Hear About This Camp** (`how_heard_about_camp`, select_multiple, optional): Select how you heard about this camp:
 	+ Church referral
 	+ Friend or family

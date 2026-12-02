@@ -115,7 +115,7 @@ The Cluster Analysis Assessment form is a crucial tool for gathering project det
 	+ Lack of Domain Knowledge
 	+ None So Far
 * **Will Results Be Presented to Stakeholders** (`stakeholder_presentation`, select_one, optional): Indicate whether results will be presented to stakeholders:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Expected Deliverables** (`deliverables`, select_multiple, required): Select the expected outputs from the analysis:

@@ -30,7 +30,7 @@ To complete this form, please answer the questions to the best of your ability. 
 	+ Poor
 * **Improvement Suggestions Text** (`improvement_suggestions_text`, <text>, **Required**): Provide more detailed suggestions for improvement.
 * **Feature Requests** (`feature_requests`, <select_one>, **Required**): Tell us if you have any feature requests:
-	+ True
+	+ Yes
 	+ False
 * **Feature Requests Text** (`feature_requests_text`, <text>, **Optional**): If you have any additional feature requests, please provide more details.
 * **Usability Improvement** (`usability_improvement`, <select_one>, **Required**): Rate your experience with the usability of our cognitive applications:

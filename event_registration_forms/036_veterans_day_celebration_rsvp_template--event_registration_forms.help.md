@@ -19,7 +19,7 @@ To complete this form, follow these steps:
 * **First Name** (`first_name`, text, optional): Your first name for personal contact purposes.
 * **Last Name** (`last_name`, text, optional): Your last name for personal contact purposes.
 * **Email** (`email`, email, optional): The email address we'll use to contact you if needed.
-* **Are You Attending** (`attending`, select_one, optional): Confirm or deny your attendance. Select "True" to attend, "False" to not attend, or "Maybe" for uncertainty.
+* **Are You Attending** (`attending`, select_one, optional): Confirm or deny your attendance. Select Yes to attend, No to not attend, or "Maybe" for uncertainty.
 * **Date Of Arrival** (`date_of_arrival`, date, optional): Enter the date you will arrive at the event.
 * **Time Of Arrival** (`time_of_arrival`, time, optional): Enter the time you will arrive at the event.
 * **Special Request** (`special_request`, text, optional): Any special requests you have, such as dietary restrictions or accommodations.

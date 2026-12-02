@@ -16,7 +16,7 @@ This form is used to contact the business or schedule a visit. Please fill out t
 * **Name** (`Name`, required): Enter your full name for correspondence.
 * **Email address** (`Email address`, required): Provide your best email address for us to reach you.
 * **Message** (`Message`, required): Briefly describe your request or question.
-* **Interested in visiting the location** (`Interested in visiting the location`, optional): Select "True" if you plan to visit us.
+* **Interested in visiting the location** (`Interested in visiting the location`, optional): Select Yes if you plan to visit us.
 * **Preferred visit date** (`Preferred visit date`, optional): Choose a date for your visit.
 * **Phone number** (`Phone number`, optional): Enter your phone number for scheduling purposes.
 * **Map location displayed** (`Map location displayed`, required): Use this field to confirm your location on the map.

@@ -30,7 +30,7 @@ To complete this form, simply follow these steps:
 	+ Poor
 * **What do you think of the ambience of our hotel** (`ambience`, `number`, required: false): Rate how much you enjoy the atmosphere of our hotel on a scale from 1 to 10.
 * **Do you think you got value for money** (`value_for_money`, `select_one`, required: false): Do you think our prices are reasonable for the experience you had?
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Overall satisfaction** (`overall_satisfaction`, `number`, required: false): Rate your overall satisfaction with our hotel on a scale from 1 to 10.

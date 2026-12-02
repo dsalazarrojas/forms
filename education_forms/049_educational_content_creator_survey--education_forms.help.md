@@ -75,7 +75,7 @@ To complete this form, follow these steps:
 	+ Select the number of students you usually teach per year.
 * **Do you usually work with other educators?**: This question is asking about your collaboration with other educators.
 	+ Select one or more options that apply to you:
-		- True
+		- Yes
 		- False
 * **What is your highest level of education completed?**: This question is asking about your level of education.
 	+ Select the highest level of education you've completed:
@@ -94,17 +94,17 @@ To complete this form, follow these steps:
 		- Other
 * **Do you usually work on a computer for more than 6 hours a day?**: This question is asking about your daily work habits.
 	+ Select one option that applies to you:
-		- True
+		- Yes
 		- False
 * **How many students do you usually teach per class?**: This question is asking about your class size.
 	+ Select the number of students you usually teach per class.
 * **Do you usually work on educational content during your free time?**: This question is asking about your work-life balance.
 	+ Select one option that applies to you:
-		- True
+		- Yes
 		- False
 * **Do you usually share your content with other educators?**: This question is asking about sharing your content with others.
 	+ Select one option that applies to you:
-		- True
+		- Yes
 		- False
 * **What kind of support do you usually receive from your institution for creating educational content?**: This question is asking about your institutional support.
 	+ Select one or more options that apply to you:
@@ -115,7 +115,7 @@ To complete this form, follow these steps:
 		- Other
 * **Do you usually work with a mentor or supervisor?**: This question is asking about your mentoring.
 	+ Select one or more options that apply to you:
-		- True
+		- Yes
 		- False
 * **Do you have any other comments about creating educational content?**: This question is asking about any additional comments or thoughts you have.
 	+ Use this space to provide any further thoughts or comments about creating educational content.

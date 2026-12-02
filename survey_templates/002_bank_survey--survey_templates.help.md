@@ -49,7 +49,7 @@ The Bank Survey form is designed to understand your experiences and perceptions 
 * **Suggestions for Improvement** (`improvement_suggestions`, text, Optional): Share any comments or suggestions for improvement:
 	+ Please type your suggestions in this text field.
 * **Permission to Contact** (`contact_permission`, select_one, Optional): May we contact you to follow up on feedback:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

@@ -24,7 +24,7 @@ To complete the form, follow these steps:
 * **Current Work Status** (`work_status`, select_one, required): Choose your current work status from the options: Active, Retired, On Leave, or On Layoff.
 * **Medical Certifications** (`medical_certifications`, select_multiple, required): Select your medical certifications from the options: None, Class A, Class B, Class C.
 * **First Aid and CPR Training** (`first_aids_training_completed`, select_multiple, required): Select your first aid and CPR training completion status from the options: Completed, Not Completed, N/A.
-* **Safety Equipment Used** (`safety_equipment_used`, select_multiple, required): Select your safety equipment used from the options: True, False, N/A.
+* **Safety Equipment Used** (`safety_equipment_used`, select_multiple, required): Select your safety equipment used from the options: Yes, No, N/A.
 * **Training Programs Completed** (`training_programs_completed`, select_multiple, required): Select your training programs completed from the options: Completed, Not Completed, N/A.
 * **Medical Certifications Date** (`medical_certifications_date`, date, optional): Enter the date of your medical certifications.
 * **Safety Equipment Used Date** (`safety_equipment_used_date`, date, optional): Enter the date you started using safety equipment.

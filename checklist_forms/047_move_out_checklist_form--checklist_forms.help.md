@@ -41,25 +41,25 @@ The Move Out Checklist Form is a document used to record the state of a rental p
 	+ Partially Complete
 * **Move Out Checklist Form Incomplete Reason** (`move_out_checklist_form_incomplete_reason`): A text field for any reason why the form is incomplete.
 * **Move Out Checklist Form Permanent Damage** (`move_out_checklist_form_permanent_damage`): A selection field to indicate if there is permanent damage to the property. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Move Out Checklist Form Normal Wear and Tear** (`move_out_checklist_form_normal_wear_and_tear`): A selection field to indicate if there is normal wear and tear on the property. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Move Out Checklist Form Unreported Items** (`move_out_checklist_form_unreported_items`): A selection field to indicate if there are unreported items. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Move Out Checklist Form Missing Items** (`move_out_checklist_form_missing_items`): A selection field to indicate if there are missing items. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Move Out Checklist Form Unrepaired Damage** (`move_out_checklist_form_unrepaired_damage`): A selection field to indicate if there is unrepaired damage on the property. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Move Out Checklist Form Damage** (`move_out_checklist_form_damage`): A selection field to indicate if there is damage on the property. Options include:
-	+ True
+	+ Yes
 	+ False
 * **Move Out Checklist Form Repairs** (`move_out_checklist_form_repairs`): A selection field to indicate if repairs were made on the property. Options include:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

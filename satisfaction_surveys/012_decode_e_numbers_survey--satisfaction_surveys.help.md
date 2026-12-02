@@ -41,10 +41,10 @@ This form is a survey aimed at gathering information about how you perceive and 
 * **Email Address** (`email`, email, optional): Please provide your email address if you'd like to be contacted about your participation in this survey.
 * **Phone Number** (`phone`, text, optional): Please provide your phone number if you'd like to be contacted about your participation in this survey.
 * **Confirm Email** (`confirm_email`, select_one, required): Please confirm your email address.
-	+ True
+	+ Yes
 	+ False
 * **Confirm Phone** (`confirm_phone`, select_one, required): Please confirm your phone number.
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

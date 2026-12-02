@@ -17,7 +17,7 @@ To complete this form, please follow the steps below:
 * **Gender** (`gender`, select_multiple, **optional**): Select all applicable genders. Options: Male, Female, Other.
 * **Ethnicity** (`ethnicity`, select_one, **optional**): Select your ethnicity. Options: Asian, African American, Hispanic or Latino, Caucasian, Other.
 * **Date of Birth** (`date_of_birth`, date, **optional**): Enter your date of birth in the YYYY-MM-DD format.
-* **School Attendance** (`school_attendance`, select_multiple, **optional**): Select whether you are currently in school. Options: True, False.
+* **School Attendance** (`school_attendance`, select_multiple, **optional**): Select whether you are currently in school. Options: Yes, No.
 * **Parent/Guardian** (`parent_guardian`, text, **optional**): Enter your parent or guardian's name.
 * **Contact Email** (`contact_email`, email, **optional**): Enter the email address of the parent or guardian who can be contacted.
 * **Contact Phone** (`contact_phone`, text, **optional**): Enter the phone number of the parent or guardian who can be contacted.

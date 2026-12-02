@@ -7,8 +7,8 @@ This form is used to collect information from applicants for the ESG Framework D
 3. If you have a company address, provide it in the Address 1 field. This is optional.
 4. For international addresses, you can provide the Address 2 field for additional details.
 5. Enter your postal code (zip or postal code) in the Postal Code field, but note that this field is not required.
-6. For the Select one option field, choose between 'True' and 'False' to answer the question.
-7. In the Select multiple options field, select multiple options from the available choices (True, False). You can choose multiple options by holding the shift key while selecting.
+6. For the Select one option field, choose between Yes and No to answer the question.
+7. In the Select multiple options field, select multiple options from the available choices (Yes, No). You can choose multiple options by holding the shift key while selecting.
 8. If applicable, provide a Date of availability or a specific date you would like to be contacted.
 9. Enter your preferred Contact Time in the Contact Time field.
 10. Finally, provide any additional Note or comments you would like to share with the review committee.

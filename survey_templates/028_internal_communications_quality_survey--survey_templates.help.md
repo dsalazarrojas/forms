@@ -39,7 +39,7 @@ To complete this form, please go through each page and answer the questions acco
 	+ Internal news feed
 * **Response Time** (`10`, `time`, optional): Please enter the approximate response time for internal communications.
 * **Follow-up** (`11`, `select_multiple`, optional): Please select when follow-up is necessary for internal communications:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ As needed
 * **Communication Quality** (`12`, `number`, optional): Please rate the quality of internal communications (e.g., 1-5).

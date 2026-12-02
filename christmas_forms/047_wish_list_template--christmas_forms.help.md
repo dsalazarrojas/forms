@@ -12,7 +12,7 @@ To complete this form, follow these steps:
 5. In the "Price Range" field, select the currency of the item you would like to receive (e.g., dollar, euro, or pound).
 6. In the "Item Image" field, select the type of image you would like to attach to the item (e.g., URL, link, file, or image).
 7. In the "Price" field, select the price range of the item you would like to receive.
-8. In the "Gift Option" field, select whether or not you would like to receive the item as a gift (e.g., True, False, or Maybe).
+8. In the "Gift Option" field, select whether or not you would like to receive the item as a gift (e.g., Yes, No, or Maybe).
 9. In the "Wisher Email" field, enter your email address if you would like to receive notifications about the wish list.
 10. In the "Wisher Phone" field, enter your phone number if you would like to receive notifications about the wish list.
 11. In the "Assigned Tool" field, enter the tool you would like to use to fulfill the wish list (e.g., Amazon, Walmart, etc.).
@@ -25,7 +25,7 @@ To complete this form, follow these steps:
 * **Price Range** (`price_range`): Select the currency of the item you would like to receive (e.g., dollar, euro, or pound).
 * **Item Image** (`item_image_url`): Select the type of image you would like to attach to the item (e.g., URL, link, file, or image).
 * **Price** (`item_price`): Select the price range of the item you would like to receive.
-* **Gift Option** (`gift_option`): Select whether or not you would like to receive the item as a gift (e.g., True, False, or Maybe).
+* **Gift Option** (`gift_option`): Select whether or not you would like to receive the item as a gift (e.g., Yes, No, or Maybe).
 * **Wisher Email** (`wisher_email`): Enter your email address if you would like to receive notifications about the wish list.
 * **Wisher Phone** (`wisher_phone`): Enter your phone number if you would like to receive notifications about the wish list.
 * **Assigned Tool** (`assigned_tool`): Enter the tool you would like to use to fulfill the wish list (e.g., Amazon, Walmart, etc.).

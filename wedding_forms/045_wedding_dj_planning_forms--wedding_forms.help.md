@@ -26,7 +26,7 @@ To complete this form, please follow the instructions below:
 	+ Cocktail Area
 	+ Dance Floor
 * **Photo Booth** (`photo_booth`, `select_one`, required: false):
-	+ True
+	+ Yes
 	+ False
 * **Playlist Preferences** (`playlist_preferences`, `text`, required: false): Any additional preferences you have for the playlist, such as specific artists or genres.
 * **Song Preferences** (`song_preferences`, `select_multiple`, required: false):

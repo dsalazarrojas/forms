@@ -23,7 +23,7 @@ The Email field is a valid email address where you can be reached for further in
 
 ### 3. **Consent**
  *   **Consent** (`consent`, `select_one`, `true`)
-The Consent field is a select_one field with two options: 'True' or 'False'. This field is required as it ensures the participant agrees to receive a makeover hamper.
+The Consent field is a select_one field with two options: Yes or No. This field is required as it ensures the participant agrees to receive a makeover hamper.
 
 ### 4. **Address**
  *   **Address** (`address`, `text`, `true`)

@@ -61,7 +61,7 @@ To complete this form, follow these steps:
 	+ Shared calendar
 	+ Other
 * **Approval Needed** (`approval_needed`, select_one, optional): Select approval options:
-	+ False
+	+ No
 	+ Yes, manager approval
 	+ Yes, admin approval
 	+ Yes, team approval

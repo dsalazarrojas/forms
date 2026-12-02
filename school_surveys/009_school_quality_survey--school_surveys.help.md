@@ -20,7 +20,7 @@ To complete this form, follow the steps below:
 * **Facilities Satisfaction** (Number): Rate your satisfaction with the school facilities.
 * **School Environment** (Text): Describe your experience in the school environment.
 * **Teacher Support** (Select One): Do you feel supported by your teachers?
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Student Interactions** (Select Multiple): How do you feel about student interactions?
 	+ Good
@@ -30,7 +30,7 @@ To complete this form, follow the steps below:
 	+ Good
 	+ Poor
 * **Facilities** (Select One): Are the facilities good?
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Teacher Satisfaction** (Select Multiple): How satisfied are you with your teacher?
 	+ Satisfied
@@ -46,10 +46,10 @@ To complete this form, follow the steps below:
 	+ Good
 	+ Bad
 * **School Funding** (Select One): Is the school well funded?
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Teacher Support 2** (Select One): Do you feel supported by your teachers?
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Parent Communication** (Text): Describe your experience with parent communication.
 * **Facilities Quality** (Text): Describe the quality of school facilities.

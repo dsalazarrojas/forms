@@ -44,23 +44,23 @@ This consent form is used to obtain the client's consent and agreement to receiv
 	+ None
 * **Known Allergies** (`allergies`, `text`, required): List any known allergies.
 * **Taking Blood Thinners** (`blood_thinners`, `select_one`, required): Select if you are taking blood thinners:
-	+ True
+	+ Yes
 	+ False
 * **Previous Experiences** (`previous_experiences`, `text`, optional): Describe any previous shaping experiences.
 * **Service Description Understood** (`service_understood`, `select_one`, required): Confirm if you have read and understood the service description:
-	+ True
+	+ Yes
 	+ False
 * **Risks Explained** (`risks_explained`, `select_one`, required): Confirm if you have read and understood the risks:
-	+ True
+	+ Yes
 	+ False
 * **Maintenance Requirements Understood** (`maintenance_understood`, `select_one`, required): Confirm if you have read and understood the maintenance requirements:
-	+ True
+	+ Yes
 	+ False
 * **Consent for Before and After Photos** (`photo_consent`, `select_one`, required): Confirm if you consent to taking before and after photos:
-	+ True
+	+ Yes
 	+ False
 * **Consent to the Service** (`consent_to_proceed`, `select_one`, required): Confirm if you consent to the service:
-	+ True
+	+ Yes
 	+ False
 * **Client Signature** (`client_signature`, `text`, required): Type your full name as the client.
 * **Signature Date** (`signature_date`, `date`, required): Date signed in the YYYY-MM-DD format.

@@ -6,7 +6,7 @@ The Edge Banding Checklist is designed to help inspect and record the condition 
 1. Select the "Edge Banding" option for the first question to indicate that this is an edge banding inspection.
 2. Choose the condition of the edge banding from the options for the "Edge Banding Condition" question. Options include "Good", "Fair", and "Poor".
 3. Identify the area being inspected from the options for the "Inspection Area" question. Options include "Area 1", "Area 2", and "Area 3".
-4. Indicate the status of the edge banding for each area from the options for the "Edge Banding Status" question. Options include "True" and "False".
+4. Indicate the status of the edge banding for each area from the options for the "Edge Banding Status" question. Options include Yes and No.
 5. Enter the date and time of the inspection in the "Date of Inspection" and "Time of Inspection" fields, respectively.
 6. Select the result of the inspection from the options for the "Inspection Result" question. Options include "Pass" and "Fail".
 7. Provide any additional comments or notes in the "Comments" field.

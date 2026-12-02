@@ -20,7 +20,7 @@ The "Post Training Risk Assessment" form is used to report potential or actual r
 *   *General Information* (`general_info`, text, optional): Enter a brief description of the training session and the risk that was identified.
 *   *Risk Areas* (`risk_areas`, select_multiple, optional): This field allows you to select multiple risk areas that apply to the identified risk. The options are: Risk of Injury or Illness, Risk of Property Damage, Risk of Financial Loss, Risk of Equipment Damage, Risk of Loss of Productivity, Risk of Loss of Resources, and Risk of Environmental Damage.
 *   *Specific Incident* (`specific_incident`, text, optional): Provide a detailed description of the incident.
-*   *Training Completed* (`training_completed`, select_one, optional): If you have actually completed the training, select "True". If not, select "False" and provide an explanation.
+*   *Training Completed* (`training_completed`, select_one, optional): If you have actually completed the training, select Yes. If not, select No and provide an explanation.
 *   *Comments* (`comments`, note, optional): Enter any comments you have about the incident.
 *   *Submitter Information* (`submitter_info`, text, optional): Enter your name and position as they appear on your business card.
 *   *Submitter Name* (`submitter_name`, text, optional): Enter your name as it appears on your business card.

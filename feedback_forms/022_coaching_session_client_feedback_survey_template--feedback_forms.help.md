@@ -114,7 +114,7 @@ To complete the form, follow these steps:
 	+ Probably yes
 	+ Undecided
 	+ Probably no
-	+ False
+	+ No
 
 ### 22. Improvement Suggestions
 * **Suggestions for Improvement** (`improvement_suggestions`, `text`, required: false): Provide any suggestions for improvement.

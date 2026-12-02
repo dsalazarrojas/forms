@@ -34,7 +34,7 @@ This form is designed to gather information about the union officer election pro
     *   Candidate 4
 *  **Have you voted (form_6)** (`have_you_voted`, select_one, optional):
     Please indicate if you have voted in the union election.
-    *   True
+    *   Yes
     *   False
 *  **How did you vote (form_7)** (`how_did_you_vote`, select_one, optional):
     If you have voted, please indicate how you voted (e.g., online, in person).

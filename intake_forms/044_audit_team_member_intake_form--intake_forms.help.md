@@ -84,5 +84,5 @@ To complete this form, follow these steps:
 * **References Available**: Select if you have professional references:
 	+ Yes, will provide
 	+ Yes, attached
-	+ False
+	+ No
 * **Applicant Signature**: Type your full name as electronic signature.

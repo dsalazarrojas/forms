@@ -25,7 +25,7 @@ To complete this form, please follow these steps:
 	+ Not satisfied
 * **Field 4: suggestions**: Type any suggestions or comments you have about our service.
 * **Field 5: contact_information**: Select whether you want to be contacted for follow-up questions.
-	+ True
+	+ Yes
 	+ False
 * **Field 6: email**: Enter your email address (optional).
 * **Field 7: phone**: Enter your phone number (optional).

@@ -52,7 +52,7 @@ To complete this form, follow these steps:
 	+ Active
 	+ In Progress
 * **Pumping Device** (`pumping_device`): Select whether the septic system has a pumping device:
-	+ True
+	+ Yes
 	+ False
 * **Inspections Required** (`inspections_required`): Indicate whether inspections are required for the septic system:
 	+ True

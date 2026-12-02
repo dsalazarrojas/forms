@@ -57,7 +57,7 @@ To complete this form, follow these steps:
 	+ Type: Text
 
 * **Restraining Order Served**: Select whether the restraining order has been served.
-	+ Options: True, False
+	+ Options: Yes, No
 
 * **Date Served**: Enter the date the restraining order was served.
 	+ Type: Date

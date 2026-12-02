@@ -21,7 +21,7 @@ Participant details should be filled out with the individual's name, team or org
 Indicate whether the participant has prior experience in coaching or team sports, and select all that apply.
 
 * Options: 
-    - True
+    - Yes
     - False
 
 * Required: False
@@ -53,7 +53,7 @@ Select one of the available sports, e.g., swimming, cycling, running, etc.
 Indicate whether the participant is interested in coaching, or has not made up their mind.
 
 * Options:
-    - True
+    - Yes
     - False
     - Undecided
 * Required: False
@@ -100,7 +100,7 @@ Provide the participant's coaching license number, if applicable.
 Indicate whether the participant is available to coach, or has not made up their mind.
 
 * Options:
-    - True
+    - Yes
     - False
     - Undecided
 * Required: False
@@ -123,7 +123,7 @@ Explain the participant's prior team experience, e.g., teams participated in, ye
 Select one of the available teams the participant is interested in coaching.
 
 * Options: 
-    - True
+    - Yes
     - False
 * Required: False
 
@@ -155,7 +155,7 @@ Provide the participant’s coaching license number, if applicable.
 Indicate whether the participant is available to be the team lead for the selected team.
 
 * Options:
-    - True
+    - Yes
     - False
 * Required: False
 

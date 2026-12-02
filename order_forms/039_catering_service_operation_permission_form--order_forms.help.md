@@ -53,7 +53,7 @@ To complete this form successfully, follow the instructions below:
 * **Parking Arrangements** (`parking_arrangements`, text, optional): Describe your parking arrangements for staff and deliveries.
 * **Waste Disposal Plan** (`waste_disposal_plan`, text, optional): Describe your waste disposal plan.
 * **Noise Control Measures** (`noise_control_measures`, text, optional): Describe your noise control measures.
-* **Neighbors Notified** (`neighbor_notification`, select_one, optional): Indicate if you have notified your neighbors (True, False, Not Applicable).
+* **Neighbors Notified** (`neighbor_notification`, select_one, optional): Indicate if you have notified your neighbors (Yes, No, Not Applicable).
 * **Compliance Agreement** (`compliance_agreement`, select_one, required): Agree to comply with regulations (Yes - I Agree, False).
 * **Signature Date** (`signature_date`, date, required): Date and sign the form.
 * **Additional Comments** (`additional_comments`, text, optional): Enter any other information.

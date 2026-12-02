@@ -29,7 +29,7 @@ The Daily Inspirational Quote Signup form is designed to collect user informatio
 	+ Weekly
 	+ Bi-Weekly
 	+ Monthly
-* **Auto-Set Time Zone** (7, select_one, optional): Select "True" to auto-set your time zone, and enter your reason for selecting this option.
+* **Auto-Set Time Zone** (7, select_one, optional): Select Yes to auto-set your time zone, and enter your reason for selecting this option.
 * **Auto-Set Time Zone Reason** (8, text, optional): Enter your reason for selecting "Auto-Set Time Zone" option.
 * **Quote Type** (12, select_one, required): Select the type of inspirational quotes you want to receive:
 	+ Motivational
@@ -38,7 +38,7 @@ The Daily Inspirational Quote Signup form is designed to collect user informatio
 * **Quote Topic** (13, text, optional): Select or enter a quote topic that interests you.
 * **Quote Topic Other** (14, text, optional): Enter your preferred quote topic if it's not listed.
 * **Quote Type Other** (15, text, optional): Enter your preferred quote type if it's not listed.
-* **Time Zone Auto-Set Preferences** (7, select_one, optional): Select "True" to auto-set your time zone, and enter your reason for selecting this option.
+* **Time Zone Auto-Set Preferences** (7, select_one, optional): Select Yes to auto-set your time zone, and enter your reason for selecting this option.
 * **Auto-Set Time Zone Reason** (8, text, optional): Enter your reason for selecting "Auto-Set Time Zone" option.
 * **Other** (9, text, optional): Enter your other preferred time zone auto-set reason.
 * **Other Other** (10, text, optional): Enter your other preferred time zone auto-set reason.

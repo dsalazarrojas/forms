@@ -17,7 +17,7 @@ To complete this form, please provide the following information:
 * **Allergies** (`allergies`, text, optional): List any allergies you have.
 * **Meditations** (`medications`, text, optional): Share any medications you are currently taking.
 * **Medical History 2** (`medical_history_2`, text, optional): Share any additional medical history or information.
-* **Consent** (`consent`, select_one, optional): Select 'True' to indicate your consent to proceed with the session, or 'False' to indicate you would like to reschedule or cancel.
+* **Consent** (`consent`, select_one, optional): Select Yes to indicate your consent to proceed with the session, or No to indicate you would like to reschedule or cancel.
 
 ## Tips
 * Please answer all the questions honestly and thoroughly to help us provide the best possible service.

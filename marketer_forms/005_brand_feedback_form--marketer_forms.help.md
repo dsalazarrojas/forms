@@ -96,5 +96,5 @@ To complete this form, follow these steps:
 * **Favorite Products** (`favorite_products`, text, optional): Share your favorite products or services.
 * **Additional Comments** (`additional_feedback`, text, optional): Provide any additional comments or suggestions.
 * **May We Contact You** (`follow_up_permission`, select_one, required): Check if you're okay with us following up about your feedback:
-	+ 'True'
+	+ Yes
 	+ 'False'

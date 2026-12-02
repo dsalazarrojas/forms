@@ -53,11 +53,11 @@ This form is used to collect feedback on the performance of a catalyst in a spec
 	* Fair
 	* Poor
 15. **Deactivation Observed**: Select if deactivation was noticed:
-	* True
+	* Yes
 	* False
 	* Uncertain
 16. **Regeneration Possible**: Select if the catalyst can be regenerated:
-	* True
+	* Yes
 	* False
 	* Not Tested
 17. **Number of Cycles Completed**: Enter the number of reaction cycles conducted (optional).

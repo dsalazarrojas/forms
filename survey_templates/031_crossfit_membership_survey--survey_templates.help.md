@@ -40,7 +40,7 @@ To complete this form, follow these steps:
 	+ Long wait times
 	+ Limited equipment
 * **Will you renew your membership?** (`Will you renew your membership?`, select_one, required: false): Please select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **How satisfied are you with your membership?** (`How satisfied are you with your membership?`, select_multiple, required: false): Check all that apply:
 	+ Very satisfied

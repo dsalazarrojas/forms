@@ -9,7 +9,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 - **Photo Release Form** (`photo_1`, text, required/optional): This field is for entering a description or any relevant comments about the photos.
 - **Who would you like to publish photos of?** (`person_1`, text, optional): Enter the name of the person who is the subject of the photos.
-- **Do you have pictures of another person?** (`person_2`, select_one, optional): Check 'True' if you have photos of another person, and 'False' otherwise.
+- **Do you have pictures of another person?** (`person_2`, select_one, optional): Check Yes if you have photos of another person, and No otherwise.
 - **What platforms do you want to publish your photos on?** (`publish_on`, select_multiple, optional): Select all the social media platforms you want to publish your photos on (e.g. Twitter, Facebook, Instagram).
 - **Have you signed a photo release?** (`signed_photo_release`, text, optional): Provide any signed photo release that pertains to the photos.
 - **Date Signed** (`date_signed`, date, optional): Enter the date on which the photo release was signed.

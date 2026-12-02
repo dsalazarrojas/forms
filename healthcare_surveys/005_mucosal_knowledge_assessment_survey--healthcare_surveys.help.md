@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 * **Mucosal Immunology Concepts** (`mucosal_concepts`, select_multiple, optional): This field allows you to select multiple concepts related to mucosal immunology that you are familiar with. Please select all the concepts that apply to your education and experience.
 
 ### Collect Feedback For Training Or Studies
-* **Collect Feedback For Training Or Studies** (`assessment_feedback`, select_one, optional): This field is used to provide feedback on your training or studies experience. Please select "True" if you have provided feedback, and "False" if you have not.
+* **Collect Feedback For Training Or Studies** (`assessment_feedback`, select_one, optional): This field is used to provide feedback on your training or studies experience. Please select Yes if you have provided feedback, and No if you have not.
 
 ### What Is Your Education Level
 * **What Is Your Education Level** (`education_level`, select_one, optional): This field is used to collect information about your education level. Please select the level that best matches your education in immunology.

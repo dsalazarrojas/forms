@@ -54,7 +54,7 @@ The Construction Zone Collapse Incident Form is a crucial document used to repor
 * **Immediate Actions Taken** (`immediate_actions_taken`, text, required): Enter a description of the emergency response and immediate actions taken.
 * **Were Emergency Services Notified** (`emergency_services_notified`, select_one, required): Select 'True' if emergency services were called.
 * **Was the Area Evacuated** (`area_evacuated`, select_one, required): Select 'True' if the area was evacuated.
-* **Photos or Videos Attached** (`photos_attached`, select_one, optional): Select 'True' if visual documentation is available.
+* **Photos or Videos Attached** (`photos_attached`, select_one, optional): Select Yes if visual documentation is available.
 * **Witness Names** (`witness_names`, text, optional): Enter the names of any witnesses.
 * **Additional Comments** (`additional_comments`, text, optional): Enter any other relevant information.
 

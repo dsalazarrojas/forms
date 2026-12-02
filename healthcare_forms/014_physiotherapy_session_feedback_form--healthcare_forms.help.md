@@ -19,5 +19,5 @@ The Physiotherapy Session Feedback Form is designed to collect your feedback and
 
 ### Page 2: Additional Feedback
 * **Feedback** (`feedback`, text, required/optional): Write your feedback about the session.
-* **Follow Up** (`follow_up`, select_one, required/optional): Select whether you'd like a follow-up appointment (True, False, Maybe).
+* **Follow Up** (`follow_up`, select_one, required/optional): Select whether you'd like a follow-up appointment (Yes, No, Maybe).
 * **Rating Comments** (`rating_comment`, note, required/optional): Provide any additional comments or feedback about the ratings you selected.

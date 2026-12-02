@@ -37,7 +37,7 @@ To complete this form, follow these steps:
 * **Case Type** (`case_type`, select_one, optional): Select the type of case (e.g., Case 1, Case 2, Case 3).
 
 ### 8. Insurance Coverage
-* **Insurance Coverage** (`insurance_coverage`, select_multiple, optional): Select all insurance coverage types that apply (e.g., True, False).
+* **Insurance Coverage** (`insurance_coverage`, select_multiple, optional): Select all insurance coverage types that apply (e.g., Yes, No).
 
 ### 9. Attorney Fees
 * **Attorney Fees** (`attorney_fees`, number, optional): Enter the fee for the attorney services.

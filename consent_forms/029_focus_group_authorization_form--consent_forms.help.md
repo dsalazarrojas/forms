@@ -33,7 +33,7 @@ To complete this form, follow these steps:
     *   Type: text
     *   Required: false
 *   **Participant Consent**: A select one field to confirm your consent for the study or project.
-    *   Options: True, False
+    *   Options: Yes, No
     *   Required: true
 *   **Participant Agreement**: A select multiple field to confirm your understanding and agreement to the study or project's terms.
     *   Options: I understand and agree, I do not understand, Unsure

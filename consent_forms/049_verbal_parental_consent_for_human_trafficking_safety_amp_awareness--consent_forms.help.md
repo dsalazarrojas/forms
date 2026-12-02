@@ -21,13 +21,13 @@ To complete this form, follow the instructions below:
 * **I am the parent or guardian** (`i_am_the_parent_or_guardian`, select_one, required: false)
 	+ Select the correct option that applies to you: "I am the parent or guardian", "I am the step-parent", or "I am the legal guardian".
 * **Have you signed a consent form before?** (`have_signed_a_consent_form_before`, select_one, required: false)
-	+ Select the correct option: "True" or "False", indicating if you have signed a consent form before for this child.
+	+ Select the correct option: Yes or No, indicating if you have signed a consent form before for this child.
 * **Have you signed a consent form before for any other organizations?** (`have_signed_a_consent_form_before_other_organization`, select_multiple, required: false)
 	+ Select the correct options: "Yes" or "No", indicating if you have signed a consent form for any other organizations.
 * **Have you discussed Human Trafficking Safety & Awareness?** (`have_discussed_human_trafficking_safety_and_awareness`, select_one, required: false)
-	+ Select the correct option: "True" or "False", indicating if you have discussed human trafficking safety and awareness with your child.
+	+ Select the correct option: Yes or No, indicating if you have discussed human trafficking safety and awareness with your child.
 * **Will you sign the consent form?** (`will_sign_consent_form`, select_one, required: false)
-	+ Select the correct option: "True" or "False", indicating if you are willing to sign the consent form.
+	+ Select the correct option: Yes or No, indicating if you are willing to sign the consent form.
 * **Reason for not signing the consent form** (`reason_for_not_signing_consent_form`, text, required: false)
 	+ Enter the reason why you are not willing to sign the consent form.
 * **Have you signed consent form for any other organization?** (`have_signed_consent_form_for_any_other_organization`, select_multiple, required: false)

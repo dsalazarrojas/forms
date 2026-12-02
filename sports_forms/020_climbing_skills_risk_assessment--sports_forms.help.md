@@ -37,7 +37,7 @@ The Climbing Skills Risk Assessment form is designed to evaluate climbers' skill
 * **Have You Taken Significant Falls** (`number_of_falls`, select_one, optional): Select from Never, 1-2 Minor Falls, Multiple Minor Falls, 1-2 Significant Falls, Multiple Significant Falls.
 * **Climbing-Related Injury History** (`injury_history`, select_multiple, optional): Select all the types of climbing-related injuries you have experienced, e.g., Finger Injuries, Shoulder Injuries, etc.
 * **Do You Have Any Current Injuries** (`current_injuries`, select_one, required): Select from True, False.
-* **Injury Details** (`injury_details`, text, optional): If you selected "True" in the previous field, describe your current injuries in this field.
+* **Injury Details** (`injury_details`, text, optional): If you selected Yes in the previous field, describe your current injuries in this field.
 * **Relevant Medical Conditions** (`medical_conditions`, text, optional): Describe any relevant medical conditions you may have.
 * **Overall Fitness Level** (`fitness_level`, select_one, required): Choose from Sedentary, Lightly Active, Moderately Active, Very Active, Extremely Active.
 * **How Often Do You Climb** (`climbing_frequency`, select_one, required): Choose from First Time, Less Than Once a Month, 1-3 Times Per Month, Once a Week, 2-3 Times Per Week, 4+ Times Per Week.

@@ -20,7 +20,7 @@ To complete this form, please follow these steps:
 * **Study Frequency** (`study_frequency`, text, required/optional): Enter the frequency of your study sessions, such as "Daily" or "Weekly."
 * **Best Time** (`best_time`, time, required/optional): Enter the best time for your study sessions, such as "10:00 AM" or "3:00 PM."
 * **Study Duration** (`study_duration`, number, required/optional): Enter the duration of your study sessions, such as "2 hours" or "1 hour."
-* **Follow Up Reminder** (`follow_up_reminder`, select_one, required/optional): Choose whether you want a follow-up reminder, such as "True" or "False."
+* **Follow Up Reminder** (`follow_up_reminder`, select_one, required/optional): Choose whether you want a follow-up reminder, such as Yes or "No."
 * **Follow Up Time** (`follow_up_time`, select_multiple, required/optional): Choose the follow-up time, such as "2 days" or "1 week."
 * **Notes** (`notes`, note, required/optional): Enter any additional notes or comments about your study plan.
 * **Email** (`email`, email, required/optional): Enter your email address for contact purposes.

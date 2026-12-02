@@ -43,22 +43,22 @@ The House Showing Checklist form is designed to gather information about the con
 	+ Good
 	+ Poor
 * **Basement** (`basement`, select_multiple, optional): Select if the property has a basement:
-	+ True
+	+ Yes
 	+ False
 * **Garage** (`garage`, select_multiple, optional): Select if the property has a garage:
-	+ True
+	+ Yes
 	+ False
 * **Pool** (`pool`, select_multiple, optional): Select if the property has a pool:
-	+ True
+	+ Yes
 	+ False
 * **Fireplace** (`fireplace`, select_multiple, optional): Select if the property has a fireplace:
-	+ True
+	+ Yes
 	+ False
 * **Deck** (`deck`, select_multiple, optional): Select if the property has a deck:
-	+ True
+	+ Yes
 	+ False
 * **Outdoor Walls** (`outsidewalls`, select_multiple, optional): Select if the property has outdoor walls:
-	+ True
+	+ Yes
 	+ False
 * **Floors** (`floors`, select_multiple, optional): Select the types of flooring found at the property:
 	+ Hardwood
@@ -86,7 +86,7 @@ The House Showing Checklist form is designed to gather information about the con
 	+ Glass
 	+ None
 * **Hardware** (`hardware`, select_multiple, optional): Select if the property has hardware:
-	+ True
+	+ Yes
 	+ False
 * **Locks** (`locks`, select_multiple, optional): Select the types of locks found at the property:
 	+ Deadbolt
@@ -103,7 +103,7 @@ The House Showing Checklist form is designed to gather information about the con
 	+ Light
 	+ None
 * **Electrical Outlets** (`electrical_outlets`, select_multiple, optional): Select the number of electrical outlets found at the property:
-	+ True
+	+ Yes
 	+ False
 	+ 2-3
 	+ 4-5

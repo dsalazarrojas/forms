@@ -53,17 +53,17 @@ To complete this form, please follow these steps:
 * **Fitness Goals** (`fitness_goals`, text, required/false): Enter your fitness goals.
 * **Exercise History** (`exercise_history`, text, required/false): Describe your exercise history.
 * **Medication Usage** (`medication_usage`, select_multiple, required/false): Choose one or more of the following medication usage options:
-	+ True
+	+ Yes
 	+ False
 * **Physical Activity** (`physical_activity`, select_multiple, required/false): Choose one or more of the following physical activity options:
-	+ True
+	+ Yes
 	+ False
 * **Smoking History** (`smoking_history`, select_multiple, required/false): Choose one or more of the following smoking history options:
-	+ True
+	+ Yes
 	+ False
 * **Medical Provider** (`medical_provider`, text, required/false): Enter your medical provider's name.
 * **Doctor's Name** (`doctor_name`, text, required/false): Enter your doctor's name.
 * **Medical Insurance** (`medical_insurance`, text, required/false): Enter your medical insurance information.
 * **Surgery History** (`surgery_history`, select_multiple, required/false): Choose one or more of the following surgery history options:
-	+ True
+	+ Yes
 	+ False

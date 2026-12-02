@@ -59,6 +59,6 @@ The SOP Acknowledgement Form is designed to ensure that security personnel are i
 * **Employee Comments** (`employee_comments`, `text`, `false`): Enter any comments from the employee.
 * **Approved** (`approved`, `select_multiple`, `false`):
 	+ Select whether your work is approved:
-		- True
+		- Yes
 		- False
 		- Pending

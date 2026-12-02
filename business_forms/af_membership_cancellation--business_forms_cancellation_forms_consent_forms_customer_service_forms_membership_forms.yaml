@@ -130,8 +130,8 @@ inputSchema:
       hint: Refunds subject to membership terms and eligibility
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: refund_amount_requested
@@ -170,9 +170,9 @@ inputSchema:
       hint: Helps us tailor retention offers
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Maybe
-      - 'False'
+      - 'No'
       required: false
     - id: 22
       name: preferred_contact_for_followup

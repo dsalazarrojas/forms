@@ -82,7 +82,7 @@ To complete this form, please follow the steps below:
     +   Combination Approach
     +   Unsure
 *   **Do you have realistic expectations** (required): Select whether you have realistic expectations about what procedures can achieve.
-    +   True
+    +   Yes
     +   Mostly
     +   Somewhat
     +   False
@@ -111,7 +111,7 @@ To complete this form, please follow the steps below:
 *   **Pregnancy Status** (required): Select whether you are pregnant or nursing.
     +   Yes - Pregnant
     +   Yes - Nursing
-    +   False
+    +   No
     +   Unsure
 *   **Goal of This Consultation** (required): Choose the goal of this consultation.
     +   Get Information

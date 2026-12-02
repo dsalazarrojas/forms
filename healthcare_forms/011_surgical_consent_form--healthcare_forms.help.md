@@ -35,9 +35,9 @@ To complete this form, please follow these steps:
 *   **Symptoms** (`current_medical_conditions_symptoms`, text, optional): Describe your current symptoms.
 *   **Diagnosis** (`current_medical_conditions_diagnosis`, text, optional): Provide a description of your current medical conditions diagnosis.
 ### Acknowledgment
-*   **Do you understand the procedure?** (`acknowledgment_do_you_understand`, select_one, optional): Answer "True" if you understand the procedure and its risks, "False" otherwise.
+*   **Do you understand the procedure?** (`acknowledgment_do_you_understand`, select_one, optional): Answer Yes if you understand the procedure and its risks, No otherwise.
 *   **Waiver** (`waiver`, text, optional): This field is for your acknowledgment of the risks involved in the procedure.
-*   **Do you waive your right to sue?** (`waiver_do_you_waive`, select_one, optional): Answer "True" if you understand and waive your right to sue, "False" otherwise.
+*   **Do you waive your right to sue?** (`waiver_do_you_waive`, select_one, optional): Answer Yes if you understand and waive your right to sue, No otherwise.
 ### Digital Signature
 *   **Digital Signature** (`digital_signature`, text, optional): This is where you sign to confirm that you have read and understood the information provided.
 

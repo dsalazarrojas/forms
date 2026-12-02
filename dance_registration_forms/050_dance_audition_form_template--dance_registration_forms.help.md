@@ -26,7 +26,7 @@ To complete this form, follow these steps:
 
 * **Dancer Info (id: 1, type: text, required: false)**: This is the section where you can provide your name, contact information, and any other relevant details about yourself as a dancer.
 * **Contact Info (id: 2, type: text, required: false)**: This is where you can provide emergency contact information in case we need to reach someone else about your audition.
-* **Dance Experience (id: 3, type: select_one, required: false)**: This option is for indicating your prior dance experience. If you have experience, select "True", if not, select "False", or if you'd rather not disclose, select "Prefer not to answer".
+* **Dance Experience (id: 3, type: select_one, required: false)**: This option is for indicating your prior dance experience. If you have experience, select Yes, if not, select No, or if you'd rather not disclose, select "Prefer not to answer".
 * **Dance Background (id: 4, type: text, required: false)**: This is a field where you can provide any relevant background information about your dance experience or training.
 * **Emergency Contact Info (id: 5, type: text, required: false)**: This is where you can provide the name, phone number, and other essential contact details for your emergency contact person.
 * **Emergency Name (id: 6, type: text, required: false)**: This is where you provide the name of your emergency contact person.

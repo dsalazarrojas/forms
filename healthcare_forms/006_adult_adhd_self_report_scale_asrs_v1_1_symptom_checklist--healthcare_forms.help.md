@@ -20,5 +20,5 @@ The Adult ADHD Self Report Scale ASRS V1 1 Symptom Checklist is a questionnaire 
 * **Impact of symptoms on work and relationships** (`symptoms_impact`, optional): Describe any functional impairments or difficulties you've experienced due to your symptoms.
 * **Prior diagnosis of ADHD or related conditions** (`prior_diagnosis`, optional): If you've been diagnosed with ADHD or a related condition, please provide the diagnosis and year of diagnosis.
 * **Current medications** (`medications_currently`, optional): List any medications you're currently taking, including dosage and any other relevant information.
-* **Agree to provider follow up** (`agree_follow_up`, optional): Check "True" to allow your healthcare provider to follow up with you about your responses.
+* **Agree to provider follow up** (`agree_follow_up`, optional): Check Yes to allow your healthcare provider to follow up with you about your responses.
 * **Submission date** (`submission_date`, required): Enter the date you completed this form.

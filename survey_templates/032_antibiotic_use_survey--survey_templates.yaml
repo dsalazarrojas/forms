@@ -16,8 +16,8 @@ inputSchema:
       hint: Select yes if you have taken any antibiotic courses
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 3
       name: reason_for_use
@@ -32,8 +32,8 @@ inputSchema:
       hint: Important for stewardship evaluation
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: false
     - id: 5

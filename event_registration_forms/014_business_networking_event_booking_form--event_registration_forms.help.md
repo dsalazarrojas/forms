@@ -46,7 +46,7 @@ This form is for registering attendees to a business networking event. It helps 
 	+ Other
 * **Accessibility Needs** (`accessibility_needs`, text, optional): Describe any accessibility accommodations you may need.
 * **Have you attended our events before?** (`prior_attendance`, select_one, optional): Select whether you have attended our events before:
-	+ True
+	+ Yes
 	+ False
 	+ First Time
 * **Payment Method** (`payment_method`, select_one, optional): Select how you will pay for your registration:

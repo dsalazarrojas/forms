@@ -10,11 +10,11 @@ To complete this form, simply follow these steps:
 
 ## Field-by-Field Explanation
 ### General Information (Page 1)
-* **General Information** (`General Information`, `text`, required/optional: False):
+* **General Information** (`General Information`, `text`, required/optional: No):
 	+ This field is for providing any relevant general information about your request.
-* **Equipment Details** (`Equipment Details`, `text`, required/optional: False):
+* **Equipment Details** (`Equipment Details`, `text`, required/optional: No):
 	+ This field is for describing the specific equipment you are requesting.
-* **Contact Information** (`Contact Information`, `text`, required/optional: False):
+* **Contact Information** (`Contact Information`, `text`, required/optional: No):
 	+ This field is for providing your contact information so that we can reach out to you regarding your request.
 
 ## Tips

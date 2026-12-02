@@ -47,7 +47,7 @@ To complete this form, please follow these steps:
 * **If yes, please provide details** (`violations_details`, `text`, `optional`): If you have any driving violations, provide details about them.
 * **Have you been in any accidents in the past 3 years?** (`accidents_history`, `select_one`, `optional`): If you have been in any accidents, select "Yes" and provide details.
 * **If yes, please provide details** (`accidents_details`, `text`, `optional`): If you have been in any accidents, provide details about them.
-* **Has your license ever been suspended or revoked?** (`suspended_license`, `select_one`, `optional`): If your license has been suspended or revoked, select "True" and provide details.
+* **Has your license ever been suspended or revoked?** (`suspended_license`, `select_one`, `optional`): If your license has been suspended or revoked, select Yes and provide details.
 * **If yes, please provide details** (`suspended_license_details`, `text`, `optional`): If your license has been suspended or revoked, provide details about it.
 * **Vehicle Usage** (`section_usage`, `note`, `optional`): Optional section for vehicle usage information.
 * **Primary Use of Vehicle** (`primary_use`, `select_one`, `optional`): The main purpose of using the vehicle.

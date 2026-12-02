@@ -46,11 +46,11 @@ To complete this form, follow these steps:
 *   **Original Work** (`Original Work`, select\_one, **required**):
     *   Select whether your work is original and unpublished:
         +   Yes, I certify this
-        +   False
+        +   No
 *   **Submission Date** (`Submission Date`, date, **required**): Enter the date of your submission.
 *   **Permissions** (`Permissions`, select\_one, **required**):
     *   Select whether you grant permission to post or share your story:
-        +   True
+        +   Yes
         +   False
         +   With attribution only
 *   **Writing Experience** (`Writing Experience`, note, **optional**): You can write about your writing experience here.
@@ -62,15 +62,15 @@ To complete this form, follow these steps:
         +   Professional
 *   **Previous Publications** (`Previous Publications`, select\_one, **optional**):
     *   Select whether you have been previously published:
-        +   True
+        +   Yes
         +   False
 *   **Story Awards** (`Story Awards`, select\_one, **optional**):
     +   Select whether your story has won any awards:
-        +   True
+        +   Yes
         +   False
 *   **Contact Consent** (`Contact Consent`, select\_one, **required**):
     *   Select whether you consent to be contacted about your story:
-        +   True
+        +   Yes
         +   False
 
 Note: The labels in the above explanation are in the format `<label>` (`<name>`, `<type>`, **required** or **optional**), where `<label>` is the field label, `<name>` is the field name, `<type>` is the field type, and **required** or **optional** indicate whether the field is required or optional.

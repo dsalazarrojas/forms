@@ -84,9 +84,9 @@ inputSchema:
       hint: Is integration sufficient for your needs
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - Partially
-      - 'False'
+      - 'No'
       required: false
     - id: 10
       name: training_and_support
@@ -119,8 +119,8 @@ inputSchema:
       hint: If you can help test improvements
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 14
       name: additional_comments

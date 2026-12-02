@@ -24,9 +24,9 @@ This form is used to collect information from students and parents for the Inter
 * **Practice Times (practice_times)** (`select_one`, required/optional): Choose the number of practice times per week you would like to have. Options: 2 days, 3 days, 4 days, 5 days.
 * **Teacher Comments (teacher_comments)** (`note`, required/optional): Provide any comments or questions you may have for the teacher.
 * **Parent Comments (parent_comments)** (`note`, required/optional): Provide any comments or questions you may have for the teacher.
-* **Teacher Confirmation (teacher_confirmation)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: True, False.
+* **Teacher Confirmation (teacher_confirmation)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: Yes, No.
 * **Ensemble Placement (ensemble_placement)** (`select_multiple`, required/optional): Select which ensemble placement you would like to join. Options: Ensemble 1, Ensemble 2, Ensemble 3.
-* **Student Consent (student_consent)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: True, False.
-* **Teacher Confirmation (teacher_confirmation)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: True, False.
+* **Student Consent (student_consent)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: Yes, No.
+* **Teacher Confirmation (teacher_confirmation)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: Yes, No.
 * **Performance Days (performance_days)** (`select_one`, required/optional): Choose the number of performance days per week you would like to have. Options: 1, 2, 3, 4.
-* **Teacher Consent (teacher_consent)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: True, False.
+* **Teacher Consent (teacher_consent)** (`select_one`, required/optional): Confirm that you have read and understand the program's details. Options: Yes, No.

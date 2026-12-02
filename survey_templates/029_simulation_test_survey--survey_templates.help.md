@@ -28,7 +28,7 @@ The Simulation Test Survey is designed to gather feedback from users about their
 ### **4. How likely are you to recommend this simulation test to others?**
 * **Label:** How likely are you to recommend this simulation test to others?
 * **Type:** Select Multiple
-* **Description:** Select one of the options: "True", "False", or "Unsure".
+* **Description:** Select one of the options: Yes, No, or "Unsure".
 
 ### **5. What was the most challenging part of the simulation test?**
 * **Label:** What was the most challenging part of the simulation test?
@@ -58,7 +58,7 @@ The Simulation Test Survey is designed to gather feedback from users about their
 ### **10. Do you think this simulation test was useful?**
 * **Label:** Do you think this simulation test was useful?
 * **Type:** Select One
-* **Description:** Select one of the options: "True", "False", or "Unsure".
+* **Description:** Select one of the options: Yes, No, or "Unsure".
 
 ### **11. What do you think about the simulation test's overall design?**
 * **Label:** What do you think about the simulation test's overall design?
@@ -68,7 +68,7 @@ The Simulation Test Survey is designed to gather feedback from users about their
 ### **12. Would you take this simulation test again?**
 * **Label:** Would you take this simulation test again?
 * **Type:** Select One
-* **Description:** Select one of the options: "True", "False", or "Unsure".
+* **Description:** Select one of the options: Yes, No, or "Unsure".
 
 ### **13. How did you find the simulation test's instructions?**
 * **Label:** How did you find the simulation test's instructions?

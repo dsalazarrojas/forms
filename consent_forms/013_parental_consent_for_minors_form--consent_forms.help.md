@@ -15,7 +15,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 * **Parent Information** (`parent_information`, text, optional): Please fill out this field with the parent or legal guardian's name and any other relevant information.
 * **Consent Date** (`consent_date`, date, optional): Please enter the date on which the parent or legal guardian gave consent for the minor's participation.
-* **Minor Participation** (`minor_participation`, select_multiple, optional): Select "True" if the minor will participate in the activity, and "False" otherwise.
+* **Minor Participation** (`minor_participation`, select_multiple, optional): Select Yes if the minor will participate in the activity, and No otherwise.
 * **Guardian Name** (`guardian_name`, text, optional): Please enter the parent or legal guardian's name.
 * **Guardian Email** (`guardian_email`, email, optional): Please enter the parent or legal guardian's email address.
 * **Guardian Phone** (`guardian_phone`, text, optional): If the parent or legal guardian has a phone number, please enter it here (if applicable).

@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 * **Email** (`email`, `email`, required): Enter your email address where you can be reached for updates and information about the challenge.
 * **Phone** (`phone`, `text`, required): Enter your phone number where you can be reached for updates and information about the challenge.
 * **Expectation on this challenge** (`expectation`, `text`, required): Briefly describe your goals and what you hope to achieve through this challenge.
-* **Diabetes** (`diabetes`, `select_one`, optional): If you have diabetes, select 'True' to indicate this medical condition. If not, select 'False'.
+* **Diabetes** (`diabetes`, `select_one`, optional): If you have diabetes, select Yes to indicate this medical condition. If not, select No.
 * **Allergies** (`allergies`, `select_multiple`, optional): If you have allergies, select all that apply from the list (e.g. Food allergy, Medication allergy). If you have other allergies not listed, provide a brief description on the next page.
 * **Other Medical Conditions** (`medical_conditions_text`, `text`, optional): If you have any other medical conditions not listed, provide a brief description here.
 

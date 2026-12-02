@@ -50,7 +50,7 @@ To complete this form, please follow these steps:
 
   - **COVID-19 Vaccination Status** (`vaccination_status`, `select_one`, required): Indicate whether you are Fully Vaccinated, Partially Vaccinated, Not Vaccinated, or Prefer Not to Disclose.
 
-  - **Received Booster Dose** (`booster_status`, `select_one`, optional): If you are vaccinated, answer 'True' if you have received a booster dose.
+  - **Received Booster Dose** (`booster_status`, `select_one`, optional): If you are vaccinated, answer Yes if you have received a booster dose.
 
 - **-- Consent and Acknowledgment --** (`section_header_consent`): This section is for consent and acknowledgment.
 

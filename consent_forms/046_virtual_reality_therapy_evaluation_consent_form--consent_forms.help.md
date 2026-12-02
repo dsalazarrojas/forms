@@ -16,7 +16,7 @@ To complete this form, please follow these steps:
 
 * **Client Info** (`client_info`, text, required/optional): Please fill out this section with your name, email, and phone number. This information will be used to contact you with any updates or concerns.
 * **Explain VRT** (`explain_vr_treatment`, text, required/optional): Please provide a brief explanation of your understanding of the Virtual Reality Therapy program. This will help us understand your expectations and goals.
-* **Obtain Consent** (`obtain_consent`, select_one, required/optional): Please select 'True' if you understand and agree to the terms of the therapy. This is a required field, as it is essential to ensure that you are aware of the therapy's benefits and risks.
+* **Obtain Consent** (`obtain_consent`, select_one, required/optional): Please select Yes if you understand and agree to the terms of the therapy. This is a required field, as it is essential to ensure that you are aware of the therapy's benefits and risks.
 * **Manage Data** (`manage_data`, text, required/optional): If you have any other comments or information you would like to share with our team, please provide them in this section.
 * **Phone Number** (`phone_number`, number, required/optional): If you have a preferred phone number where we can contact you, please enter it here.
 * **Email** (`email`, email, required/optional): If you have a preferred email address where we can contact you, please enter it here.

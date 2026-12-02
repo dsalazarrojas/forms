@@ -37,7 +37,7 @@ To complete this form, please follow these steps:
 **Reliability of Service Delivery (Receipt of Airtime)** (`service_reliability`, `number`, required): Rate the reliability of service delivery from 1 (Unreliable) to 5 (Very Reliable).
 
 ### Are You Aware of Current Airtime Promotions?
-**Are You Aware of Current Airtime Promotions?** (`promotion_awareness`, `select_one`, required): Choose from the options: True, False.
+**Are You Aware of Current Airtime Promotions?** (`promotion_awareness`, `select_one`, required): Choose from the options: Yes, No.
 
 ### How Do Promotions Influence Your Purchase?
 **How Do Promotions Influence Your Purchase?** (`promotion_influence`, `select_one`, required): Choose how strongly promotions influence you from the options: Strongly Influence, Somewhat Influence, No Influence.
@@ -46,7 +46,7 @@ To complete this form, please follow these steps:
 **How Can We Improve the Airtime Purchase Experience?** (`improvement_suggestion`, `text`, optional): Provide any suggestions you have for improving the airtime purchase experience.
 
 ### Would You Like to Enter a Prize Draw for Completing This Survey?
-**Would You Like to Enter a Prize Draw for Completing This Survey?** (`contact_for_prizes`, `select_one`, required): Choose from the options: True, False.
+**Would You Like to Enter a Prize Draw for Completing This Survey?** (`contact_for_prizes`, `select_one`, required): Choose from the options: Yes, No.
 
 ### Email for Prize Entry (if Yes)
 **Email for Prize Entry (if Yes)** (`user_email`, `email`, optional): Enter your email address if you'd like to enter a prize draw.

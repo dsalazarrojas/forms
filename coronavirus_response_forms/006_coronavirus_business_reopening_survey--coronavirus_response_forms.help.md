@@ -23,7 +23,7 @@ To complete this form, please follow these steps:
 * **Form Status** (`form_status`, select_one, optional): The status of your business (e.g., "Open", "Closed", or "Pending").
 * **Business Type** (`business_type`, select_one, optional): The type of business you operate (e.g., "Restaurant", "Store", or "Other").
 * **Business Status** (`business_status`, select_one, optional): The current status of your business (e.g., "Open", "Closed", or "Pending").
-* **Need Help** (`need_help`, select_one, optional): If you require help or support, please select "True".
+* **Need Help** (`need_help`, select_one, optional): If you require help or support, please select Yes.
 * **Comments** (`form_comments`, text, optional): Any additional comments about your situation.
 * **Attachment** (`form_attachment`, note, optional): If you have an attachment that supports your submission, you can upload it here.
 * **Email** (`form_email`, email, optional): Your email contact information.

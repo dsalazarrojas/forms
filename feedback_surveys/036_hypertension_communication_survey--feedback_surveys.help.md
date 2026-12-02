@@ -30,22 +30,22 @@ To complete this form, please follow these steps:
 	+ Post-Graduate Degree
 * **Income** (number): If you want to share your income, enter it here. This field is optional.
 * **Doctor** (select_multiple): Answer the question about your relationship with a doctor:
-	+ True
+	+ Yes
 	+ False
 * **Family Member** (select_multiple): Answer the question about your relationship with family members:
-	+ True
+	+ Yes
 	+ False
 * **Media** (select_multiple): Answer the question about your preference for getting medical information from media:
-	+ True
+	+ Yes
 	+ False
 * **Friend** (select_multiple): Answer the question about your preference for getting medical information from friends:
-	+ True
+	+ Yes
 	+ False
 * **Other Source** (select_multiple): Answer the question about your preference for getting medical information from other sources:
-	+ True
+	+ Yes
 	+ False
 * **Internet** (select_multiple): Answer the question about your preference for getting medical information from the Internet:
-	+ True
+	+ Yes
 	+ False
 * **Other** (select_multiple): Answer the question about your preference for getting medical information from other sources:
 	+ Yes

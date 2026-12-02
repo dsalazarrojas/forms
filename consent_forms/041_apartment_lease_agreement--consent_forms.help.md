@@ -136,7 +136,7 @@ To complete this form, follow these steps:
 	+ Required: False
 * **Is smoking allowed (30)**: Smoking policy.
 	+ Type: Select One
-	+ Options: True, False, Outside only
+	+ Options: Yes, No, Outside only
 	+ Required: True
 * **Is subletting allowed (31)**: Sublease policy.
 	+ Type: Select One

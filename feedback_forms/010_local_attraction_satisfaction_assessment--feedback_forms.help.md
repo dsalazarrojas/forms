@@ -26,7 +26,7 @@ The Local Attraction Satisfaction Assessment is a set of questions designed to g
 * **Visit Date** (`visit_date`, date, optional): The date of your visit.
 * **Visit Time** (`visit_time`, time, optional): The time of your visit.
 * **Visit Duration** (`visit_duration`, number, optional): The duration of your visit.
-* **Recommend** (`recommend`, select one, optional): Would you recommend this attraction? (True, False, or Maybe).
-* **Visit Again** (`visit_again`, select one, optional): Would you visit this attraction again? (True, False, or Maybe).
+* **Recommend** (`recommend`, select one, optional): Would you recommend this attraction? (Yes, No, or Maybe).
+* **Visit Again** (`visit_again`, select one, optional): Would you visit this attraction again? (Yes, No, or Maybe).
 
 Note that all fields are optional, so feel free to skip any that don't apply to your experience.

@@ -11,7 +11,7 @@ To fill out this form, follow these steps:
 4. **Confirm diabetes diagnosis**: Mark the field "Diabetes diagnosis" as "True" if the patient has a known diagnosis, otherwise mark it as "False".
 5. **Enter systolic blood pressure (optional)**: If known, enter the most recent systolic blood pressure value in the field labeled "Systolic blood pressure".
 6. **Enter total cholesterol (optional)**: If known, enter the total cholesterol value in milligrams per deciliter (mg/dL) in the field labeled "Total cholesterol".
-7. **Report family history of CVD (optional)**: If any first-degree relatives have a history of cardiovascular disease, mark the field "Family history of cardiovascular disease" as "True".
+7. **Report family history of CVD (optional)**: If any first-degree relatives have a history of cardiovascular disease, mark the field "Family history of cardiovascular disease" as Yes.
 8. **Estimate risk level**: Select the estimated risk level from the options provided in the field labeled "Estimated risk level".
 9. **Add recommended actions or follow-ups**: Provide relevant lifestyle medication or referral recommendations based on the estimated risk level in the field labeled "Recommended actions or follow up".
 
@@ -26,7 +26,7 @@ To fill out this form, follow these steps:
 * **Diabetes diagnosis**: If the patient has a known diagnosis of diabetes, mark this field as "True". Otherwise, mark it as "False".
 * **Systolic blood pressure (optional)**: If known, enter the most recent systolic blood pressure value.
 * **Total cholesterol (optional)**: If known, enter the total cholesterol value in milligrams per deciliter (mg/dL).
-* **Family history of CVD (optional)**: If any first-degree relatives have a history of cardiovascular disease, mark this field as "True". Otherwise, mark it as "False".
+* **Family history of CVD (optional)**: If any first-degree relatives have a history of cardiovascular disease, mark this field as Yes. Otherwise, mark it as No.
 * **Estimated risk level**: Select the estimated risk level from the options:
 	+ Low
 	+ Moderate

@@ -29,7 +29,7 @@ The permanent makeup consultation form is designed to gather essential informati
 * **Follow Up Info** (`13`, `follow_up_info`, required/optional): If you have any follow-up information or questions, please provide it here.
 * **Follow Up Sessions** (`14`, `num_follow_ups`, required/optional): If you know how many follow-up sessions you'll need, enter the number here. Otherwise, please leave this field blank.
 * **Follow-up Surgery** (`15`, `follow_up_surgery`, required/false): If you'll require follow-up surgery, please select the option that best fits your situation:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure yet
 * **Number of Follow-up Sessions** (`16`, `num_follow_up_surgery`, required/optional): If you know how many follow-up sessions you'll need, enter the number here. Otherwise, please leave this field blank.

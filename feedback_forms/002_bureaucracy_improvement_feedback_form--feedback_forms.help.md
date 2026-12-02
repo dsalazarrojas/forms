@@ -30,7 +30,7 @@ The purpose of this form is to gather feedback and suggestions from employees ab
   - Low
   - Medium
   - High
-- **Willing to participate** (`willing_to_participate`, select_one, optional): If you are willing to participate in follow-up discussions, please select True. If not, select False.
+- **Willing to participate** (`willing_to_participate`, select_one, optional): If you are willing to participate in follow-up discussions, please select Yes. If not, select No.
 - **Contact email** (`contact_email`, email, optional): If you agreed to participate, please enter your contact email.
 
 ## Tips

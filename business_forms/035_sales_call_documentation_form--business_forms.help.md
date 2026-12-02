@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 * **Meeting Requested** (Select One, Optional): Choose whether a meeting was requested.
 * **Next Meeting** (Select One, Optional): Choose the next meeting type (e.g. "This week", "Next week", "Later", etc.).
 * **Other** (Text, Optional): Enter any other information about the meeting.
-* **Trial Details** (Select Multiple, Optional): Choose whether the trial was completed (e.g. "True", "False", "Maybe", etc.).
+* **Trial Details** (Select Multiple, Optional): Choose whether the trial was completed (e.g. Yes, No, "Maybe", etc.).
 * **Sales Stage** (Select One, Optional): Choose the current sales stage of the client (e.g. "Qualified", "Active", "Closed", etc.).
 * **Lead Stage** (Select One, Optional): Enter the lead stage of the client (e.g. "Qualified", "Re-qualified", etc.).
 * **Lead ID** (Number, Optional): Enter the lead ID number.

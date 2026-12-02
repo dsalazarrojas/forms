@@ -35,7 +35,7 @@ This form is used to report suspected child abuse incidents. It's crucial to fil
 * **Date of incident (if known)** (ID: 14, Label: Date of incident (if known), Required: false): Enter the date of the incident if known.
 * **Location of incident** (ID: 15, Label: Location of incident, Required: false): Enter the location of the incident.
 * **Visible injuries or marks** (ID: 16, Label: Visible injuries or marks, Required: true): Select the relevant answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Description of injuries** (ID: 17, Label: Description of injuries, Required: false): Provide a description of the injuries.
@@ -50,11 +50,11 @@ This form is used to report suspected child abuse incidents. It's crucial to fil
 * **Information about household situation** (ID: 20, Label: Information about household situation, Required: false): Provide any information about the household situation.
 * **What the child has said or communicated** (ID: 21, Label: What the child has said or communicated, Required: false): Provide any relevant information about what the child has said or communicated.
 * **Any previous reports or concerns** (ID: 22, Label: Any previous reports or concerns, Required: true): Select the relevant answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Does child need immediate protection?** (ID: 23, Label: Does child need immediate protection?, Required: true): Select the relevant answer:
-	+ True
+	+ Yes
 	+ False
 	+ Unclear
 * **Witness information (if any)** (ID: 24, Label: Witness information (if any), Required: false): Provide any witness information.

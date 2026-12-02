@@ -26,7 +26,7 @@ The Christmas Market Stallholder Application Form is designed to gather necessar
 	+ Outdoor pitch
 * **Insurance details** (`insurance_details`, text, required): If you have public liability insurance, please provide the name of the insurer and policy number.
 * **Electricity required** (`electricity_required`, select_one, required): Indicate if you need access to electricity at your stall.
-	+ True
+	+ Yes
 	+ False
 * **Product image links** (`product_images`, text, required): Please provide URLs to sample images or portfolio of your products.
 * **Additional notes** (`additional_notes`, text, required): This is an optional field for you to provide any additional information about your application.

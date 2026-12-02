@@ -17,8 +17,8 @@ To complete this form, follow these steps:
 * **What's the most interesting thing you've learned this week?** (`What's the most interesting thing you've learned this week?`, text, optional): Share a recent discovery or skill you've learned.
 * **What's something you've accomplished that you're proud of?** (`What's something you've accomplished that you're proud of?`, text, optional): Share a recent achievement that you're proud of.
 * **What's the one thing you'd like to change about school?** (`What's the one thing you'd like to change about school?`, text, optional): Share a suggestion or criticism you have about your school experience.
-* **Do you like your teacher?** (`Do you like your teacher?`, select one, optional): Select "True", "False", or "Maybe".
-* **Do you like your school?** (`Do you like your school?`, select one, optional): Select "True", "False", or "Maybe".
+* **Do you like your teacher?** (`Do you like your teacher?`, select one, optional): Select Yes, No, or "Maybe".
+* **Do you like your school?** (`Do you like your school?`, select one, optional): Select Yes, No, or "Maybe".
 * **Date** (`Date`, date, optional): Enter the date (in any format you like).
 * **Time** (`Time`, time, optional): Enter the time (in any format you like).
 * **Email** (`Email`, email, optional): Enter your email address (if you'd like to be contacted).

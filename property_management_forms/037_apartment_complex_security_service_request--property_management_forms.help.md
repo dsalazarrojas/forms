@@ -29,9 +29,9 @@ This form is used to submit a security service request to the apartment complex 
 * **Suspect Description** (`suspect_description`, text, optional): If applicable, describe the suspect.
 * **Vehicle Description** (`vehicle_description`, text, optional): If applicable, describe the vehicle.
 * **Evidence Available** (`evidence_available`, select_one, required): Select one of the following options: Yes, photos, Yes, video, Yes, audio, Yes, witness statements, or No evidence.
-* **Were there Witnesses** (`witnesses_present`, select_one, required): Select one of the following options: True, False, or Not sure.
+* **Were there Witnesses** (`witnesses_present`, select_one, required): Select one of the following options: Yes, No, or Not sure.
 * **Witness Contact Information** (`witness_contact`, text, optional): If applicable, enter the contact information for witnesses.
-* **Has a Police Report been Filed** (`police_report_filed`, select_one, required): Select one of the following options: True, False, or Planning to file.
+* **Has a Police Report been Filed** (`police_report_filed`, select_one, required): Select one of the following options: Yes, No, or Planning to file.
 * **Police Report Number** (`police_report_number`, text, optional): If applicable, enter the police report number.
 * **Is Immediate Action Needed** (`immediate_action_needed`, select_one, required): Select one of the following options: Yes, immediate response, Yes, within 24 hours, Yes, within 48 hours, or No, routine response.
 * **Do you Feel Safe** (`safety_concern`, select_one, required): Select one of the following options: Yes, I feel safe, Somewhat concerned, Very concerned, or I do not feel safe.

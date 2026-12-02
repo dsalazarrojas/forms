@@ -83,8 +83,8 @@ inputSchema:
       hint: Are emergency contacts current?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 10
@@ -95,7 +95,7 @@ inputSchema:
       options:
       - Yes, documented
       - Yes, informal
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: backup_systems_ready
@@ -105,7 +105,7 @@ inputSchema:
       options:
       - Yes, tested
       - Yes, not tested
-      - 'False'
+      - 'No'
       - Not applicable
       required: true
     - id: 12
@@ -126,7 +126,7 @@ inputSchema:
       options:
       - Yes, all areas
       - Yes, some areas
-      - 'False'
+      - 'No'
       - Not applicable
       required: false
     - id: 14
@@ -137,7 +137,7 @@ inputSchema:
       options:
       - Yes, all staff
       - Yes, some staff
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: drill_schedule
@@ -154,7 +154,7 @@ inputSchema:
       options:
       - Yes, complete
       - Yes, partial
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: insurance_coverage
@@ -164,7 +164,7 @@ inputSchema:
       options:
       - Yes, reviewed
       - Yes, needs review
-      - 'False'
+      - 'No'
       - Unknown
       required: true
     - id: 18
@@ -173,8 +173,8 @@ inputSchema:
       hint: Are key vendors documented?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: data_backup_verified
@@ -184,7 +184,7 @@ inputSchema:
       options:
       - Yes, daily
       - Yes, weekly
-      - 'False'
+      - 'No'
       - Not applicable
       required: true
     - id: 20

@@ -37,7 +37,7 @@ The Language School Application Form is a comprehensive form designed for studen
 *   **Current language school** (18, text, optional): If you are currently enrolled in a language school, specify the name and details of your current school.
 *   **Reason for attending** (19, text, optional): Provide your reason for attending the language program.
 *   **Language interest** (20, text, optional): Describe your language interest.
-*   **Teacher recommendation** (21, select_one, optional): Specify whether you have a teacher recommendation ('True', 'False').
+*   **Teacher recommendation** (21, select_one, optional): Specify whether you have a teacher recommendation (Yes, No).
 *   **Parent signature** (22, text, optional): Sign and date the form with your signature.
 *   **Student signature** (23, text, optional): Sign and date the form with your signature.
 *   **Parent name** (24, text, optional): Enter your parent's name (if applicable).

@@ -34,7 +34,7 @@ To complete this form, simply select the options that best suit your experience 
 * **Pro Bono Agent Name** (`pro_bono_agent_name`, text, required): Please provide your name as the pro bono agent who provided the service.
 * **Pro Bono Service Description** (`pro_bono_service_description`, text, required): Describe the service you provided in detail.
 * **Pro Bono Agent Training** (`pro_bono_agent_training`, select_multiple, required): Indicate if you received any training related to the service. Options are:
-	+ True
+	+ Yes
 	+ False
 * **Pro Bono Agent Comments** (`pro_bono_agent_comments`, text, required): Share any additional comments or suggestions you have about the service.
 * **Pro Bono Service Outcome Impact** (`pro_bono_service_outcome_impact`, text, required): Describe the impact of the service on your clients or the community.

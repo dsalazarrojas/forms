@@ -73,19 +73,19 @@ The Dermal Filler Consultation Form is designed to collect information from pati
 * **Address** (`address`, `text`, required): Enter your current address.
 * **Phone Number** (`phone_number`, `text`, required): Enter your phone number.
 * **Medical Insurance** (`medical_insurance`, `select_one`, required): Select if you have medical insurance:
-	+ True
+	+ Yes
 	+ False
 * **Blood Pressure** (`blood_pressure`, `select_one`, required): Select one of the following blood pressure levels:
 	+ Low
 	+ Normal
 	+ High
 * **Height/Weight** (`height_weight`, `select_multiple`, required): Select one of the following height/weight status:
-	+ True
+	+ Yes
 	+ False
 * **Medical History Photos** (`medical_history_photo_urls`, `note`, required): Upload any relevant medical history photos.
 * **Medical History Documentation** (`medical_history_documentation`, `note`, required): Upload any relevant medical history documentation.
 * **Consent Form** (`consent_form`, `select_one`, required): Select if you have read and agreed to the consent form:
-	+ True
+	+ Yes
 	+ False
 * **Signature Date** (`signature_date`, `date`, required): Enter the date of your signature.
 * **Signature** (`signature`, `text`, required): Sign your name above your date of signature.

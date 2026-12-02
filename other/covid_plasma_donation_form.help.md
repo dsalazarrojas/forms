@@ -21,10 +21,10 @@ To complete this form, follow the steps below:
 * **Hospital Location** (`hospital_location`, `text`, optional): Enter the name of the hospital where you can be reached for further instructions or questions.
 * **Medical History** (`medical_history`, `note`, optional): Briefly describe any relevant medical history, including any medical conditions, allergies, or medications you are taking.
 * **Medical Provider** (`medical_provider`, `text`, optional): Enter the name and contact information of your medical provider, if applicable.
-* **Consent to Donation** (`consent_to_donation`, `select_one`, optional): Select "True" to indicate your consent to plasma donation.
+* **Consent to Donation** (`consent_to_donation`, `select_one`, optional): Select Yes to indicate your consent to plasma donation.
 * **Contact Method** (`contact_method`, `select_one`, optional): Select how you would like to be contacted (Phone, Email, or Mail).
-* **Privacy Agreement** (`privacy_agreement`, `select_one`, optional): Select "True" to agree to the terms of the privacy agreement.
-* **HIPAA Compliance** (`hipaa_compliance`, `select_one`, optional): Select "True" to indicate your understanding of HIPAA compliance.
+* **Privacy Agreement** (`privacy_agreement`, `select_one`, optional): Select Yes to agree to the terms of the privacy agreement.
+* **HIPAA Compliance** (`hipaa_compliance`, `select_one`, optional): Select Yes to indicate your understanding of HIPAA compliance.
 * **Submit** (`submit`, `text`, optional): This field should not be filled out.
 * **Cancel** (`cancel`, `text`, optional): This field should not be filled out.
 

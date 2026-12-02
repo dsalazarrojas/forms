@@ -43,7 +43,7 @@ This form is designed to collect information from attendees, speakers, sponsors,
 	+ Sponsor
 	+ Exhibitor
 * **Session Presentation (18)** (Select One, Optional): Check if you will be presenting a session at the conference.
-	+ True
+	+ Yes
 	+ False
 * **Registration Date 2 (19)** (Date, Optional): Enter the date you registered for the conference (not to be confused with the date you plan to attend).
 * **T-shirt Designer (20)** (Text, Optional): If you have a preferred t-shirt designer, enter their name.

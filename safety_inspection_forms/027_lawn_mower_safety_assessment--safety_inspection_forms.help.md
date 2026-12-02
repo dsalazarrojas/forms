@@ -91,7 +91,7 @@ This form is designed to assess the safety of lawn mowers used for various purpo
 
 ### Page 16: Equipment Maintenance
 * **Is Equipment Maintenance Needed** (`is_equipment_maintenance_needed`, select_one, required/optional): This question determines if the equipment needs maintenance. Select the correct option.
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Equipment Maintenance Description** (`equipment_maintenance_description`, text, required/optional): This question asks for a description of the equipment maintenance needed.
 

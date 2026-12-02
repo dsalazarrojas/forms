@@ -60,15 +60,15 @@ To complete this form, users will need to provide the following information: Ful
 * **Email Address**: Enter your email address.
 * **Primary Healthcare Provider Name**: If you have a primary healthcare provider, enter their name (optional).
 * **Allergies to Vaccines or Components**: If you have any known allergies to vaccines or vaccine components, select the option that applies:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Pregnancy Status**: Select one of the provided options that reflect your current pregnancy status:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Consent for Vaccination**: Select one of the provided options to indicate your consent for vaccination:
-	+ True
+	+ Yes
 	+ I consent
 	+ False
 	+ I do not consent

@@ -14,7 +14,7 @@ To complete this form, follow these steps:
 
 * **Output File** (Output File, select_one, required): This field allows you to select the format in which you would like to receive your data. Currently, you have the option to choose between "040 demographic and social network questionnaire--questionnaire templates" and "Other".
 * **Assigned Tool Version** (Assigned Tool Version, number, optional): This field is not currently utilized, but it may be used in the future to track versioning information. You can enter any number value, but it is not required.
-* **Category** (Category, select_multiple, optional): This field allows you to categorize your demographic and social network information. You can select one or more of the following categories: 'True' or 'False'.
+* **Category** (Category, select_multiple, optional): This field allows you to categorize your demographic and social network information. You can select one or more of the following categories: Yes or No.
 * **Description** (Description, text, optional): This field is for you to provide a brief description of your demographic and social network information.
 * **Assigned Tool Name** (Assigned Tool Name, text, optional): This field is not currently utilized, but it may be used in the future to provide a name for the tool assigned to your demographic and social network information. You can enter any text value, but it is not required.
 * **Form Ids** (Form Ids, number, optional): This field is not currently utilized, but it may be used in the future to track form-specific information. You can enter any number value, but it is not required.

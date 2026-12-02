@@ -41,7 +41,7 @@ This form is used to help the 10DLC team evaluate and approve internal messaging
 	+ Transactional (e.g., alerts, confirmations)
 	+ Promotional/Informational (e.g., internal marketing, newsletters)
 * **Will messages contain sensitive company or personal data?** (id: 17, select_one): Choose:
-	+ True
+	+ Yes
 	+ False
 	+ Potentially (ensure encryption/masking)
 * **How can recipients opt-out or manage preferences?** (id: 18, select_one): Select the mechanism for recipients to opt-out:

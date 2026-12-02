@@ -19,5 +19,5 @@ This form is designed to gather information about facility technology adoption. 
 * **Facility Purpose** (`5`, `text`, required: `false`): Enter a brief description of the purpose of each facility.
 * **Current Maintenance State** (`6`, `select_one`, required: `false`):
 	+ Select the current maintenance state of each technology.
-	+ Options are "True", "False", or "Not applicable".
+	+ Options are Yes, No, or "Not applicable".
 * **Technology Types Used** (`7`, `text`, required: `false`): Enter a list of technology types used in each facility.

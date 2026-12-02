@@ -18,8 +18,8 @@ To complete this form, please follow these steps:
 * **First Name** (First Name, text, optional): Enter your name as it appears on your official records.
 * **Last Name** (Last Name, text, optional): Enter your last name as it appears on your official records.
 * **Contact Email** (Contact Email, email, optional): Enter the email address we will use to reach out to you with event updates and details.
-* **RSVP** (RSVP, select_one, optional): Choose 'True' if you plan to attend the event, or 'False' if you do not plan to attend.
-* **If Yes, how many are coming?** (If Yes, how many are coming?, number, optional): If you've selected 'True' for RSVP, enter the number of people attending the event.
+* **RSVP** (RSVP, select_one, optional): Choose Yes if you plan to attend the event, or No if you do not plan to attend.
+* **If Yes, how many are coming?** (If Yes, how many are coming?, number, optional): If you've selected Yes for RSVP, enter the number of people attending the event.
 
 ## Tips
 * Please ensure to enter accurate information to help us plan the event successfully.

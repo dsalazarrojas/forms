@@ -145,8 +145,8 @@ inputSchema:
       hint: Select Yes if backup withholding was withheld on these payments
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 20
       name: federal_filing_required
@@ -154,8 +154,8 @@ inputSchema:
       hint: Select Yes if the payer will file the form
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: section_header_certification

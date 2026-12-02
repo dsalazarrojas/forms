@@ -23,7 +23,7 @@ This form is used to register your baby for a photo contest. Please fill it out 
 * **Upload Baby Photo** (`photo_upload`, required): Upload a clear, recent photo of your baby.
 * **Photo Caption** (`photo_caption`, optional): Enter a fun or meaningful caption for your photo.
 * **Photo Story** (`photo_story`, optional): Share a brief story about the photo.
-* **Previously Entered Contests** (`previous_contests`, optional): If you've entered a previous contest, select 'True'.
+* **Previously Entered Contests** (`previous_contests`, optional): If you've entered a previous contest, select Yes.
 * **Social Media Handle** (`social_media_handle`, optional): Enter your Instagram or Facebook handle for featuring your baby.
 * **How Did You Hear About Contest** (`how_heard_about_contest`, optional): Choose how you heard about the contest.
 * **Terms and Conditions Agreement** (`terms_agreement`, required): Agree to the terms and conditions of the contest.

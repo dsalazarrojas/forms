@@ -140,7 +140,7 @@ The Behavior Observation Form is used to record and report on a student's behavi
 
 * This field helps to identify the number of peers involved in the behavior.
 * Options:
-	+ False
+	+ No
 	+ Yes 1-2 peers
 	+ Yes 3-5 peers
 	+ Yes more than 5 peers
@@ -150,7 +150,7 @@ The Behavior Observation Form is used to record and report on a student's behavi
 
 * This field is used to track the presence of adult support.
 * Options:
-	+ False
+	+ No
 	+ Yes teacher assistant
 	+ Yes specialist
 	+ Yes administrator

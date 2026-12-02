@@ -21,7 +21,7 @@ This form is designed to collect your feedback on your experiences with safety o
 * **Rate the quality of the safety training you've received**: Rate the quality of your safety training, with 1 being Poor and 5 being Excellent. (Required)
 * **What additional safety training do you feel you need?**: Enter any additional safety training you feel you require. (Optional)
 * **Have you witnessed a near-miss or incident in the last 30 days?**: Select if you've witnessed a near-miss or incident, with options to choose from: True or False. (Required)
-* **Was the near-miss/incident reported to management?**: Select if the near-miss or incident was reported, with options to choose from: True, False, N/A. (Optional)
+* **Was the near-miss/incident reported to management?**: Select if the near-miss or incident was reported, with options to choose from: Yes, No, N/A. (Optional)
 * **If not reported, what was the reason?**: Enter the reason why the near-miss or incident was not reported. (Optional)
 * **Do you have any current safety concerns on your site?**: Enter any current safety concerns you have on your site. (Optional)
 * **How can we make our job sites safer?**: Enter your suggestions on how to improve job site safety. (Optional)

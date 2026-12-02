@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 3. Confirm your understanding:
    - **I Understand the Change**: Select one of the options (Fully Understand, Mostly Understand, Partially Understand, or Do Not Understand).
    - **I Understand How This Affects My Benefits**: Select one of the options (Fully Understand, Mostly Understand, Partially Understand, or Do Not Understand).
-   - **I Understand the Timeline**: Select one of the options (True, Mostly, Somewhat, or False).
+   - **I Understand the Timeline**: Select one of the options (Yes, Mostly, Somewhat, or No).
 4. Provide feedback:
    - **I Have Concerns or Questions**: Select "True" or "False".
    - **Describe Your Concerns or Questions**: If you have concerns or questions, describe them briefly.
@@ -59,7 +59,7 @@ To complete this form, follow these steps:
   * A field to select one of the options (Fully Understand, Mostly Understand, Partially Understand, or Do Not Understand).
   * Required to confirm understanding.
 * **I Understand the Timeline**:
-  * A field to select one of the options (True, Mostly, Somewhat, or False).
+  * A field to select one of the options (Yes, Mostly, Somewhat, or No).
   * Required to confirm understanding.
 * **I Have Concerns or Questions**:
   * A field to select "True" or "False".

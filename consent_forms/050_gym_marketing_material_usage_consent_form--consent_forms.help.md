@@ -13,7 +13,7 @@ To complete this form, follow these steps:
 5. Click the "Submit" button to send your completed form.
 
 ## Field-by-Field Explanation
-* **Member Consent** (`Member Consent`, text, optional): A box where you can indicate your agreement or disagreement for different types of marketing materials. Please type "True" or "False" for your response.
+* **Member Consent** (`Member Consent`, text, optional): A box where you can indicate your agreement or disagreement for different types of marketing materials. Please type Yes or No for your response.
 * **Email** (`Email`, email, optional): This field is for you to provide your email address where you would like to be contacted for marketing purposes, if you have any.
 * **First Name** (`First Name`, text, required): Your First Name is a required field to help us identify you properly.
 * **Last Name** (`Last Name`, text, required): Your Last Name is a required field to help us identify you properly.

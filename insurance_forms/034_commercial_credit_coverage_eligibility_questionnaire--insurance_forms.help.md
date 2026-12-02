@@ -110,7 +110,7 @@ To complete this form, follow these steps:
 	+ 26-50%
 	+ Over 50%
 * **Existing Insurance** (30): Select whether you have current credit coverage.
-	+ True
+	+ Yes
 	+ False
 * **Claims History** (31): Select the number of past credit claims filed.
 	+ None

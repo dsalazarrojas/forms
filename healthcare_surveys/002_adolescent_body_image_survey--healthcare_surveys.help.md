@@ -86,8 +86,8 @@ To complete this form, please follow these steps:
 
 * **Interest in Support Groups**: Would you be interested in attending body positivity workshops? Please select the answer that best describes your interest.
 
-  * True
-  * False
+  * Yes
+  * No
   * Maybe
 
 ### 10. Contact Email - Optional

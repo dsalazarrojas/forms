@@ -76,22 +76,22 @@ To complete this form, follow these steps:
 ### Medical Condition
 * **Medical Condition** (`Medical Condition`, `select multiple`, optional): This field is for the client to provide information about their medical condition. Please select all that apply from the list provided:
 
-    *   'True'
-    *   'False'
+    *   Yes
+    *   No
     *   Prefer not to say
 
 ### Supervise
 * **Supervise** (`Supervise`, `select multiple`, optional): This field is for the client to indicate whether they will be supervised during the procedure. Please select all that apply from the list provided:
 
-    *   'True'
-    *   'False'
+    *   Yes
+    *   No
     *   Prefer not to say
 
 ### Contraindicated
 * **Contraindicated** (`Contraindicated`, `select multiple`, optional): This field is for the client to indicate whether they have any contraindications for the procedure. Please select all that apply from the list provided:
 
-    *   'True'
-    *   'False'
+    *   Yes
+    *   No
     *   Prefer not to say
 
 ### Medical Condition Note

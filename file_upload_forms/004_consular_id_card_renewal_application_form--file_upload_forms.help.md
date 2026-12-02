@@ -35,7 +35,7 @@ To complete this form, please follow these steps:
 * **21. Upload Current ID** (`document_upload_current_id`, text, required): Upload a front and back copy of your current ID card.
 * **22. Upload Proof of Address** (`document_upload_proof_address`, text, required): Upload a utility bill or bank statement as proof of your residential address.
 * **23. Upload Birth Certificate** (`document_upload_birth_certificate`, text, optional): Upload a certified copy of your birth certificate, if applicable.
-* **24. Have You Previously Renewled This ID** (`previous_renewals`, select_one, optional): Select "True" if you have previously renewed your ID card, if applicable.
+* **24. Have You Previously Renewled This ID** (`previous_renewals`, select_one, optional): Select Yes if you have previously renewed your ID card, if applicable.
 * **25. Special Requests or Accommodations** (`special_requests`, text, optional): Enter any special requirements or notes, if applicable.
 * **26. Declaration** (`declaration`, select_one, required): Select "I Agree" to declare that all information provided is true and accurate.
 * **27. Date of Signature** (`signature_date`, date, required): Enter the date you are submitting this application.

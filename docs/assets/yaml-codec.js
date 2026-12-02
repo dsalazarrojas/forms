@@ -22,6 +22,7 @@ const CORE_QUESTION_TYPES = [
   { value: 'rating', label: 'Rating' },
   { value: 'select_multiple', label: 'Select Multiple' },
   { value: 'select_one', label: 'Select One' },
+  { value: 'payment', label: 'Payment' },
   { value: 'signature', label: 'Signature' },
   { value: 'text', label: 'Text' },
   { value: 'trigger', label: 'Trigger' },
@@ -44,7 +45,7 @@ const LEGACY_TYPE_ALIASES = {
 
 const QUESTION_FIELDS = {
   core: ['id', 'name', 'label', 'hint', 'type', 'options', 'required'],
-  passthrough: ['visible_when', 'calculate']
+  passthrough: ['visible_when', 'calculate', 'upload', 'payment']
 };
 
 const SETTINGS_FIELDS = [
@@ -54,6 +55,7 @@ const SETTINGS_FIELDS = [
   'password',
   'redirect_url',
   'redirect_delay_seconds',
+  'stripe_payment_link',
   'thank_you_message',
   'notify_owner_email'
 ];
@@ -64,6 +66,7 @@ const DEFAULT_SETTINGS = {
   duplicate_prevention: 'off',
   redirect_url: '',
   redirect_delay_seconds: 3,
+  stripe_payment_link: '',
   thank_you_message: '',
   notify_owner_email: ''
 };
@@ -127,6 +130,19 @@ function normalizeOptions(options) {
   return Array.isArray(options) ? options.map((option, index) => normalizeOption(option, index)) : [];
 }
 
+function normalizePaymentMetadata(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const result = {};
+  const currency = String(value.currency || '').trim().toLowerCase();
+  if (currency) result.currency = currency;
+  const amount = value.amount_minor ?? value.amountMinor;
+  if (Number.isSafeInteger(Number(amount)) && Number(amount) > 0) result.amount_minor = Number(amount);
+  else if (value.amount !== undefined && value.amount !== null && Number.isFinite(Number(value.amount)) && Number(value.amount) > 0) result.amount = Number(value.amount);
+  const expression = value.amount_expression ?? value.amountExpression ?? value.calculate ?? value.expression;
+  if (expression !== undefined && expression !== null && String(expression).trim()) result.amount_expression = String(expression).trim();
+  return Object.keys(result).length ? result : {};
+}
+
 function finalizeQuestion(raw, index) {
   const source = raw && typeof raw === 'object' ? raw : {};
   const fallbackLabel = source.text ? source.text : `Question ${index + 1}`;
@@ -145,7 +161,24 @@ function finalizeQuestion(raw, index) {
   };
 
   for (const key of QUESTION_FIELDS.passthrough) {
-    if (Object.prototype.hasOwnProperty.call(source, key)) record[key] = source[key];
+    if (!Object.prototype.hasOwnProperty.call(source, key)) continue;
+    if (key === 'upload') {
+      if (!source.upload || typeof source.upload !== 'object' || Array.isArray(source.upload)) continue;
+      const accept = Array.isArray(source.upload.accept)
+        ? source.upload.accept.map(value => String(value).trim()).filter(Boolean).slice(0, 20)
+        : String(source.upload.accept || '').trim();
+      const maxBytes = Number(source.upload.max_bytes ?? source.upload.maxBytes);
+      record.upload = {};
+      if (accept.length) record.upload.accept = accept;
+      if (Number.isSafeInteger(maxBytes) && maxBytes > 0) record.upload.max_bytes = maxBytes;
+      continue;
+    }
+    if (key === 'payment') {
+      const payment = normalizePaymentMetadata(source.payment);
+      if (payment) record.payment = payment;
+      continue;
+    }
+    record[key] = source[key];
   }
   return record;
 }
@@ -187,6 +220,15 @@ function finalizeSettings(raw) {
       ? Math.min(30, Math.max(1, Math.round(value)))
       : DEFAULT_SETTINGS.redirect_delay_seconds;
   }
+  if (Object.prototype.hasOwnProperty.call(source, 'stripe_payment_link')) {
+    const value = source.stripe_payment_link == null ? '' : String(source.stripe_payment_link).trim();
+    try {
+      const url = new URL(value);
+      settings.stripe_payment_link = url.protocol === 'https:' && url.hostname === 'buy.stripe.com' ? url.toString() : '';
+    } catch (_) {
+      settings.stripe_payment_link = '';
+    }
+  }
   if (Object.prototype.hasOwnProperty.call(source, 'thank_you_message')) {
     settings.thank_you_message = source.thank_you_message == null ? '' : String(source.thank_you_message);
   }
@@ -209,6 +251,7 @@ return {
   normalizeOption,
   normalizeOptionLabel,
   normalizeOptions,
+  normalizePaymentMetadata,
   normalizeLegacyType
 };
 })();
@@ -257,6 +300,7 @@ if (typeof window !== 'undefined') window.GICQuestionSchema = GICQuestionSchema;
     integer: 'Number',
     decimal: 'Decimal number',
     image: 'Photo',
+    payment: 'Payment',
     file: 'File',
     audio: 'Audio',
     video: 'Video'
@@ -466,20 +510,58 @@ if (typeof window !== 'undefined') window.GICQuestionSchema = GICQuestionSchema;
             required: Boolean(question.required)
           };
           for (const key of GICQuestionSchema.QUESTION_FIELDS.passthrough) {
-            if (Object.prototype.hasOwnProperty.call(question, key)) record[key] = String(question[key] || '');
+            if (!Object.prototype.hasOwnProperty.call(question, key)) continue;
+            if (key === 'upload') {
+              const source = question.upload;
+              if (!source || typeof source !== 'object' || Array.isArray(source)) continue;
+              const accept = Array.isArray(source.accept)
+                ? source.accept.map(value => String(value).trim()).filter(Boolean).slice(0, 20)
+                : String(source.accept || '').trim();
+              const maxBytes = Number(source.max_bytes ?? source.maxBytes);
+              const upload = {};
+              if (Array.isArray(accept) ? accept.length : accept) upload.accept = accept;
+              if (Number.isSafeInteger(maxBytes) && maxBytes > 0) upload.max_bytes = maxBytes;
+              record.upload = upload;
+              continue;
+            }
+            if (key === 'payment') {
+              const source = question.payment;
+              if (!source || typeof source !== 'object' || Array.isArray(source)) continue;
+              const payment = {};
+              const currency = String(source.currency || '').trim().toLowerCase();
+              if (currency) payment.currency = currency;
+              const amountMinor = Number(source.amount_minor ?? source.amountMinor);
+              if (Number.isSafeInteger(amountMinor) && amountMinor > 0) payment.amount_minor = amountMinor;
+              else if (source.amount != null && Number.isFinite(Number(source.amount)) && Number(source.amount) > 0) payment.amount = Number(source.amount);
+              const expression = source.amount_expression ?? source.amountExpression ?? source.calculate ?? source.expression;
+              if (expression != null && String(expression).trim()) payment.amount_expression = String(expression).trim();
+              record.payment = payment;
+              continue;
+            }
+            record[key] = String(question[key] || '');
           }
           return record;
         })
       }
     };
 
-    return window.jsyaml.dump(root, {
+    return quoteYaml11Ambiguous(window.jsyaml.dump(root, {
       lineWidth: 120,
       noRefs: true,
       sortKeys: false,
       quotingType: '"',
       forceQuotes: false
-    });
+    }));
+  }
+
+  // js-yaml follows YAML 1.2, so it leaves Yes/No/On/Off/Y/N bare. PyYAML (YAML 1.1) reads those
+  // as booleans, which turned "Yes"/"No" answer options into true/false across the template
+  // library. Quote any such bare list item or value so every consumer reads a string.
+  function quoteYaml11Ambiguous(text) {
+    return String(text).replace(
+      /^(\s*(?:-|[\w.-]+:)\s+)(y|n|yes|no|on|off)(\s*)$/gim,
+      (m, lead, word, tail) => `${lead}"${word}"${tail}`
+    );
   }
 
   window.GICYamlCodec = {

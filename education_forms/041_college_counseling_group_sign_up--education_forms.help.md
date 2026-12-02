@@ -26,7 +26,7 @@ This form collects information from students who want to sign up for group couns
 * **Any Concerns About Group Counseling** (17, text, optional): If you have any concerns, enter them here.
 * **Are You Currently in Individual Counseling** (18, select_one, required): Select 'Yes On Campus' if you're currently in individual counseling on campus.
 * **Current Counselor Name** (19, text, optional): If you're currently in individual counseling, enter the name of your counselor.
-* **Are You Currently Taking Any Psychiatric Medications** (20, select_one, optional): Select 'True' if you're currently taking psychiatric medications.
+* **Are You Currently Taking Any Psychiatric Medications** (20, select_one, optional): Select Yes if you're currently taking psychiatric medications.
 * **Have You Ever Had Thoughts of Harming Yourself** (21, select_one, required): Select 'Yes Currently' if you're experiencing thoughts of self-harm.
 * **Emergency Contact Name** (22, text, required): Enter the name of the person you'd like to contact in case of an emergency.
 * **Emergency Contact Phone** (23, text, required): Enter the phone number of the person you'd like to contact in case of an emergency.

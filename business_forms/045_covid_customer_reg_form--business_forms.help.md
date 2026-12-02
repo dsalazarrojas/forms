@@ -16,5 +16,5 @@ To complete this form, please follow these steps:
 * **Last Name** (`last_name`, text, **required**): Enter your last name in this field.
 * **Email** (`email`, email, **required**): Enter your valid email address for communication purposes.
 * **Phone** (`phone`, text, **optional**): Enter your phone number for follow-up contact.
-* **Have you been in contact with someone with Covid-19?** (`question1`, select_one, **optional**): Answer "True" if you have been in contact with someone with Covid-19, "False" otherwise.
-* **Are you a healthcare worker?** (`question2`, select_one, **optional**): Answer "True" if you are a healthcare worker, "False" otherwise.
+* **Have you been in contact with someone with Covid-19?** (`question1`, select_one, **optional**): Answer Yes if you have been in contact with someone with Covid-19, No otherwise.
+* **Are you a healthcare worker?** (`question2`, select_one, **optional**): Answer Yes if you are a healthcare worker, No otherwise.

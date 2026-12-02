@@ -22,7 +22,7 @@ To complete the form, follow these steps:
 ## Field-by-Field Explanation
 * **Participant Details (1)**: Enter your name and contact information for registration purposes.
 * **Goals (2)**: Describe your professional goals and objectives for the transformation program.
-* **Preferences (3)**: Select your preferences for the transformation program. Note that options might include 'True' or 'False'.
+* **Preferences (3)**: Select your preferences for the transformation program. Note that options might include Yes or No.
 * **Participant Preferences (Detailed) (4)**: Provide detailed information about your participant preferences.
 * **Date (5)**: Enter the date you are able to attend the transformation lab.
 * **Time (6)**: Enter the time you are able to attend the transformation lab.

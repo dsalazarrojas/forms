@@ -25,4 +25,4 @@ To complete this form, follow these steps:
 * **Review date** (`review_date`, date, required: false): Choose a date for the review. Please format it as MM/DD/YYYY.
 * **Why did you rate this business like this?** (`rating_why`, text, required: true): Explain why you rated the business as you did.
 * **Do you recommend this business?** (`recommendation`, select_one, required: true): Let us know if you recommend this business or not.
-	+ Select one of the options: True, False.
+	+ Select one of the options: Yes, No.

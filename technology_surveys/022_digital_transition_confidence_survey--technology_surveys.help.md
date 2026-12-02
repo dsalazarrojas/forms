@@ -22,7 +22,7 @@ This survey is designed to gauge employees' confidence and readiness for digital
 	+ Not very confident
 	+ Not confident at all
 * **Do you use the latest technology?** (`question3`, Select One, Not Required): Select the option that best describes how often you use the latest technology.
-	+ True
+	+ Yes
 	+ False
 	+ Somewhat
 * **How often do you work with technology?** (`question4`, Select One, Not Required): Select the option that best describes how frequently you use technology in your work.
@@ -42,17 +42,17 @@ This survey is designed to gauge employees' confidence and readiness for digital
 	+ Somewhat disagree
 	+ Strongly disagree
 * **Have you received any training on digital technologies?** (`question7`, Select One, Not Required): Select the option that best describes your training experiences with digital technologies.
-	+ True
+	+ Yes
 	+ False
 * **Have you had an opportunity to participate in digital transformation initiatives?** (`question8`, Select One, Not Required): Select the option that best describes your experiences with digital transformation initiatives.
-	+ True
+	+ Yes
 	+ False
 * **Do you feel that digital transformation will improve or hinder your job?** (`question9`, Select One, Not Required): Select the option that best describes your perception of digital transformation's impact on your job.
 	+ Improve
 	+ Hinder
 	+ No effect
 * **Have you had access to resources to support digital transformation?** (`question10`, Select One, Not Required): Select the option that best describes your access to resources for digital transformation.
-	+ True
+	+ Yes
 	+ False
 * **Have you had any concerns about digital transformation?** (`question11`, Text, Not Required): Describe any concerns you have about digital transformation.
 * **Do you have a clear understanding of what the organization is doing with digital transformation?** (`question12`, Text, Not Required): Describe your understanding of the organization's digital transformation efforts.
@@ -79,20 +79,20 @@ This survey is designed to gauge employees' confidence and readiness for digital
 	+ Somewhat disagree
 	+ Strongly disagree
 * **Have you received feedback on your performance using data?** (`question18`, Select One, Not Required): Select the option that best describes your experiences with data-driven performance feedback.
-	+ True
+	+ Yes
 	+ False
 * **Do you think data is used to support your decision-making process?** (`question19`, Select One, Not Required): Select the option that best describes your belief on data's role in decision-making.
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Have you had access to data and analytics tools?** (`question20`, Select One, Not Required): Select the option that best describes your access to data and analytics tools.
-	+ True
+	+ Yes
 	+ False
 * **Have you used data and analytics to support your decision-making process?** (`question21`, Select One, Not Required): Select the option that best describes your experiences with data and analytics in decision-making.
-	+ True
+	+ Yes
 	+ False
 * **Do you think using data and analytics can help improve your productivity?** (`question22`, Select One, Not Required): Select the option that best describes your belief on data and analytics' impact on productivity.
-	+ True
+	+ Yes
 	+ False
 * **How much do you think data and analytics will improve your productivity?** (`question23`, Select One, Not Required): Select the option that best describes the expected impact of data and analytics on productivity.
 	+ Much
@@ -100,7 +100,7 @@ This survey is designed to gauge employees' confidence and readiness for digital
 	+ Not much
 	+ Not at all
 * **Have you used data to support your decision-making process?** (`question24`, Select One, Not Required): Select the option that best describes your experiences with data in decision-making.
-	+ True
+	+ Yes
 	+ False
 * **How much do you agree with the statement 'I am able to make data-driven decisions'?** (`question25`, Select One, Not Required): Select the option that best describes your confidence in making data-driven decisions.
 	+ Strongly agree

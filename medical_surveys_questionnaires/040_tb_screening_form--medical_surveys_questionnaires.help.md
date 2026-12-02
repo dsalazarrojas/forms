@@ -51,5 +51,5 @@ To complete this form, follow these steps:
 ### 9. Consent (page 3)
 * **Consent** (`consent`, select_one, optional):
 	+ Select whether the patient has provided consent for their medical information:
-		- 'True'
+		- Yes
 		- 'False'

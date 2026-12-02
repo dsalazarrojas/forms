@@ -100,7 +100,7 @@ The Agriculture Survey is a form designed to collect information from farmers ab
 * **Participation in Government Programs** (id: 16, select_one, required): Do you participate in any government programs?
 	+ Yes, multiple programs
 	+ Yes, one program
-	+ False
+	+ No
 	+ Not aware of programs
 * **Sustainability Practices Used** (id: 17, select_multiple, required): Select all sustainable practices you use.
 	+ Cover cropping

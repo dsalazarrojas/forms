@@ -24,7 +24,7 @@ This form is designed to gather feedback and insights from participants in the a
 *   **Initial Goals Set at Program Start** (`initial_goals_set`, text, required): Describe your primary goals when you joined the program.
 *   **Progress Towards Initial Goals** (`progress_towards_goals`, number, required): Rate your progress towards achieving your initial goals (e.g., 1-5, where 1 is not much progress and 5 is complete progress).
 *   **Have Your Goals Changed Since Starting the Program?** (`goals_updated`, select_one, required): Indicate whether your goals have changed since the start of the program.
-	+   True
+	+   Yes
 	+   False
 *   **Details of Updated Goals** (`goals_updated_details`, text, optional): If your goals changed, please describe the new goals.
 *   **Satisfaction with Meeting Frequency** (`meeting_frequency_satisfaction`, number, required): Rate your satisfaction with the frequency of meetings with your advisor.

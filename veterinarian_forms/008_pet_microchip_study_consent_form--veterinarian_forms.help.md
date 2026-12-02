@@ -18,7 +18,7 @@ To complete this form, please follow these steps:
 * **Pet Details** (`Pet Details`, text, required/optional): Enter your pet's name, species, age, and any other relevant information.
 * **Owner Details** (`Owner Details`, text, required/optional): Enter your contact information, including name, address, phone number, and email.
 * **Microchip Info** (`Microchip Info`, text, required/optional): Indicate if your pet has a microchip. If yes, please provide the microchip number.
-* **Microchip** (`Microchip`, select one, optional): Select 'True' if your pet has a microchip or 'False' if not.
+* **Microchip** (`Microchip`, select one, optional): Select Yes if your pet has a microchip or No if not.
 * **Microchip Research** (`Microchip Research`, text, optional): If your pet has a microchip, provide any relevant information about the microchip, such as its brand, serial number, or location of implantation.
 * **Pet Health** (`Pet Health`, note, optional): Describe your pet's health, including any medical conditions or allergies they may have.
 * **Veterinarian Info** (`Veterinarian Info`, text, optional): Provide any additional comments or information about your pet's veterinary care.

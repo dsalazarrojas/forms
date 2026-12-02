@@ -44,7 +44,7 @@ To complete this form, follow these steps:
 * **Preferred Welcome Beverage** (optional): Enter your preferred welcome beverage.
 * **Amenity Preferences** (optional): Select your preferred amenity preferences from the options provided.
 * **Require extra pillow or blanket?** (optional): Indicate whether you require extra pillows or blankets.
-	+ True
+	+ Yes
 	+ False
 * **Preferred Newspaper or Magazine** (optional): Enter your preferred newspaper or magazine.
 * **Primary Purpose of Travel** (required): Select the primary purpose of your travel from the options provided.
@@ -53,6 +53,6 @@ To complete this form, follow these steps:
 	+ Visiting Family/Friends
 	+ Education
 * **Priority Baggage Handling** (optional): Indicate whether you require priority baggage handling.
-	+ True
+	+ Yes
 	+ False
 * **Any other specific requests or preferences?** (optional): Enter any other specific requests or preferences.

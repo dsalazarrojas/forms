@@ -14,7 +14,7 @@ To complete this form, please fill out the following fields with accurate and ho
 * **How would you rate your overall experience at the clinic?** (`question1`, `select_one`, required/optional): Please select one of the options: 1 - Very Satisfied, 2 - Somewhat Satisfied, 3 - Neutral, 4 - Somewhat Dissatisfied, 5 - Very Dissatisfied.
 * **How would you rate your doctor's communication skills?** (`question2`, `select_one`, required/optional): Please select one of the options: 1 - Excellent, 2 - Good, 3 - Fair, 4 - Poor.
 * **How would you rate the cleanliness of the clinic?** (`question3`, `select_multiple`, required/optional): Please select one or more of the options: 1 - Very Clean, 2 - Somewhat Clean, 3 - Neutral, 4 - Somewhat Dirty, 5 - Very Dirty.
-* **Would you recommend this clinic to a friend or family member?** (`question4`, `select_multiple`, required/optional): Please select one or more of the options: True, False.
+* **Would you recommend this clinic to a friend or family member?** (`question4`, `select_multiple`, required/optional): Please select one or more of the options: Yes, No.
 * **Additional feedback** (`feedback`, `note`, required/optional): Provide any additional comments or feedback you have about your experience at the clinic.
 * **When did you visit the clinic?** (`question5`, `date`, required/optional): Enter the date of your visit in the format MM/DD/YYYY.
 * **What time did you visit the clinic?** (`question6`, `time`, required/optional): Enter the time of your visit in the format HH:MM AM/PM.

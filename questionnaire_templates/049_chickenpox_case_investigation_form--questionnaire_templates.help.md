@@ -84,7 +84,7 @@ To complete this form, follow the steps below:
 ### 17. **Fever Present** (Fever Present, select_one, required)
 
 * Select if the patient had fever.
-* Options: True, False
+* Options: Yes, No
 
 ### 18. **Highest Temperature** (Highest Temperature, number, optional)
 
@@ -102,7 +102,7 @@ To complete this form, follow the steps below:
 ### 21. **Previous Chickenpox Infection** (Previous Chickenpox Infection, select_one, required)
 
 * Select if the patient had chickenpox before.
-* Options: True, False, Unknown
+* Options: Yes, No, Unknown
 
 ### 22. **Underlying Medical Conditions** (Underlying Medical Conditions, text, optional)
 
@@ -111,7 +111,7 @@ To complete this form, follow the steps below:
 ### 23. **Immunocompromised Status** (Immunocompromised Status, select_one, required)
 
 * Select if the patient is immunocompromised.
-* Options: True, False, Unknown
+* Options: Yes, No, Unknown
 
 ### 24. **Current Medications** (Current Medications, text, optional)
 
@@ -120,12 +120,12 @@ To complete this form, follow the steps below:
 ### 25. **Pregnancy Status** (Pregnancy Status, select_one, optional)
 
 * Select the patient's pregnancy status.
-* Options: True, False, Not applicable, Unknown
+* Options: Yes, No, Not applicable, Unknown
 
 ### 26. **Healthcare Visit** (Healthcare Visit, select_one, required)
 
 * Select if the patient saw a healthcare provider.
-* Options: True, False
+* Options: Yes, No
 
 ### 27. **Healthcare Visit Date** (Healthcare Visit Date, date, optional)
 
@@ -183,7 +183,7 @@ To complete this form, follow the steps below:
 ### 39. **Hospitalization Required** (Hospitalization Required, select_one, required)
 
 * Select if hospitalization was needed.
-* Options: True, False
+* Options: Yes, No
 
 ### 40. **Investigator Signature** (Investigator Signature, select_one, required)
 

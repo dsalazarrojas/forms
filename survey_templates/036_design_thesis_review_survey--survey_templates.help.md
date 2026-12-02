@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 		- Alumni
 * **Are you an external critic?** (4):
 	+ Answer with one of the following options: 
-		- 'True'
+		- Yes
 		- 'False'
 * **Feedback** (5):
 	+ Share your thoughts, opinions, and suggestions on the design thesis.

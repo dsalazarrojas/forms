@@ -21,7 +21,7 @@ This form is used to obtain consent from parents or guardians for the publicatio
 * **Publication Purpose** (`id: 6`, `label: Publication Purpose`, `type: text`): This is a brief description of the purpose of the publication.
 * **Other (Please specify)** (`id: 7`, `label: Other (Please specify)`, `type: text`): If you selected "Other" in the Publication Type field, please provide a brief explanation of the publication purpose.
 * **Student Informed Consent** (`id: 8`, `label: Student Informed Consent`, `type: select_one`): Check if the student has given informed consent for the publication of their recording. Please select:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Consent Status** (`id: 9`, `label: Consent Status`, `type: select_multiple`): Select the consent status of the publication. Please choose from:
 	+ Approved
@@ -39,9 +39,9 @@ This form is used to obtain consent from parents or guardians for the publicatio
 * **Recording File** (`id: 17`, `label: Recording File`, `type: text`): This is the location of the recording file.
 * **Publication URL** (`id: 18`, `label: Publication URL`, `type: text`): This is the URL where the publication can be accessed.
 * **Consent to Publish** (`id: 19`, `label: Consent to Publish`, `type: select_one`): Check if you consent to publish the recording. Please select:
-	+ 'True'
+	+ Yes
 	+ 'False'
-* **Consent Reason** (`id: 20`, `label: Consent Reason (Optional)`, `type: text`): If you selected 'False' in the Consent to Publish field, please provide a brief explanation of the reason for not consenting to publish.
+* **Consent Reason** (`id: 20`, `label: Consent Reason (Optional)`, `type: text`): If you selected No in the Consent to Publish field, please provide a brief explanation of the reason for not consenting to publish.
 * **Parent Sign Date** (`id: 21`, `label: Parent Sign Date`, `type: date`): This is the date when the parent or guardian signed this form.
 * **Parent Sign Time** (`id: 22`, `label: Parent Sign Time`, `type: time`): This is the time when the parent or guardian signed this form.
 * **Parent Sign Location** (`id: 23`, `label: Parent Sign Location`, `type: text`): This is the location where the parent or guardian signed this form.

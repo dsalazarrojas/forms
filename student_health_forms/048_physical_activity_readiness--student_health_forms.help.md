@@ -14,7 +14,7 @@ To complete this form, please follow these steps:
 ## Field-by-Field Explanation
 
 * **Physical Activity Readiness** (`student_health_form_1`, text, optional): This is the title of the form. Please enter a brief description of the form purpose.
-* **Do you have any heart problems?** (`student_health_form_2`, select_one, optional): Please select 'True' if you have any heart problems, or 'False' if you do not.
+* **Do you have any heart problems?** (`student_health_form_2`, select_one, optional): Please select Yes if you have any heart problems, or No if you do not.
 * **Have you had any of the following?** (`student_health_form_3`, select_multiple, optional): This question allows you to select one or more conditions that apply to you. Please choose the conditions that are relevant to your situation. If none of the options apply, select 'Other' and provide a brief description.
 * **Please describe** (`student_health_form_4`, text, optional): Please provide a clear and concise description of your health situation.
 * **Please contact** (`student_health_form_5`, email, optional): Enter your email address or phone number where you can be reached for follow-up questions.

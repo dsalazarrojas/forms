@@ -22,8 +22,8 @@ To complete this form, simply go through each section and fill in the required i
 
 * **Special Needs** (`special_needs`, `select_one`, **required: false**): Please select whether you have any special needs or not.
 
-	+ True
-	+ False
+	+ Yes
+	+ No
 
 * **Stay Duration** (`stay_duration`, `number`, **required: false**): Please provide the number of days you plan to stay with us.
 

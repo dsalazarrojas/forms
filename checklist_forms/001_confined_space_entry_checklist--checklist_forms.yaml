@@ -44,8 +44,8 @@ inputSchema:
       hint: Is atmospheric testing needed before entry
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: true
     - id: 7
@@ -88,7 +88,7 @@ inputSchema:
       options:
       - Yes - Continuous
       - Yes - Periodic
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: ventilation_equipment_check
@@ -96,8 +96,8 @@ inputSchema:
       hint: Verify ventilation equipment is functional
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: true
     - id: 12
@@ -106,8 +106,8 @@ inputSchema:
       hint: All energy sources isolated and locked out
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not Applicable
       required: true
     - id: 13
@@ -118,7 +118,7 @@ inputSchema:
       options:
       - Yes - All Available
       - Partially Available
-      - 'False'
+      - 'No'
       required: true
     - id: 14
       name: attendant_assigned
@@ -126,8 +126,8 @@ inputSchema:
       hint: Trained attendant stationed outside the space
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: attendant_name
@@ -176,8 +176,8 @@ inputSchema:
       hint: Is lighting sufficient for the work to be performed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: emergency_plan_reviewed
@@ -185,8 +185,8 @@ inputSchema:
       hint: All personnel briefed on emergency procedures
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: permit_issued
@@ -194,8 +194,8 @@ inputSchema:
       hint: Has the confined space entry permit been issued
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: permit_number

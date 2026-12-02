@@ -34,8 +34,8 @@ To complete this form, please follow these steps:
 * **How Energy Efficient Is The Operation** (`energy_efficiency`, number, required: false): Rate the energy efficiency of your operations on a scale from 1 to 10.
 * **Which Mode Of Transportation Is Used** (`transportation_mode`, select_one, required: false): Select from the following options: air, land, sea.
 * **What Is The Fuel Price** (`fuel_price`, number, required: false): Enter the cost of fuel per unit consumed.
-* **Are There Any Emissions Standards** (`emissions_standards`, select_one, required: false): Choose from the following options: True, False.
-* **Is There Any Certification** (`certification`, select_multiple, required: false): Select from the following options: True, False.
+* **Are There Any Emissions Standards** (`emissions_standards`, select_one, required: false): Choose from the following options: Yes, No.
+* **Is There Any Certification** (`certification`, select_multiple, required: false): Select from the following options: Yes, No.
 * **How Frequently Is The Fuel Use Reported** (`reporting_frequency`, select_one, required: false): Select from the following options: daily, weekly, monthly, quarterly.
 * **What Is The Reporting Method** (`reporting_methods`, select_multiple, required: false): Select from the following options: email, paper, excel.
 * **Who Is The Data Owner** (`data_owner`, select_multiple, required: false): Select from the following options: company, employee, manager.

@@ -61,22 +61,22 @@ This form is used to document the agreement between you and your client, includi
 	+ 72 Hours
 * **Late Cancellation Fee** (`21`, `select_one`, required): Select one of the following:
 	+ Yes I Understand
-	+ 'False'
+	+ No
 * **Rescheduling Policy** (`22`, `select_one`, required): Select one of the following:
 	+ Yes I Understand
 	+ No I Need Review
 * **Confidentiality Terms Accepted** (`23`, `select_one`, required): Select one of the following:
 	+ Yes I Accept
-	+ 'False'
+	+ No
 * **Liability Limitations Understood** (`24`, `select_one`, required): Select one of the following:
 	+ Yes I Understand
 	+ No I Need Clarification
 * **Medical Disclaimer Acknowledged** (`25`, `select_one`, required): Select one of the following:
 	+ Yes I Acknowledge
-	+ 'False'
+	+ No
 * **Results Disclaimer Acknowledged** (`26`, `select_one`, required): Select one of the following:
 	+ Yes I Acknowledge
-	+ 'False'
+	+ No
 * **Communication Between Sessions** (`27`, `select_one`, required): Select one of the following:
 	+ Email Only
 	+ Phone Only
@@ -92,10 +92,10 @@ This form is used to document the agreement between you and your client, includi
 	+ No I Need Review
 * **I Agree to All Terms and Conditions** (`30`, `select_one`, required): Select one of the following:
 	+ Yes I Agree
-	+ 'False'
+	+ No
 * **Coach Agrees to All Terms** (`31`, `select_one`, required): Select one of the following:
 	+ Yes I Agree
-	+ 'False'
+	+ No
 * **Date of Agreement** (`32`, `date`, required): This is the date when the agreement is signed.
 
 ## Tips

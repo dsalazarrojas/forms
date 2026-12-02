@@ -29,7 +29,7 @@ This form is designed to collect information about your sleep habits to help hea
 	+ Options: None, Rarely, Occasionally, Often, Almost Every Night
 	+ Required: false
 * **Snoring**: Do you snore while sleeping?
-	+ Options: None, True, False
+	+ Options: None, Yes, No
 	+ Required: false
 * **Sleep Disorder**: Do you have any sleep disorders?
 	+ Options: None, Sleep Apnea, Insomnia, Narcolepsy, Other
@@ -38,7 +38,7 @@ This form is designed to collect information about your sleep habits to help hea
 	+ Options: Medication, Lifestyle Changes, Combination
 	+ Required: false
 * **Sleep Recommendation**: Is your healthcare professional recommended any sleep treatment?
-	+ Options: None, True, False
+	+ Options: None, Yes, No
 	+ Required: false
 * **Comments**: Any additional comments about your sleep habits?
 	+ Type: note

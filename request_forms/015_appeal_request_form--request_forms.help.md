@@ -37,16 +37,16 @@ To complete this form, please follow these steps:
 	+ Yes, to my manager
 	+ Yes, to HR
 	+ Yes, to both
-	+ False
+	+ No
 * **Date of previous report** (`previous_report_date`, date, optional): Enter the date of the previous report, if applicable.
 * **What resolution or action do you seek?** (`desired_outcome`, text, required): Specify the resolution or action you are seeking.
 * **Do you have supporting documentation or evidence?** (`supporting_evidence`, select_one, optional): Indicate if you have supporting documentation or evidence.
 	+ Yes, emails
 	+ Yes, messages
 	+ Yes, other documents
-	+ False
+	+ No
 * **Are there witnesses who can support your claim?** (`witnesses_available`, select_one, optional): Indicate if there are witnesses who can support your claim.
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Witness names and contact details** (`witness_information`, text, optional): Enter the names and contact details of any witnesses.

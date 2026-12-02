@@ -18,9 +18,9 @@ The Model Release And Permission Form is used to obtain permission from a subjec
 * **Contact Number** (4, text, optional): Enter a contact number where the subject can be reached for further information or clarification.
 * **Email** (5, email, optional): Enter the subject's email address where they can be reached for further information or clarification.
 * **Signature** (6, text, optional): This is where the subject signs the form to express their consent.
-* **I Agree I am the model** (7, select_one, optional): Answer "True" if you are the model, otherwise answer "False".
-* **I Agree to use my likeness** (8, select_one, optional): Answer "True" if you agree to use your likeness in the project, otherwise answer "False".
-* **Why Did You Not Agree** (9, text, optional): If you answer "False" to either of the statements, provide a brief explanation in this text field.
+* **I Agree I am the model** (7, select_one, optional): Answer Yes if you are the model, otherwise answer No.
+* **I Agree to use my likeness** (8, select_one, optional): Answer Yes if you agree to use your likeness in the project, otherwise answer No.
+* **Why Did You Not Agree** (9, text, optional): If you answer No to either of the statements, provide a brief explanation in this text field.
 
 ## Tips
 * Always fill out the form completely and accurately.

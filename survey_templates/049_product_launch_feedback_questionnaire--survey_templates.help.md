@@ -40,7 +40,7 @@ To complete this form, simply go through each section and answer the questions h
 	+ Other (please specify)
 	+ None of the above
 * **Would you return to our store for another product** (required): Please answer whether you would return to our store for another product.
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Do you have any suggestions for our new product** (optional): If you have any ideas for how we can improve the product, please share them here.

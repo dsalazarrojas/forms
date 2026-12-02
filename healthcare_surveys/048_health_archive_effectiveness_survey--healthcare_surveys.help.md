@@ -24,36 +24,36 @@ This form is designed to help us improve our health archive system by collecting
 - **Do you have any suggestions for improvement?** (`form_suggestions`, `note`, optional): Enter any suggestions you have for improving our system.
 - **Any comments or feedback?** (`form_comments`, `note`, optional): Enter any additional comments or feedback about your experience.
 - **I agree to be contacted for follow-up questions or surveys** (`form_agreement`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Enter your email** (`form_email`, `email`, optional): Enter your email address if you want us to contact you.
 - **Enter your phone number** (`form_phone`, `text`, optional): Enter your phone number if you want to be contacted via phone.
 - **Can we contact you via email?** (`form_agreement_email`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Can we contact you via phone?** (`form_agreement_phone`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Can we contact you via text message?** (`form_agreement_text`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Have you read our terms of service?** (`form_terms`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Have you read our privacy policy?** (`form_privacy`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Form Terms Of Service** (`form_terms_of_service`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Form Privacy Policy** (`form_privacy_policy`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Can we share your feedback with others?** (`form_agreement_share`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Have you taken a survey like this before?** (`form_surveyed`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **How often would you like to take this type of survey?** (`form_frequency`, `select_one`, optional): Select one of the following:
   - Daily
@@ -62,10 +62,10 @@ This form is designed to help us improve our health archive system by collecting
   - Never
 - **Do you have any comments or suggestions?** (`form_comments_2`, `note`, optional): Enter any comments or suggestions.
 - **Would you like to receive a summary of your responses in the future?** (`form_agreement_2`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Form Terms Of Service 2** (`form_terms_of_service_2`, `select_one`, optional): Select one of the following:
-  - True
+  - Yes
   - False
 - **Terms** (`terms`, `text`, optional): Enter any terms or conditions you have.
 - **Email** (`form_email_2`, `email`, optional): Enter your email address if you want to be contacted via email.

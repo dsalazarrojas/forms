@@ -31,9 +31,9 @@ To complete this form, follow these steps:
 * **Membership Status** (`membership_status`, select_one, optional): Select "Active" if you are an active member or "New" if you are a new member.
 * **Membership Type** (`membership_type`, select_one, optional): Choose between "Gym" or "Studio" depending on your membership type.
 * **Payment Terms** (`payment_terms`, note, optional): Read and acknowledge the payment terms.
-* **I Agree to Payment Terms** (`payment_terms_agreement`, select_one, optional): Select "True" if you agree to the payment terms.
+* **I Agree to Payment Terms** (`payment_terms_agreement`, select_one, optional): Select Yes if you agree to the payment terms.
 * **Membership Notes** (`membership_notes`, note, optional): Read and acknowledge the membership notes.
-* **I Agree to Membership Notes** (`membership_notes_agreement`, select_one, optional): Select "True" if you agree to the membership notes.
+* **I Agree to Membership Notes** (`membership_notes_agreement`, select_one, optional): Select Yes if you agree to the membership notes.
 
 ## Tips
 - Double-check your input values for accuracy before submitting the form.

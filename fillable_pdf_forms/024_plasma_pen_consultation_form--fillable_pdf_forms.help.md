@@ -12,8 +12,8 @@ The Plasma Pen Consultation Form is designed to collect information about your p
 * **Email** (`email`, email, required/optional): Enter your email address so we can contact you with any follow-up information.
 * **Phone** (`phone`, text, required/optional): Provide your phone number so we can contact you if necessary.
 * **Medical History** (`medical_history`, text, required/optional): Describe any medical conditions, allergies, or medications that may be relevant to your plasma pen consultation.
-* **I understand that** (`consent_1`, select_one, required/optional): Please select 'True' if you understand that the information you provide will be used to facilitate your plasma pen consultation. If you are unsure, select 'unsure'.
-* **I have read** (`consent_2`, select_one, required/optional): Please select 'True' if you have read and understood the content of this form. If you are unsure, select 'unsure'.
+* **I understand that** (`consent_1`, select_one, required/optional): Please select Yes if you understand that the information you provide will be used to facilitate your plasma pen consultation. If you are unsure, select 'unsure'.
+* **I have read** (`consent_2`, select_one, required/optional): Please select Yes if you have read and understood the content of this form. If you are unsure, select 'unsure'.
 
 ## Tips
 - Double-check your answers before submitting the form.

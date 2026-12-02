@@ -34,4 +34,4 @@ This survey aims to gather information about your experiences and opinions as a 
 * **Interest in Emerging Technologies** (`emerging_technologies`, text, optional): If you're interested in any emerging technologies, please describe them briefly.
 * **Career Goals for Next 2-3 Years** (`career_goals`, text, optional): Briefly describe your career goals for the next 2-3 years.
 * **Suggestions for Team Improvement** (`improvement_suggestions`, text, optional): If you have any suggestions for improvement, please type them here.
-* **Willing to Mentor Others** (`mentor_availability`, select_one, optional): If you're willing to mentor others, select 'True'. If not, select 'False' or 'Maybe'.
+* **Willing to Mentor Others** (`mentor_availability`, select_one, optional): If you're willing to mentor others, select Yes. If not, select No or 'Maybe'.

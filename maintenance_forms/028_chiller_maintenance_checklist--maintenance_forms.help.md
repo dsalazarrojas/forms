@@ -24,11 +24,11 @@ To complete this form, follow these steps:
 	+ Low
 	+ Refill required
 * **Filters Cleaned** (`filters_cleaned`, select_one, required): Indicate if the filters were cleaned during the maintenance:
-	+ True
+	+ Yes
 	+ False
 * **Belts and Pumps Condition** (`belts_and_pumps`, text, optional): Describe the condition of the belts and pumps, and note any wear or replacements needed.
 * **Electrical Checks Completed** (`electrical_checks`, select_one, required): Confirm if electrical checks were completed:
-	+ True
+	+ Yes
 	+ False
 * **Notes and Recommendations** (`notes_recommendations`, text, optional): Enter any notes or recommendations for future maintenance or issues.
 

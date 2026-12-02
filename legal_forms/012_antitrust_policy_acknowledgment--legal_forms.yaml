@@ -68,7 +68,7 @@ inputSchema:
       - Yes, fully read and understood
       - Yes, read most of it
       - I have reviewed it
-      - 'False'
+      - 'No'
       required: true
     - id: 10
       name: training_completed
@@ -79,7 +79,7 @@ inputSchema:
       - Yes, completed recently
       - Yes, completed previously
       - No, but scheduled
-      - 'False'
+      - 'No'
       required: true
     - id: 11
       name: training_date
@@ -126,7 +126,7 @@ inputSchema:
       options:
       - Yes, understood
       - Yes, but have questions
-      - 'False'
+      - 'No'
       required: true
     - id: 16
       name: questions_about_policy
@@ -134,8 +134,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: questions_details
@@ -151,7 +151,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, understood
-      - 'False'
+      - 'No'
       required: true
     - id: 19
       name: legal_acknowledgment
@@ -160,7 +160,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I acknowledge
-      - 'False'
+      - 'No'
       required: true
     - id: 20
       name: supervisor_signature_date

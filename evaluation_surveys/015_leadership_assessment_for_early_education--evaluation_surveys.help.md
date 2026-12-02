@@ -29,7 +29,7 @@ This form is designed to assess an individual's leadership skills, style, and pr
 * **How much do you value your team's contribution?**: This question asks for a date input representing a specific date in YYYY-MM-DD format.
 * **What time of the day do you feel most productive?**: This question asks for a date/time input representing a specific time in 24-hour format (HH:MM).
 * **Do you like to work independently?**: This is a single selection question asking if you like to work independently. Please select:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **What kind of work environment is best for you?**: This question asks you to select all types of work environments you prefer. Please choose from:
 	+ Collaborative

@@ -27,6 +27,6 @@ This form is designed for registering participants in a movement challenge.
 - **Consent** (`participant_consent`, `select_multiple`, required): Indicate whether you have given your consent for the challenge.
     - True: Yes.
     - False: No.
-- **Other (specify)** (`participant_consent_other`, `text`, optional): If you answered "False" to the consent question, specify the reason why you cannot give your consent.
+- **Other (specify)** (`participant_consent_other`, `text`, optional): If you answered No to the consent question, specify the reason why you cannot give your consent.
 
 Please ensure you fill out the form accurately and truthfully. In case of any confusion, please reach out to the challenge administrators for further guidance.

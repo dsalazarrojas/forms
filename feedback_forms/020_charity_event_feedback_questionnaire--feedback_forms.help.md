@@ -68,7 +68,7 @@ The Charity Event Feedback Questionnaire is designed to gather your thoughts, op
 * **Interested in volunteering?** (`volunteer_interest`, `select_one`, required): Choose from the following options:
 	+ Yes definitely
 	+ Maybe
-	+ False
+	+ No
 * **Overall Event Rating** (`event_rating`, `select_one`, required): Choose a rating from 1 to 5 stars:
 	+ 5 stars - Excellent
 	+ 4 stars - Good

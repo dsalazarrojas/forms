@@ -24,7 +24,7 @@ To complete this form, please follow these steps:
 * **Traveled From** (`traveled_from`, text): If you have traveled recently, enter the location you traveled from.
 * **Return Date** (`return_date`, date): If you have returned from travel, enter the date you returned.
 * **Travel Status** (`travel_status`, select_one, *): Indicate if you have traveled recently:
-	+ True
+	+ Yes
 	+ False
 * **Symptoms Since Last Travel** (`symptoms_since_last_travel`, select_multiple): Indicate if you have experienced any symptoms since your last travel:
 	+ Fever
@@ -33,12 +33,12 @@ To complete this form, please follow these steps:
 	+ Sore Throat
 	+ Runny Nose or Sore Throat
 * **Tested Positive** (`tested_positive`, select_one): Indicate if you have tested positive for COVID-19:
-	+ True
+	+ Yes
 	+ False
 * **Contact Tracing** (`contact_tracing`, text): If you have been in contact with someone who has tested positive, enter their name and date of contact.
 * **Exposure To Covid** (`exposure_to_covid`, text): If you have been exposed to someone who has COVID-19, enter the details.
 * **Vaccination Status** (`vaccination_status`, select_one): Indicate if you have been vaccinated:
-	+ True
+	+ Yes
 	+ False
 * **Travel Details** (`travel_details`, text): If you have traveled, provide details about your trip.
 * **Symptoms Description** (`symptoms_description`, text): Describe any symptoms you are experiencing.

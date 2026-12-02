@@ -34,14 +34,14 @@ This form is designed to help healthcare professionals identify areas of ineffic
 * **Is there anything else you'd like to add about your current billing process?** (`healthcare_billing_process_efficiency_form_1_section_9`)
 	+ Describe any additional thoughts or concerns you may have.
 * **Is this form complete?** (`healthcare_billing_process_efficiency_form_1_section_10`)
-	+ Select one of the following options: False, True
+	+ Select one of the following options: No, Yes
 	+ This question helps us ensure all necessary information has been collected.
 * **Is there anything else you'd like to share?** (`healthcare_billing_process_efficiency_form_1_section_11`)
 	+ Provide any further comments or feedback.
 * **Is there anything else you'd like to report?** (`healthcare_billing_process_efficiency_form_1_section_12`)
 	+ Describe any additional thoughts or concerns.
 * **Is this form helpful?** (`healthcare_billing_process_efficiency_form_1_section_13`)
-	+ Select one of the following options: False, True
+	+ Select one of the following options: No, Yes
 * **Any other comments?** (`healthcare_billing_process_efficiency_form_1_section_14`)
 	+ Provide any further feedback or comments.
 * **Healthcare Billing Process Efficiency Form 1 Section 15** (`healthcare_billing_process_efficiency_form_1_section_15`)

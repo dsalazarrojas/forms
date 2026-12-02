@@ -83,8 +83,8 @@ inputSchema:
       hint: Confirmation that you have read the policy
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: understand_policy
@@ -109,8 +109,8 @@ inputSchema:
       hint: Any formal training on this policy
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: training_date
@@ -126,7 +126,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Agree
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: disclose_conflicts
@@ -135,7 +135,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Agree
-      - 'False'
+      - 'No'
       required: true
     - id: 18
       name: annual_disclosure
@@ -144,7 +144,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Agree
-      - 'False'
+      - 'No'
       required: true
     - id: 19
       name: report_violations
@@ -153,7 +153,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Agree
-      - 'False'
+      - 'No'
       required: true
     - id: 20
       name: understand_consequences
@@ -162,7 +162,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Understand
-      - 'False'
+      - 'No'
       required: true
     - id: 21
       name: questions_policy

@@ -14,7 +14,7 @@ To complete this form, simply answer each question with the response that best r
 	+ Church
 	+ School
 * **Interfaith Interaction** (3): Select one option that reflects your level of interfaith interaction:
-	+ True
+	+ Yes
 	+ False
 	+ Sometimes
 * **The Community is Like a Big Family** (4): Select one option that reflects your level of agreement:
@@ -40,7 +40,7 @@ To complete this form, simply answer each question with the response that best r
 	+ Not Very Trust
 	+ Not At All Trust
 * **I Am in Conflict with Other Community Members** (8): Select one option that reflects your level of conflict:
-	+ True
+	+ Yes
 	+ False
 	+ Sometimes
 * **Communication Among Community Members is Strong** (9): Select one option that reflects your level of agreement:

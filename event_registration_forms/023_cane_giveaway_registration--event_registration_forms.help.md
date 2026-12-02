@@ -25,7 +25,7 @@ The Cane Giveaway Registration form is designed to collect information from indi
 * **Dominant Hand** (`dominant_hand`, select_one, required): Please select the hand you use the cane with.
 * **Reason for Needing a Cane** (`medical_need`, select_one, required): Please select the reason why you need a cane for your mobility assistance.
 * **Medical Need Details** (`medical_need_details`, text, optional): If you have specific medical needs or requirements, please provide additional information in this field.
-* **Is This Physician Recommended?** (`physician_recommendation`, select_one, optional): If you have a doctor's recommendation, please select 'True'.
+* **Is This Physician Recommended?** (`physician_recommendation`, select_one, optional): If you have a doctor's recommendation, please select Yes.
 * **Do You Have Insurance Coverage?** (`insurance_coverage`, select_one, optional): Please select your insurance status.
 * **Financial Need Level** (`financial_need`, select_one, required): Please select your financial need level for our consideration.
 * **How Did You Hear About This Giveaway?** (`referral_source`, select_one, required): Please select how you heard about this cane giveaway.

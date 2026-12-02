@@ -35,7 +35,7 @@ To complete this form, please follow these steps:
 * **Project Timeline** (`timeline`, `select_one`, optional): Select a suitable project timeline that aligns with your implementation schedule.
 	+ Options: Immediate - 1-2 weeks, Short-term - 1-3 months, Medium-term - 3-6 months, Long-term - 6+ months
 * **Decision Authority** (`decision_authority`, `select_one`, optional): Confirm if you are the decision-maker or if you share decision-making authority.
-	+ Options: True, False, Share decision-making
+	+ Options: Yes, No, Share decision-making
 * **How Did You Hear About Us?** (`how_heard`, `select_multiple`, optional): Choose how you heard about our company.
 	+ Options: Search engine, Social media, Referral, Advertisement, Other
 * **Additional Information** (`additional_info`, `text`, optional): Provide any additional information you would like to share about yourself or your company.

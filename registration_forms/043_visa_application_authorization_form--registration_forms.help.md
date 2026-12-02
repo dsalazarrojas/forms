@@ -35,6 +35,6 @@ This form is used to collect information from individuals seeking visa authoriza
 * **Document Country** (text, optional): Enter the country that issued your travel document.
 * **Document Type** (text, optional): Enter the type of your travel document.
 * **Travel Date** (date, optional): Enter the date of your planned travel.
-* **Visa Authorization** (select_multiple, optional): Select 'True' if your visa has been authorized, and 'False' if it hasn't.
+* **Visa Authorization** (select_multiple, optional): Select Yes if your visa has been authorized, and No if it hasn't.
 * **Visa Status** (select_one, optional): Select the current status of your visa (Pending, Approved, Denied).
 * **Submit** (note, optional): This is a confirmation step to submit the form.

@@ -25,12 +25,12 @@ The Baby Dedication Form is a document designed to capture essential information
 * **Desired Dedication Date (13)** (date, *, format: YYYY-MM-DD): Select the date you desire for the dedication ceremony.
 * **Your Commitment Statement (15)** (text, *, How will you raise your child in faith?): Write a brief statement expressing your commitment to raising your child in faith.
 * **Important Spiritual Values to Teach (16)** (text, *, What do you want to instill?): Describe the spiritual values you want to pass on to your child.
-* **Godparents or Sponsors Chosen? (17)** (select_one, not *, options: True, False, Unsure): Indicate whether you have chosen godparents or sponsors for your child.
+* **Godparents or Sponsors Chosen? (17)** (select_one, not *, options: Yes, No, Unsure): Indicate whether you have chosen godparents or sponsors for your child.
 * **Godparent or Sponsor 1 Name (18)** (text, not *, Full name): Enter the name of your first chosen godparent or sponsor (if applicable).
 * **Godparent or Sponsor 2 Name (19)** (text, not *, Full name): Enter the name of your second chosen godparent or sponsor (if applicable).
 * **Type of Dedication Ceremony (21)** (select_one, not *, options: Full dedication service, Special blessing, Infant baptism, Other): Choose the type of dedication ceremony you prefer.
 * **Expected Number of Attendees (22)** (number, not *, format: 1-100): Estimate the number of people you expect to attend the ceremony.
-* **Reception Planned? (23)** (select_one, not *, options: True, False, Unsure): Indicate whether you plan to hold a reception after the dedication ceremony.
+* **Reception Planned? (23)** (select_one, not *, options: Yes, No, Unsure): Indicate whether you plan to hold a reception after the dedication ceremony.
 * **Special Requests or Considerations (24)** (text, not *, Music, readings, traditions, etc.): Specify any special requests or considerations for the ceremony (e.g., music, readings, or traditions).
 * **I understand and agree to participate in this dedication (25)** (select_one, *, options: Yes, I agree, No, I do not agree): Confirm that you understand and agree to participate in the dedication ceremony.
 

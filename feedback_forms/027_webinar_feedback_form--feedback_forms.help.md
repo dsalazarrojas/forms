@@ -34,5 +34,5 @@ To complete this form, follow these steps:
 * **Attendee Job Title (text, optional)**: Your job title or role.
 * **Attendee Team (text, optional)**: Your team or organization.
 * **Attendee Job Function (text, optional)**: Your job function or area of expertise.
-* **Follow Up (select one, optional)**: Whether you would like to be contacted for follow-up opportunities. Choose from the options: 'True', 'False'.
+* **Follow Up (select one, optional)**: Whether you would like to be contacted for follow-up opportunities. Choose from the options: Yes, No.
 * **Follow Up Comments (text, optional)**: Any comments you have regarding follow-up opportunities.

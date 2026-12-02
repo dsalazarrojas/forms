@@ -28,10 +28,10 @@ To complete this form, follow these steps:
 * **Project Duration** (`number`, optional): Length of the project. This field is not required, but it can provide useful information for planning and scheduling purposes.
 
 ### Recording Consent 
-* **Recording Consent** (`select_one`, optional): Check if you are willing to be recorded during the interview. Options are 'True' and 'False'. This field is not required, but it is essential to ensure that participants understand if they will be recorded.
+* **Recording Consent** (`select_one`, optional): Check if you are willing to be recorded during the interview. Options are Yes and No. This field is not required, but it is essential to ensure that participants understand if they will be recorded.
 
 ### Sharing Consent 
-* **Sharing Consent** (`select_one`, optional): Check if you are willing to have your recorded data shared. Options are 'True' and 'False'. This field is not required, but it is essential to ensure that participants understand how their data will be used.
+* **Sharing Consent** (`select_one`, optional): Check if you are willing to have your recorded data shared. Options are Yes and No. This field is not required, but it is essential to ensure that participants understand how their data will be used.
 
 ### Project Name 
 * **Project Name** (`text`, optional): Title of the project. This field is not required, but it is helpful to specify the project title.

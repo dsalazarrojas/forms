@@ -15,8 +15,8 @@ The "employee-training-completion-validation-form" is a form used to collect inf
 * **Training Completion Date** (`training_completion_date`, `date`, **required**): Enter the date you completed the training course.
 * **Training Completion Status** (`training_completion_status`, `select_one`, **required**): Choose from the options "Completed" or "Not Completed" to indicate your training completion status.
 * **Notes** (`notes`, `note`, **optional**): Provide any additional notes or comments about your training completion status.
-* **Email Verified** (`email_verified`, `select_multiple`, **optional**): Choose whether or not your email has been verified. ("True" or "False")
-* **Training Completion Certification Verified** (`training_completion_certification_verified`, `select_one`, **optional**): Choose whether or not your training completion certification has been verified. ("True" or "False")
+* **Email Verified** (`email_verified`, `select_multiple`, **optional**): Choose whether or not your email has been verified. (Yes or No)
+* **Training Completion Certification Verified** (`training_completion_certification_verified`, `select_one`, **optional**): Choose whether or not your training completion certification has been verified. (Yes or No)
 
 ## Tips
 * Please ensure to fill out all required fields.

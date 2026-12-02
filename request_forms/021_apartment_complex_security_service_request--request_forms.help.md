@@ -32,19 +32,19 @@ This form is designed for residents to report security incidents or concerns to 
 * **Date incident occurred** (`incident_date`, date, required): Enter the date the incident occurred (if it's not today, select the specific date).
 * **Time incident occurred** (`incident_time`, time, optional): Enter the time the incident occurred (if known).
 * **Were there any witnesses?** (`witnesses_present`, select_one, required): Select if there were any witnesses.
-  - 'True'
+  - Yes
   - 'False'
   - Unsure
 * **Witness names and contact information** (`witness_details`, text, optional): If there were witnesses, enter their names and contact information.
 * **Description of suspect if applicable** (`suspect_description`, text, optional): Provide a physical description, vehicle details, etc. if applicable.
 * **Any property damage?** (`property_damage`, select_one, required): Select if there was any property damage.
-  - 'True'
+  - Yes
   - 'False'
   - Unsure
 * **Description of damage** (`damage_description`, text, optional): Describe the property damage.
 * **Has a police report been filed?** (`police_report_filed`, select_one, required): Select if a police report has been filed.
   - Yes, report number included
-  - 'False'
+  - No
   - Not applicable
 * **Police report number if applicable** (`police_report_number`, text, optional): Enter the police report number.
 * **Urgency level** (`urgency_level`, select_one, required): Select the urgency level.

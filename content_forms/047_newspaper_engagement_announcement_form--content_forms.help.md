@@ -15,7 +15,7 @@ The Newspaper Engagement Announcement Form is a template designed to facilitate 
 * **Newspaper Engagement Announcement Form** (`newspaper_engagement_announcement_form`, text, optional): This field is where you can briefly describe the purpose and content of the announcement.
 * **Category** (`category`, select_one, optional): Choose the category for the announcement, e.g., sports, news, or opinion.
 * **Description** (`description`, text, optional): Enter a brief description of the announcement.
-* **Save time** (`save_time`, select_multiple, optional): Select 'True' if saving time is a priority for this announcement.
+* **Save time** (`save_time`, select_multiple, optional): Select Yes if saving time is a priority for this announcement.
 * **Make Announcement Special** (`make_announcement_special`, select_multiple, optional): Choose whether to make each announcement special.
 * **Date** (`date`, date, optional): Enter the date of the announcement.
 * **Time** (`time`, time, optional): Enter the time of the announcement.

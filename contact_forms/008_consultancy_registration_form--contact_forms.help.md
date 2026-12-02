@@ -65,6 +65,6 @@ The Consultancy Registration Form is designed to collect information from client
 - **Referral Source** (`referral_source`, text, ): If you were referred by someone, please enter their name or contact information.
 - **Additional Comments** (`additional_comments`, text, ): If you have any other information you would like to share with us, please enter it here.
 - **Subscribe to Newsletter** (`newsletter_signup`, select_one, ): Select if you would like to receive updates and insights from us. Options include:
-	+ True
+	+ Yes
 	+ False
 - **Registration Date** (`registration_date`, date, *): This field is automatically populated with the current date and time.

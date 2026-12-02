@@ -32,7 +32,7 @@ This form is used to request access to accounting tools by employees. To ensure 
 	+ Admin
 * **Business justification** (text, required): Provide a brief explanation of why access is required.
 * **Manager approval required** (select_one, required): Select "True" if your manager has not approved your request or "False" if your manager has already approved your request.
-* **Manager name** (text, optional): Enter the name of your manager if you selected "True" for "Manager approval required".
+* **Manager name** (text, optional): Enter the name of your manager if you selected Yes for "Manager approval required".
 * **Requested start date** (date, optional): Enter the date when you would like access to begin.
 * **Systems to integrate** (text, optional): Enter the names of any systems that need to be integrated with the tool.
 * **Training completed** (select_one, required): Check the box indicating if you have completed required training for the tool.

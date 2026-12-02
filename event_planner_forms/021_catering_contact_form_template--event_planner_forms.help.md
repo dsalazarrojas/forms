@@ -36,7 +36,7 @@ To complete this form, follow the steps below:
 * **Preferred Contact Method** (select_one, required): Choose how you would like to be contacted.
 * **Best Time to Contact** (select_one, optional): Specify the best time for the caterer to contact you.
 * **How Did You Hear About Us** (select_one, optional): Select the source of your referral.
-* **Subscribe to Newsletter** (select_one, optional): Select True to subscribe to the caterer's newsletter.
+* **Subscribe to Newsletter** (select_one, optional): Select Yes to subscribe to the caterer's newsletter.
 * **Additional Comments** (text, optional): Provide any additional comments or information.
 
 Note: The required fields are marked with an asterisk (*) in the field explanation.

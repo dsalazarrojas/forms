@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 * **Client Information** (`client_info`, text, required: false): Enter your personal details such as name, address, and contact information in this field.
-* **Consent** (`consent`, select_multiple, required: false): Select one or more options to indicate your consent for counseling services. Possible options are: True, False.
+* **Consent** (`consent`, select_multiple, required: false): Select one or more options to indicate your consent for counseling services. Possible options are: Yes, No.
 * **Risks Involved** (`risks`, text, required: false): If you have any risks or concerns regarding the counseling services, enter them in this field.
 * **Limitations** (`limitations`, text, required: false): Specify any limitations you have in mind for the counseling services.
 * **Services** (`services`, select_multiple, required: false): Select one or more services you would like to receive from our counseling services. Possible options are: Individual Counseling, Group Counseling, Other.

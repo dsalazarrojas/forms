@@ -38,7 +38,7 @@ This survey aims to gather information from new users about their experience wit
 	+ No, not yet
 * **What is your primary goal for using this app?** (primary_goal, text, true): Share with us your primary goal for using our app.
 * **Did you invite anyone else to join during signup?** (referral_intent, select_one, false): Select the option that best describes your intention to invite others to join our app.
-	+ True
+	+ Yes
 	+ False
 	+ Plan to later
 * **What could we do to improve the first 5 minutes of your experience?** (onboarding_improvement, text, false): Share with us your suggestions on how we can improve the onboarding process.

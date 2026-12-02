@@ -22,7 +22,7 @@ To complete this form, follow these steps:
 * **treatment_outcome** (`treatment_outcome`, `time`, optional): A date field to record the treatment's outcome. You can enter any date in the format of YYYY-MM-DD.
 * **patient_satisfaction** (`patient_satisfaction`, `select_one`, optional): Select one of the available options: "Very Satisfied", "Somewhat Satisfied", or "Not Satisfied".
 * **medical_history** (`medical_history`, `text`, optional): A text field to document the patient's medical history.
-* **follow_up** (`follow_up`, `select_one`, optional): Select whether the patient needs a follow-up visit: "True" or "False".
+* **follow_up** (`follow_up`, `select_one`, optional): Select whether the patient needs a follow-up visit: Yes or No.
 * **medication_side_effects** (`medication_side_effects`, `select_multiple`, optional): Select multiple options from the list to report any medication side effects: "Nausea", "Dizziness", "Itching".
 * **follow_up_date** (`follow_up_date`, `date`, optional): A date field to record the follow-up visit date. You can enter any date in the format of YYYY-MM-DD.
 

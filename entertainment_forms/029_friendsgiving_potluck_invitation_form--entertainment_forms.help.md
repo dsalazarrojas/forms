@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 * **Email** (`<email>`, `email`, required/optional): Enter the email address you'd like the host to contact you with updates or to send you the potluck's details.
 
 ### Attending (`<attending>`, `select_one`, required/optional): 
-* **Attending** (`<attending>`, `select_one`, required/optional): Let the host know if you'll be attending the Friendsgiving potluck event by selecting either "True" or "False".
+* **Attending** (`<attending>`, `select_one`, required/optional): Let the host know if you'll be attending the Friendsgiving potluck event by selecting either Yes or No.
 
 ### RSVP By (`<rsvp_by>`, `date`, required/optional): 
 * **RSVP By** (`<rsvp_by>`, `date`, required/optional): If you're planning to attend, select the date you expect to RSVP to the host. This helps them plan accordingly.

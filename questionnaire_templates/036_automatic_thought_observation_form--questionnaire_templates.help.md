@@ -104,7 +104,7 @@ This form is designed to help users track and reflect on their automatic thought
 * **Action Plan** (`26`, `text`, required: false): Describe any action plan for future situations.
 * **Therapist Notes** (`27`, `text`, required: false): For therapist use only.
 * **Follow-Up Needed** (`28`, `select_one`, required: false): Indicate if follow-up is required:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Session Number** (`29`, `number`, required: false): If part of therapy, enter the session number.

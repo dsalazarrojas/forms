@@ -19,13 +19,13 @@ This form is used for tracking various aspects of workplace housekeeping, ensuri
 * **Hand Hygiene** (`hand_hygiene`, text, optional): Describe the hand hygiene practices used in the workplace (e.g., handwashing, hand sanitizer).
 * **First Aid Kit** (`first_aid_kit`, text, optional): Describe the first aid kit contents and location in the workplace.
 * **Chemical Storages** (`chemical_storages`, text, optional): Describe the storage and management of chemicals in the workplace.
-* **Pest Control** (`pest_control`, select_one, optional): Select from the options provided to indicate if pest control is performed (Pest Control, True, False).
-* **Employee Access** (`employee_access`, select_multiple, optional): Select from the options provided to indicate which employees have access to areas with chemicals (False, True, Some).
+* **Pest Control** (`pest_control`, select_one, optional): Select from the options provided to indicate if pest control is performed (Pest Control, Yes, No).
+* **Employee Access** (`employee_access`, select_multiple, optional): Select from the options provided to indicate which employees have access to areas with chemicals (No, Yes, Some).
 * **Equipment Maintenance** (`equipment_maintenance`, date, optional): Enter the date of last equipment maintenance performed.
 * **Record Keeper** (`record_keeper`, time, optional): Enter the time of last record keeping update.
-* **Chemical Storage** (`chemical_storage`, select_multiple, optional): Select from the options provided to indicate if chemical storage is performed (False, True, Some).
-* **Employee Training** (`employee_training`, select_multiple, optional): Select from the options provided to indicate if employee training is performed (False, True, Some).
-* **Fire Safety Plan** (`fire_safety_plan`, select_one, optional): Select from the options provided to indicate if a fire safety plan is in place (Fire Safety, False, Other).
+* **Chemical Storage** (`chemical_storage`, select_multiple, optional): Select from the options provided to indicate if chemical storage is performed (No, Yes, Some).
+* **Employee Training** (`employee_training`, select_multiple, optional): Select from the options provided to indicate if employee training is performed (No, Yes, Some).
+* **Fire Safety Plan** (`fire_safety_plan`, select_one, optional): Select from the options provided to indicate if a fire safety plan is in place (Fire Safety, No, Other).
 * **Emergency Contact** (`emergency_contact`, text, optional): Describe the emergency contact details for the workplace (e.g., name, phone number, location).
 * **Emergency Contact Name** (`emergency_contact_name`, text, optional): Enter the name of the emergency contact.
 * **Emergency Contact Number** (`emergency_contact_number`, text, optional): Enter the contact number of the emergency contact.

@@ -30,7 +30,7 @@ To complete this form, follow these steps:
 	* Poor
 	* Unknown
 10. Select the condition of the second set of equipment using the provided options:
-	* True
+	* Yes
 	* False
 11. Add any additional notes about the second set of equipment condition.
 12. Sign the form with your name again.

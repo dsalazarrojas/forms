@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 * **Guardian Email** (`guardian_email`, email, required/optional): Enter your guardian's email address. Please use a valid email address.
 * **Guardian Phone** (`guardian_phone`, text, required/optional): Enter your guardian's phone number. Please use the international format with a "+" symbol, for example, "+1-123-456-7890".
 * **Preferred Game Session** (`session`, select_multiple, required/optional): Select one or multiple game sessions from the list. Please choose the sessions you are interested in.
-* **Consent** (`consent`, select_one, required/optional): Agree to the terms of the consent form by selecting "True". 
+* **Consent** (`consent`, select_one, required/optional): Agree to the terms of the consent form by selecting Yes. 
 
 ## Tips
 * Please ensure that you have filled in all the required fields before submitting the form.

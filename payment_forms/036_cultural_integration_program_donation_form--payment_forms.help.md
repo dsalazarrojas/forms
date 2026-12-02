@@ -23,14 +23,14 @@ To complete this form, follow the steps below:
 * **Payment Method** (`payment_method`, `select_multiple`, required/optional): Select your preferred payment method from the options provided.
 * **Donation Amount** (`amount`, `number`, required/optional): Enter the amount you wish to donate in this field.
 * **Notes** (`notes`, `note`, required/optional): Enter any additional notes about your donation in this field.
-* **Confirm Donation** (`confirm_donation`, `select_one`, required/optional): Confirm your donation details by selecting 'True'.
-* **Confirm Cancellation** (`confirm_cancellation`, `select_one`, required/optional): Confirm your cancellation details by selecting 'True'.
-* **Confirm Receipt** (`confirm_receipt`, `select_one`, required/optional): Confirm your receipt details by selecting 'True'.
-* **Confirm Terms** (`confirm_terms`, `select_one`, required/optional): Confirm your agreement to terms by selecting 'True'.
+* **Confirm Donation** (`confirm_donation`, `select_one`, required/optional): Confirm your donation details by selecting Yes.
+* **Confirm Cancellation** (`confirm_cancellation`, `select_one`, required/optional): Confirm your cancellation details by selecting Yes.
+* **Confirm Receipt** (`confirm_receipt`, `select_one`, required/optional): Confirm your receipt details by selecting Yes.
+* **Confirm Terms** (`confirm_terms`, `select_one`, required/optional): Confirm your agreement to terms by selecting Yes.
 * **Confirm Donation Date** (`confirm_donation_date`, `date`, required/optional): Confirm the date of your donation.
 * **Confirm Donation Time** (`confirm_donation_time`, `time`, required/optional): Confirm the time of your donation.
-* **Confirm Payment Method** (`confirm_payment_method`, `select_one`, required/optional): Confirm your payment method by selecting 'True'.
-* **Confirm Bank Transfer** (`confirm_bank_transfer`, `select_one`, required/optional): Confirm your bank transfer details by selecting 'True'.
+* **Confirm Payment Method** (`confirm_payment_method`, `select_one`, required/optional): Confirm your payment method by selecting Yes.
+* **Confirm Bank Transfer** (`confirm_bank_transfer`, `select_one`, required/optional): Confirm your bank transfer details by selecting Yes.
 * **Confirm Cancellation Date** (`confirm_cancellation_date`, `date`, required/optional): Confirm the date of your cancellation.
 * **Confirm Cancellation Time** (`confirm_cancellation_time`, `time`, required/optional): Confirm the time of your cancellation.
 * **Confirm Receipt Date** (`confirm_receipt_date`, `date`, required/optional): Confirm the date of your receipt.

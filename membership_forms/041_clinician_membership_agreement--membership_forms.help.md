@@ -64,15 +64,15 @@ This form is designed to gather information from clinicians who want to apply fo
 	* Telemedicine
 24. **Professional References** (`references`, text, required): Enter the names and contact information of your professional references.
 25. **Any Disciplinary History** (`disciplinary_history`, select_one, required): Select whether you have a disciplinary history.
-	* True
+	* Yes
 	* False
 26. **Disciplinary History Details** (`disciplinary_details`, text, optional): Enter any additional information about your disciplinary history, if applicable.
 27. **Any Criminal History** (`criminal_history`, select_one, required): Select whether you have a criminal history.
-	* True
+	* Yes
 	* False
 28. **Criminal History Details** (`criminal_details`, text, optional): Enter any additional information about your criminal history, if applicable.
 29. **Are You Able to Perform Essential Functions** (`health_status`, select_one, required): Select whether you are able to perform essential functions.
-	* True
+	* Yes
 	* False
 30. **I Accept Membership Terms and Conditions** (`terms_accepted`, select_one, required): Select whether you accept the membership terms and conditions.
 	* Yes I Accept

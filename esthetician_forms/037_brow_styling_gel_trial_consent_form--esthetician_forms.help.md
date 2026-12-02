@@ -24,5 +24,5 @@ To complete this form, follow these steps:
 * **Trial consent** (`trial_consent`, select_one, required): Confirm willingness to participate in the trial by selecting "I consent".
 * **Expected side effects** (`expected_side_effects`, note, optional): If applicable, note any potential reactions or side effects of the Brow Styling Gel.
 * **Post trial follow up** (`post_trial_follow_up`, text, optional): Provide availability for post-trial follow up assessments.
-* **Photo permission** (`photo_permission`, select_one, optional): Confirm permission for the trial to take photographs by selecting "True" or "False".
+* **Photo permission** (`photo_permission`, select_one, optional): Confirm permission for the trial to take photographs by selecting Yes or No.
 * **Clinician signature email** (`clinician_signature_email`, email, required): Enter the email of the clinician performing the trial.

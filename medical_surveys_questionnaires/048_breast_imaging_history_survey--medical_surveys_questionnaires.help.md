@@ -55,11 +55,11 @@ This form is designed to gather essential information about a patient's breast i
 *   **Family History of Breast Cancer**: Select your family history of breast cancer:
     +   Yes, First-Degree Relative
     +   Yes, Second-Degree Relative
-    +   False
+    +   No
     +   Unknown
 *   **Family History Details**: Please provide details about your family history.
 *   **Personal History of Breast Cancer**: Select if you have had breast cancer:
-    +   True
+    +   Yes
     +   False
 *   **Breast Surgery History**: Select your breast surgery history:
     +   Yes, Augmentation

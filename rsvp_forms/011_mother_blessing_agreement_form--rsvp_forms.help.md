@@ -11,7 +11,7 @@ To complete this form, please follow these steps:
 
 ## Field-by-Field Explanation
 ### Participant Consent
-* **Participant Consent** (`participant_consent`, text, optional): This field is for the participant to provide their consent for the event. Please type 'True' if they give their consent.
+* **Participant Consent** (`participant_consent`, text, optional): This field is for the participant to provide their consent for the event. Please type Yes if they give their consent.
 * **Participant Name** (`participant_name`, text, optional): This field is for the participant's name. Please enter their full name as it appears on their official documents.
 * **Address** (`participant_address`, text, optional): This field is for the participant's address. Please enter their full address as it appears on their official documents.
 * **Date** (`event_date`, date, optional): This field is for the event date. Please select the date of the event as it will occur.
@@ -23,7 +23,7 @@ To complete this form, please follow these steps:
 * **Event Details** (`event_details`, text, optional): This field is for any additional event details or notes. Please enter any relevant information about the event.
 * **Participant Consent Date** (`participant_consent_date`, date, optional): This field is for the date of the participant's consent. Please select the date of their consent.
 * **Participant Consent Time** (`participant_consent_time`, time, optional): This field is for the time of the participant's consent. Please select the time of their consent.
-* **Signature** (`participant_signature`, select_one, optional): This field is for the participant to confirm their agreement to participate. Please select 'True' if they agree.
+* **Signature** (`participant_signature`, select_one, optional): This field is for the participant to confirm their agreement to participate. Please select Yes if they agree.
 * **Signature Date** (`participant_signature_date`, date, optional): This field is for the date of the participant's signature.
 * **Signature Time** (`participant_signature_time`, time, optional): This field is for the time of the participant's signature.
 * **Participant Agreement** (`participant_agreement`, text, optional): This field is for the participant to provide any additional agreement or comments. Please enter any relevant information about their participation.

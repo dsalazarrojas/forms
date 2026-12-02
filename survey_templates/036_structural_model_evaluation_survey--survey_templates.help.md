@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 ### 3. Structural Systems
 * **3. Structural Systems**: Select all the structural systems that the model includes. This field is not required, but it helps the evaluator understand the model's scope.
 * Options:
-	+ True
+	+ Yes
 	+ False
 
 ### 4. Model Rating

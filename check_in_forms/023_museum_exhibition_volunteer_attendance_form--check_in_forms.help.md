@@ -25,7 +25,7 @@ To complete this form, follow these steps:
 * **Volunteer Email** (`volunteer_email`, email, optional): Provide your email address.
 * **Volunteer Phone** (`volunteer_phone`, text, optional): Add your phone number.
 * **Shift** (`assigned_shift`, select_one, optional): Choose the shift you will be assigned to from 08:00-12:00, 12:00-16:00, or 16:00-20:00.
-* **Confirmed** (`confirmed`, select_multiple, optional): Check "True" if you are confirmed for the shift, and "False" if you are not.
+* **Confirmed** (`confirmed`, select_multiple, optional): Check Yes if you are confirmed for the shift, and No if you are not.
 * **Comments** (`comments`, text, optional): Add any comments or information about your shift.
 * **Form Submitted By** (`form_submitted_by`, text, optional): If you're submitting on behalf of someone else, enter their name.
 * **Form Submitted At** (`form_submitted_at`, date, optional): Leave this field as is, it is automatically populated.

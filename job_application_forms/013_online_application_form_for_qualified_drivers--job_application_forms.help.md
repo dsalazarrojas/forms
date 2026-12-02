@@ -34,7 +34,7 @@ This form is for qualified drivers who want to apply for various positions relat
         +   Retired
 *   **Driving License**:
     *   **Driving License** (`driver_license`): Please select the status of your driving license. Options include:
-        +   True
+        +   Yes
         +   False
 
 ## Tips

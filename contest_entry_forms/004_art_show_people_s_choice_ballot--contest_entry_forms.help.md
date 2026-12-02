@@ -19,7 +19,7 @@ To complete this form, follow these steps:
 * **Select Your Favorite Artwork** (`artwork_choice`, select_one, required): Choose one of the artworks listed from the options.
 * **Why did you choose this piece** (`reason_for_vote`, text, optional): Share your reasons for choosing your favorite artwork. This helps us understand your thoughts and preferences.
 * **How did you hear about this show** (`discovery_source`, select_one, optional): Choose how you heard about the art show from the options.
-* **Sign me up for the art gallery newsletter** (`newsletter_opt_in`, select_one, optional): Select "True" to sign up for our art gallery newsletter and stay updated on upcoming events.
+* **Sign me up for the art gallery newsletter** (`newsletter_opt_in`, select_one, optional): Select Yes to sign up for our art gallery newsletter and stay updated on upcoming events.
 
 ## Tips
 

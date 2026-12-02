@@ -34,7 +34,7 @@ To complete this form, follow these steps:
 * **Do You Have Diarrhea?** (Required): Choose 'True' if you have diarrhea.
 * **Have You Been in Close Contact with a Confirmed COVID-19 Case Within the Past 14 Days?** (Required): Choose 'True' if you have been in close contact with a confirmed COVID-19 case within the past 14 days.
 * **Have You Traveled Outside the Country Recently Within the Past 14 Days?** (Required): Choose 'True' if you have recently traveled outside the country within the past 14 days.
-* **Travel Locations** (Optional): If you answered 'True' to the previous question, list the travel locations.
+* **Travel Locations** (Optional): If you answered Yes to the previous question, list the travel locations.
 * **Have You Tested Positive for COVID-19 Within the Past 14 Days?** (Required): Choose 'True' if you have tested positive for COVID-19 within the past 14 days.
 * **Are You Awaiting COVID-19 Test Results?** (Required): Choose 'True' if you are waiting for COVID-19 test results.
 * **COVID-19 Vaccination Status** (Optional): Choose your vaccination status: Fully Vaccinated, Partially Vaccinated, Not Vaccinated, or Prefer Not to Say.

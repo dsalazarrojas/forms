@@ -71,6 +71,6 @@ This survey aims to gather information about your experiences and opinions on va
 * **Any improvements for our packaging?** (`packaging_improvement_feedback`, text, optional): This field is for any suggestions or feedback on our packaging.
 * **Additional Comments** (`additional_comments_candle`, text, optional): This field is for any additional comments or feedback you would like to share.
 * **I consent to having my feedback used for testimonials** (`testimonial_consent_candle`, select_one, required): This field asks you to confirm if you consent to having your feedback used for testimonials.
-	+ True
+	+ Yes
 	+ False
 * **Date of Survey** (`survey_completion_date`, date, required): This field is automatically generated and indicates the date you completed the survey.

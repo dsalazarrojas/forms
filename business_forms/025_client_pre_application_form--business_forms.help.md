@@ -20,7 +20,7 @@ The Client Pre Application Form is a mandatory form for clients who wish to appl
 * **Application Details** (`section_application`, note, optional): This section is for any additional application details that you would like to provide.
 * **Primary Purpose of this Application** (`application_purpose`, text, required): Please enter the primary reason for your application.
 * **Desired Service or Product** (`desired_service`, select_one, required): Please select the desired service or product from the provided options.
-* **Have you applied with our corporation before?** (`previous_application`, select_one, optional): If you have applied with us before, please select 'True'.
+* **Have you applied with our corporation before?** (`previous_application`, select_one, optional): If you have applied with us before, please select Yes.
 * **Contact Information** (`section_verification`, note, optional): This section is for any contact information that you would like to provide.
 * **Business Website URL** (`business_website`, text, optional): Please enter your business's website URL if applicable.
 * **Primary Contact Email** (`contact_email`, email, required): Please enter the primary contact email for your business.

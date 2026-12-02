@@ -49,7 +49,7 @@ The Barre Class Registration Form is designed to collect information from indivi
 	+ Certified instructor
 * **Medical Conditions or Injuries** (`medical_conditions`, text, optional): If you have any medical conditions or injuries, please let us know.
 * **Are You Currently Pregnant** (`pregnancy_status`, select_one, required): Indicate if you are currently pregnant:
-	+ True
+	+ Yes
 	+ False
 	+ Prefer not to say
 * **Membership Type** (`membership_type`, select_one, required): Choose your membership option:

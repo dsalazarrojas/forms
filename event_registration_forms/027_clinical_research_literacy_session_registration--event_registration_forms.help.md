@@ -92,7 +92,7 @@ To complete this form, follow these steps:
 	+ Yes CCRCA
 	+ Yes ACRP
 	+ Yes Other
-	+ False
+	+ No
 	+ Not Sure
 * **Dietary Requirements** (`19`, `select_one`, optional): If attending in-person, choose your dietary needs:
 	+ None
@@ -112,7 +112,7 @@ To complete this form, follow these steps:
 	+ Professional Organization
 	+ Other
 * **CEU or CME Credits Needed** (`22`, `select_one`, required): Choose if you need credits:
-	+ True
+	+ Yes
 	+ False
 * **Professional License Number** (`23`, `text`, optional): If you need CEU or CME credits, enter your professional license number.
 * **License State or Country** (`24`, `text`, optional): If you need CEU or CME credits, enter your license state or country.

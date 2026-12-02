@@ -30,8 +30,8 @@ inputSchema:
       hint: e.g. 6ft markers, plexiglass shields
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Partially
       - N/A
       required: true
@@ -41,8 +41,8 @@ inputSchema:
       hint: e.g. Handwash stations, sanitizer dispensers
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Inadequate
       required: true
     - id: 6
@@ -51,8 +51,8 @@ inputSchema:
       hint: e.g. Masks, gloves, face shields
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Low Stock
       required: true
     - id: 7
@@ -61,8 +61,8 @@ inputSchema:
       hint: e.g. MERV-13 filters, windows open
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Ongoing
       required: true
     - id: 8
@@ -71,8 +71,8 @@ inputSchema:
       hint: e.g. Entry requirements, capacity limits
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Needs improvement
       required: true
     - id: 9
@@ -81,8 +81,8 @@ inputSchema:
       hint: e.g. High-touch surfaces sanitized hourly
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Irregular
       required: true
     - id: 10
@@ -116,6 +116,6 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - I certify
       required: true

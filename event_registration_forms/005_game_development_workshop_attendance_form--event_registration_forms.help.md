@@ -29,5 +29,5 @@ To complete this form, follow these steps:
 * **Company** (`company`, text, required: false): Enter your company name (if applicable).
 * **Notes** (`notes`, note, required: false): Enter any additional notes or comments you have about the workshop.
 * **Confirm Submission** (`submit_confirmation`, select_one, required: false): Confirm that the information entered is correct and you're ready for submission:
-	+ 'True'
+	+ Yes
 	+ 'False'

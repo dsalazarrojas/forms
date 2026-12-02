@@ -131,7 +131,7 @@ inputSchema:
       - Yes, mornings only
       - Yes, afternoons only
       - Yes, evenings only
-      - 'False'
+      - 'No'
       required: true
     - id: 16
       name: available_weekends
@@ -143,7 +143,7 @@ inputSchema:
       - Yes, mornings only
       - Yes, afternoons only
       - Yes, evenings only
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: health_info_header
@@ -158,8 +158,8 @@ inputSchema:
       hint: Any relevant health issues
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Prefer Not to Say
       required: false
     - id: 19
@@ -185,8 +185,8 @@ inputSchema:
       hint: Any previous COVID-19 infection
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: false
     - id: 22
@@ -195,8 +195,8 @@ inputSchema:
       hint: Elderly or immunocompromised family members
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 23
       name: consent_header

@@ -30,10 +30,10 @@ To complete this form, follow these steps:
 *   **Amount Already Paid** (id: 18, `number`, required): Total payments received.
 *   **Lien Amount Claimed** (id: 19, `number`, required): Total amount being liened.
 *   **Amount Breakdown** (id: 20, `text`, required): Itemize labor, materials, other costs.
-*   **Interest Claimed** (id: 21, `select_one`, optional): Is interest included in lien. Options: True, False.
+*   **Interest Claimed** (id: 21, `select_one`, optional): Is interest included in lien. Options: Yes, No.
 *   **Previous Notices Sent** (id: 22, `text`, optional): List any preliminary notices filed.
 *   **Supporting Documents** (id: 23, `text`, optional): List attached documentation.
-*   **Verification Statement** (id: 24, `select_one`, required): Statement that information is true. Options: I Verify This Information Is True and Correct, Other.
+*   **Verification Statement** (id: 24, `select_one`, required): Statement that information is true. Options: I Verify This Information Is Yes and Correct, Other.
 *   **Claimant Signature** (id: 25, `text`, required): Type full name as signature.
 *   **Signature Date** (id: 26, `date`, required): Date signed.
 

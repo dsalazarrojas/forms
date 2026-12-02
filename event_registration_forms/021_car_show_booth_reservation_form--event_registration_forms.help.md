@@ -26,7 +26,7 @@ To complete this form, please follow these steps:
 * **Additional Fees** (`additional_fees`, `number`, optional): Enter any additional fees (power, setup, etc.).
 * **Total Estimated Cost** (`total_cost`, `number`, required): Enter the total estimated cost.
 * **Payment Method** (`payment_method`, `select_one`, required): Choose the payment method (Credit Card, Check, Bank Transfer, Online Payment, Cash on Site).
-* **Insurance Certificate Provided?** (`insurance_certificate`, `select_one`, optional): Choose whether an insurance certificate is provided (True, False, Not Required).
+* **Insurance Certificate Provided?** (`insurance_certificate`, `select_one`, optional): Choose whether an insurance certificate is provided (Yes, No, Not Required).
 * **Additional Requests or Comments** (`additional_requests`, `text`, optional): Enter any additional requests or comments.
 
 ## Tips

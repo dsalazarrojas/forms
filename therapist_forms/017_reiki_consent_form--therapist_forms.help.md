@@ -25,8 +25,8 @@ The Reiki Consent Form is a tool used by therapists to gather information about 
 * **Allergies (Allergies, select_multiple, optional):** Select any allergies you have from the list.
 * **Medical History (Medical History, text, optional):** Provide a detailed description of your medical history, including any chronic conditions, surgeries, and injuries.
 * **Medication (Medication, text, optional):** Mention any medications you are currently taking.
-* **Consent (Consent, select_one, optional):** If you have an emergency contact, select 'True' to indicate that you have one.
-* **Emergency Contact (Emergency Contact, select_multiple, optional):** If you have an emergency contact, select 'True' to indicate that you have one.
+* **Consent (Consent, select_one, optional):** If you have an emergency contact, select Yes to indicate that you have one.
+* **Emergency Contact (Emergency Contact, select_multiple, optional):** If you have an emergency contact, select Yes to indicate that you have one.
 * **Medical History Surgery (Medical History Surgery, text, optional):** If you have any medical history that includes surgeries, describe them in this field.
 * **Medical History Injuries (Medical History Injuries, text, optional):** If you have any medical history that includes injuries, describe them in this field.
 * **Medical History Fatigue (Medical History Fatigue, text, optional):** If you have any medical history that includes fatigue, describe it in this field.

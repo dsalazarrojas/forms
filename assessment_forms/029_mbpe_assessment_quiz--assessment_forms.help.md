@@ -23,5 +23,5 @@ To complete the MBPE Assessment Quiz, follow these steps:
 * **Years of Experience** (Years of Experience, number, required): Enter the number of years you have worked in your field.
 * **Education Level** (Education Level, select_one, optional): Select your highest education level (Bachelors, Masters, PHD, or Other).
 * **Training Area of Interest** (Training Area of Interest, select_multiple, optional): Select areas you are interested in for training (Leadership and Strategy, Operations, Finance, or Marketing).
-* **Assessment Completed** (Assessment Completed, select_one, optional): If you have completed the assessment, select 'True', otherwise select 'False'.
+* **Assessment Completed** (Assessment Completed, select_one, optional): If you have completed the assessment, select Yes, otherwise select No.
 * **Training Area of Interest** (Training Area of Interest, select_multiple, optional): Select all the areas you are interested in for training (Leadership and Strategy, Operations, Finance, or Marketing).

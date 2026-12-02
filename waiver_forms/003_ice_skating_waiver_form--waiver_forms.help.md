@@ -27,13 +27,13 @@ The Ice Skating Waiver Form is used to collect necessary information for ice ska
 	+ True (Adult)
 	+ False (Minor)
 * **Save as PDFs**: Choose whether or not to save the waiver as a PDF. Options are:
-	+ True
+	+ Yes
 	+ False
 * **No Coding**: Choose whether or not this waiver is for no-coding participants. Options are:
-	+ True
+	+ Yes
 	+ False
 * **Response Files**: Choose whether or not to receive response files related to the waiver. Options are:
-	+ True
+	+ Yes
 	+ False
 * **Terms and Conditions (Text)**: Enter your agreement to the terms and conditions of the event.
 * **Waiver (Text)**: Enter your waiver text.

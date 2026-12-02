@@ -26,7 +26,7 @@ The RFQ Form is designed to gather information from customers or potential custo
 * **How Would You Like to be Contacted** (10, select_one, required): Choose how you would like to be contacted (Phone, Email, or Text Message).
 * **Additional Comments** (11, text, optional): Provide any additional comments or information.
 * **Contact Preference** (12, select_one, required): Choose whether you would like to be contacted by True or False.
-* **Follow up** (13, select_one, optional): Choose whether you would like to be followed up on by True, False, or Only if Requested.
+* **Follow up** (13, select_one, optional): Choose whether you would like to be followed up on by Yes, No, or Only if Requested.
 * **Lead Source** (14, select_one, optional): Choose the source of the lead (Online or Offline).
 * **Lead Channel** (15, select_one, optional): Choose the channel of the lead (Website, Social Media, or Referral).
 * **Marketing Channels** (16, select_multiple, optional): Choose the marketing channels used (Google Ads, Social Media, Referral, or Word of Mouth).

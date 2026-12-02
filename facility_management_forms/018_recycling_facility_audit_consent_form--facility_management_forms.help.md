@@ -14,7 +14,7 @@ This form is designed to collect information from the facility management team t
 2. **Preferred Audit Dates** (`preferred_audit_dates`, select_multiple, required/optional): Choose one or more dates from the provided options for when you would like the audit to take place.
 	* Please select a date that works best for you.
 3. **Authorized Representatives** (`authorized_representatives`, select_one, required/optional): Indicate whether you have authorized representatives available for the audit. Select 'Yes' if you have people who can be present during the audit, or 'No' otherwise.
-4. **Formal Consent** (`formal_consent`, select_one, required/optional): Confirm your formal consent for the audit by selecting 'True' or 'False'.
+4. **Formal Consent** (`formal_consent`, select_one, required/optional): Confirm your formal consent for the audit by selecting Yes or No.
 	* Select 'True' to confirm your consent, or 'False' otherwise.
 5. **Facility Name** (`facility_name`, text, required/optional): Enter your facility's name for easy identification.
 6. **Facility Address** (`facility_address`, text, required/optional): Enter your facility's address for easy location.

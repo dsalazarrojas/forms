@@ -30,7 +30,7 @@ To complete this form, follow these steps:
 	+ Didn't learn much
 	+ Didn't learn at all
 * **Were there any technical issues during the course?**: This question asks about any technical difficulties you faced during the course. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 * **Email**: If you wish to be contacted for follow-up questions, enter your email address here.

@@ -33,11 +33,11 @@ This guide will walk you through the fields and steps required to complete the G
 
 * **Awareness of Disposal Methods** (Page 4):
 	+ Indicate if you are aware of the different methods used for gas bottle disposal.
-	+ Options are: True, False.
+	+ Options are: Yes, No.
 
 * **Local Improvement Need** (Page 5):
 	+ Answer if you believe local improvements are needed for gas bottle disposal.
-	+ Options are: True, False.
+	+ Options are: Yes, No.
 
 * **Comments** (Page 6):
 	+ Write any additional comments about gas bottle disposal.
@@ -47,7 +47,7 @@ This guide will walk you through the fields and steps required to complete the G
 
 * **Awareness of Waste Operator** (Page 8):
 	+ Indicate if your waste operator (e.g. trash collector) is aware of local disposal methods.
-	+ Options are: True, False.
+	+ Options are: Yes, No.
 
 * **Comments for Waste Operator Awareness** (Page 9):
 	+ Write any comments about your waste operator's awareness of local disposal methods.

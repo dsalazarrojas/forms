@@ -106,7 +106,7 @@ This form is designed to collect information from consumers about their shopping
 	+ Flexible
 * **Why Do You Want to Participate?** (`participation_interest`, `text`, optional): Enter your motivation for joining the study.
 * **Have You Participated in Studies Before?** (`previous_studies`, `select_one`, optional): Select if you have prior experience participating in studies.
-	+ True
+	+ Yes
 	+ False
 * **Additional Information** (`additional_information`, `text`, optional): Enter any additional information you want to share.
 * **How Did You Hear About This Study?** (`referral_source`, `select_one`, optional): Select the source of information about the study.

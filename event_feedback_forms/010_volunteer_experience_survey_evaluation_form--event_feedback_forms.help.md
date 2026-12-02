@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 *   Skill development
 *   Other (please specify)
 ### Page 8: Would you like to volunteer again?
-* **Would you like to volunteer again?** (select_one): This question is asking about your willingness to volunteer again. Please select one of the options: True, False, or Maybe.
+* **Would you like to volunteer again?** (select_one): This question is asking about your willingness to volunteer again. Please select one of the options: Yes, No, or Maybe.
 ### Page 9: Additional comments
 * **Additional comments** (text): This question is asking for any additional comments or feedback you have about your experience.
 ### Page 10: Volunteer supervisor's feedback
@@ -53,7 +53,7 @@ To complete this form, follow these steps:
 *   Negative
 *   Neutral
 ### Page 15: Would you recommend this volunteer opportunity to a friend?
-* **Would you recommend this volunteer opportunity to a friend?** (select_one): This question is asking about your willingness to recommend the volunteer opportunity to a friend. Please select one of the options: True, False.
+* **Would you recommend this volunteer opportunity to a friend?** (select_one): This question is asking about your willingness to recommend the volunteer opportunity to a friend. Please select one of the options: Yes, No.
 ### Page 16: What did you learn or gain from the volunteer experience?
 * **What did you learn or gain from the volunteer experience?** (text): This question is asking about any new skills or knowledge you gained during the volunteer experience.
 ### Page 17: Any other comments or suggestions?

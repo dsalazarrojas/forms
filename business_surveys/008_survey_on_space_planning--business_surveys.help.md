@@ -12,7 +12,7 @@ To complete this form, please follow these steps:
 ## Field-by-Field Explanation
 
 * **Please introduce yourself** (`introduction`, `text`, required): This field is a text input where you can briefly introduce yourself.
-* **How do you use your workspace?** (`space_usage`, `select_one`, required): Please select how you use your workspace from the available options: **True**, **False**, or **Maybe**.
+* **How do you use your workspace?** (`space_usage`, `select_one`, required): Please select how you use your workspace from the available options: **Yes**, **No**, or **Maybe**.
 * **What is your satisfaction level with the current space planning?** (`satisfaction_level`, `select_multiple`, required): Please select all the satisfaction levels that apply to you from the available options:
 	+ **Very Satisfied**
 	+ **Somewhat Satisfied**
@@ -26,9 +26,9 @@ To complete this form, please follow these steps:
 	+ **False**
 * **How many hours do you spend at work in a typical day?** (`time_spent_in_workplace`, `time`, optional): If you feel comfortable sharing, please input the number of hours you spend at work in a typical day.
 * **Do you have any suggestions for improving the space planning?** (`suggestions_for_improvement`, `text`, required): This field is a text input where you can suggest ideas for improving the space planning.
-* **Are you assigned a tool for your task?** (`assigned_tool`, `select_one`, required): Please select whether you have been assigned a tool for your task from the available options: **True** or **False**.
+* **Are you assigned a tool for your task?** (`assigned_tool`, `select_one`, required): Please select whether you have been assigned a tool for your task from the available options: **Yes** or **No**.
 * **What is your form ID?** (`form_id`, `text`, required): This field is a text input where you can input your unique form ID.
-* **Which category do you belong to?** (`category`, `select_one`, required): Please select which category you belong to from the available options: **True** or **False**.
+* **Which category do you belong to?** (`category`, `select_one`, required): Please select which category you belong to from the available options: **Yes** or **No**.
 * **What is the current form version?** (`form_version`, `text`, required): This field is a text input where you can input the current form version.
 
 ## Tips

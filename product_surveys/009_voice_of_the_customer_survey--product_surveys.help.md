@@ -23,7 +23,7 @@ To complete this form, follow these steps:
 * **What could we have improved on?** (`form_page_4`, text, required: false): If you had any issues or suggestions, please let us know what we could have done better.
 * **Do you have any feedback?** (`form_page_5`, text, required: false): Share any comments or suggestions you have about our product or service.
 * **Would you recommend us?** (`form_page_6`, select, required: false): Please answer the question about recommending us:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Undecided
 * **How likely are you to recommend us?** (`form_page_7`, number, required: false): Please rate how likely you are to recommend our product on a scale from 0 to 100.

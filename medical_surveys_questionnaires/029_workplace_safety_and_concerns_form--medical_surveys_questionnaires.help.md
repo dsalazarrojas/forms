@@ -26,19 +26,19 @@ To complete this form, follow the step-by-step instructions below:
 	+ Other (please specify)
 * **What symptoms are you experiencing?** (`5`, `text`, required: false): Provide as much detail as possible about the symptoms you are experiencing.
 * **Have you had any contact with someone who has COVID-19?** (`6`, `select_one`, required: false): Select:
-	+ True
+	+ Yes
 	+ False
 * **Name of contact** (`7`, `text`, required: false): If you answer "true" to the previous question, provide the name of the person you had contact with.
 * **Do you feel safe at work?** (`8`, `select_one`, required: false): Select:
-	+ True
+	+ Yes
 	+ False
 * **Concerns** (`9`, `text`, required: false): If you have any concerns that you would like to share, type them here.
 * **Would you like to report anything else?** (`10`, `select_multiple`, required: false): Check all the things you would like to report:
-	+ True
+	+ Yes
 	+ False
 * **Additional comments** (`11`, `text`, required: false): If you have any additional comments or information that you would like to share, type them here.
 * **Do you want to be contacted for further assistance?** (`12`, `select_one`, required: false): Select:
-	+ True
+	+ Yes
 	+ False
 * **Phone number to contact** (`13`, `text`, required: false): If you selected "true" to the previous question, provide your phone number.
 * **Email address to contact** (`14`, `email`, required: false): If you selected "true" to the previous question, provide your email address.

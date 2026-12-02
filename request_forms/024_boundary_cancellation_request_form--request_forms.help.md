@@ -53,13 +53,13 @@ The Boundary Cancellation Request Form is used to request the cancellation of a 
 	+ No notification yet
 	+ Not applicable
 * **Public Hearing Required** (public_hearing_required, select_one, required): Confirm if a public hearing is required. Choose from:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Public Hearing Date** (public_hearing_date, date, optional): If a public hearing is required, enter the scheduled date (if applicable).
 * **Requested Effective Date** (requested_effective_date, date, required): Enter the date when the cancellation should take effect.
 * **Replacement Boundary** (replacement_boundary, select_one, required): Confirm if a new boundary will replace the cancelled one. Choose from:
-	+ True
+	+ Yes
 	+ False
 * **Replacement Boundary Details** (replacement_boundary_details, text, optional): Describe the new boundary if applicable.
 * **Authorization Level Required** (authorization_level, select_one, required): Select the level of approval needed for the cancellation. Choose from:

@@ -18,9 +18,9 @@ To complete this form, follow these steps:
 * **Participant Information (Participant Information, text, optional)**: Please enter your name and any other relevant details about yourself.
 * **Contact Information (Contact Information, text, optional)**: Provide your contact details so that we can get in touch with you if needed.
 * **Participant Story (Participant Story, text, optional)**: Write your story in the space provided.
-* **Sharing Consent (Sharing Consent, select_one, optional)**: Select "True" if you are willing to share your story with others, and "False" if you are not.
+* **Sharing Consent (Sharing Consent, select_one, optional)**: Select Yes if you are willing to share your story with others, and No if you are not.
 * **Sharing Participant with (Sharing Participant with, select_multiple, optional)**: Choose the people you are willing to share your story with, such as Family, Friends, or Therapist.
-* **Sharing with Others (Sharing with Others, select_multiple, optional)**: Select "True" if you are willing to share your story with others beyond those you've already selected, and "False" if you are not.
+* **Sharing with Others (Sharing with Others, select_multiple, optional)**: Select Yes if you are willing to share your story with others beyond those you've already selected, and No if you are not.
 * **Sharing Other Info (Sharing Other Info, text, optional)**: Provide any additional details you feel comfortable sharing.
 * **Sharing Other Details (Sharing Other Details, text, optional)**: This is a repeat of the previous question, it seems to be a mistake in the design. Please ignore it.
 * **Sharing Other Details 2 (Sharing Other Details 2, text, optional)**: This field is also a repeat of the previous question, it seems to be another mistake in the design. Please ignore it.

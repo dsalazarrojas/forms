@@ -19,7 +19,7 @@ The Staff Holiday Gift Selection form is used by HR teams to collect information
         + No delivery
 * **Gift Confirmation (Select One)** (`gift_confirmation`, select one, optional)
     Confirm your holiday gift choice. Options include:
-        + True
+        + Yes
         + False
 * **Type of Gift (Select One)** (`gift_type`, select one, optional)
     Select the type of gift you would like to receive. Options include:

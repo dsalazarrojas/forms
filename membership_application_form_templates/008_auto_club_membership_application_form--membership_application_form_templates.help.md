@@ -36,5 +36,5 @@ To complete this form, follow the steps below:
 * **Emergency Contact Name**: Enter the name of the person to contact in an emergency.
 * **Emergency Contact Phone**: Enter the phone number of the emergency contact person.
 * **Authorize Auto-Renewal**: Select whether to automatically renew your membership each period:
-	+ 'True'
+	+ Yes
 	+ 'False'

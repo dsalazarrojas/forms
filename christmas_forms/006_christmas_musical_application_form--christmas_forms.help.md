@@ -35,7 +35,7 @@ To complete this form, please follow these steps:
 * **Previous Performance Experience**: If you have had previous performance experience, please provide a brief summary.
 * **Do you play any instruments?**: If yes, specify the instruments and your skill level.
 * **Rehearsal Availability**: Indicate your availability for weekly rehearsals on Tuesdays and Thursdays from 6-8pm. The options are:
-	+ True
+	+ Yes
 	+ False
 	+ Partially (please provide details below)
 * **Specific Date Conflicts**: If you have any specific dates you cannot attend, please list them.

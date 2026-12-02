@@ -49,7 +49,7 @@ To complete this form, follow these steps:
 *   **Instructors Comments** (Field 16): Add any additional comments from the instructor.
 *   **Date** (Field 17): Enter the date in the format mm/dd/yyyy.
 *   **Time** (Field 18): Enter the time in 24-hour format (hh:mm).
-*   **Quiz Type** (Field 19): Choose the type of quiz (Multiple Choice, True and False, Fill in the Blank, Essay, or other).
+*   **Quiz Type** (Field 19): Choose the type of quiz (Multiple Choice, Yes and No, Fill in the Blank, Essay, or other).
 *   **Questions** (Field 20): Select the questions that were included in the quiz.
 *   **Comments** (Field 21): Add any additional comments about the quiz.
 *   **Instructors Comments** (Field 22): Add any comments from the instructor.

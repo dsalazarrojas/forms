@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 9.  Select the **Incident Status 2** (Active or Inactive) if the incident status has changed.
 10. Enter any additional details regarding **Actions Taken** in the "Actions Taken" field.
 11. Enter the name of the **Facility** where the incident occurred.
-12. Optionally, select "True" or "False" in the "Reviewer 2" field if another reviewer has reviewed the incident.
+12. Optionally, select Yes or No in the "Reviewer 2" field if another reviewer has reviewed the incident.
 
 ## Field-by-Field Explanation
 * **Incident Date**: Enter the date when the incident occurred.

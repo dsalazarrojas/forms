@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 * **Mother's Day Tea Details** (`mother_s_day_tea_details`, Text, Optional): Enter any specific details about the Mother's Day Tea event.
 * **Guest Name** (`guest_name`, Text, Optional): Enter your name as a guest to be listed as attending the event.
 * **Mother's Day Gift** (`mother_s_day_gift`, Text, Optional): Enter a gift idea for the host or guest of honor (optional).
-* **RSVP Choice** (`rsvp_choice`, Select One, Optional): Choose between "True" (attending) and "False" (not attending).
+* **RSVP Choice** (`rsvp_choice`, Select One, Optional): Choose between Yes (attending) and No (not attending).
 * **Number of Guests** (`number_guests`, Number, Optional): Enter the number of guests attending with you (if applicable).
 * **Email Address** (`email_address`, Email, Optional): Enter your contact email for event updates.
 * **Phone Number** (`phone_number`, Text, Optional): Enter your phone number for emergency contact purposes.

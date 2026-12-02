@@ -167,8 +167,8 @@ inputSchema:
       hint: Do you understand PPE rules
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: emergency_contact_name
@@ -198,7 +198,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I Agree
-      - 'False'
+      - 'No'
       required: true
     - id: 26
       name: liability_waiver
@@ -207,7 +207,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I Accept
-      - 'False'
+      - 'No'
       required: true
     - id: 27
       name: confidentiality_agreement
@@ -216,7 +216,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I Agree
-      - 'False'
+      - 'No'
       required: false
     - id: 28
       name: background_check_consent
@@ -225,7 +225,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I Consent
-      - 'False'
+      - 'No'
       required: false
     - id: 29
       name: vendor_signature

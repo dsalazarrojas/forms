@@ -15,7 +15,7 @@ This form is designed to gather your feedback on the writing support service you
 * **How helpful was the feedback provided on your draft?**: Select how helpful you found the feedback provided on your draft, using the options: Extremely Helpful, Helpful, Somewhat Helpful, or Not Helpful.
 * **Was the advice clear and easy to implement?**: Select how clear and easy to implement the advice provided was, using the options: Very Clear, Clear, Confusing, or Very Confusing.
 * **Did the session improve your writing confidence?**: Select how much your writing confidence improved, using the options: Significantly, Slightly, No Change, or Too early to tell.
-* **Did you feel the support improved your grades or results?**: Select whether you felt your grades or results improved, using the options: True, False, or Too early to tell.
+* **Did you feel the support improved your grades or results?**: Select whether you felt your grades or results improved, using the options: Yes, No, or Too early to tell.
 * **Select areas where you improved most**: Choose all the areas where you improved, using the options: Grammar and Mechanics, Argument Structure, Citations and Formatting, Clarity of Expression, or any other options you select.
 * **How easy was it to book an appointment?**: Select how easy or difficult it was to book an appointment, using the options: Very Easy, Easy, Neutral, or Difficult.
 * **What additional resources should the writing center provide?**: If you have any suggestions for resources the writing center could provide, enter them in this text field.

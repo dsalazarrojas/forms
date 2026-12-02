@@ -113,8 +113,8 @@ inputSchema:
       hint: Do you need parking information
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: brand_connection
@@ -158,7 +158,7 @@ inputSchema:
       hint: Is this event part of a special celebration for you
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Birthday
       - Anniversary
       - Promotion

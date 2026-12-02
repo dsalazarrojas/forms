@@ -12,7 +12,7 @@ The Product Specification Review Report Form is used to document the results of 
 * **Product Specification Review Form** (text, optional): This field is where you can enter any relevant comments or observations about the product specification review.
 
 ### 2. product_compliance_status
-* **Product Compliance Status** (select_one, optional): This field is used to indicate the compliance status of the product. Select 'True' if the product is compliant, 'False' if it is not, or 'Partially Met' if it partially meets the compliance requirements.
+* **Product Compliance Status** (select_one, optional): This field is used to indicate the compliance status of the product. Select Yes if the product is compliant, No if it is not, or 'Partially Met' if it partially meets the compliance requirements.
 
 ### 3. product_issues_recorded
 * **Product Issues Recorded** (text, optional): This field is used to record any issues or problems that were encountered during the product specification review.

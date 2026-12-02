@@ -36,7 +36,7 @@ To complete this form, follow the instructions below:
 * **Men's Grooming Facial Hair** (`men_s_grooming_facial_hair`): Enter your facial hair habits.
 * **Men's Grooming Nails** (`men_s_grooming_nails`): Enter your nail habits.
 * **Men's Grooming Beard** (`men_s_grooming_beard`): Select whether you have a beard.
-	+ True
+	+ Yes
 	+ False
 * **Men's Grooming Moustache** (`men_s_grooming_moustache`): Enter your moustache habits.
 * **Men's Grooming Moustache Length** (`men_s_grooming_moustache_length`): Enter your moustache length.

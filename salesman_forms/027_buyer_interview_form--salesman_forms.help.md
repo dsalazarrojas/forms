@@ -28,11 +28,11 @@ To complete this form, simply follow these steps:
 * **Interview Date** (`interview_date`, date, required): Select the date of the interview.
 * **Agent Name** (`agent_name`, text, required): Select your real estate agent or representative.
 * **Current Living Situation** (`current_home_type`, select_one, required): Choose the type of home you currently live in. Options: Single Family Home, Apartment, Condo, Townhouse, Other.
-* **Will You Be Selling Current Home** (`selling_current_home`, select_one, required): Indicate whether you will be selling your current home. Options: True, False, Unsure.
-* **First Time Home Buyer** (`first_time_buyer`, select_one, required): Indicate if this is your first time buying a home. Options: True, False, Somewhat experienced.
+* **Will You Be Selling Current Home** (`selling_current_home`, select_one, required): Indicate whether you will be selling your current home. Options: Yes, No, Unsure.
+* **First Time Home Buyer** (`first_time_buyer`, select_one, required): Indicate if this is your first time buying a home. Options: Yes, No, Somewhat experienced.
 * **Purchase Timeline** (`purchase_timeline`, select_one, required): Choose when you want to purchase your home. Options: Within 1 month, 1-3 months, 3-6 months, 6-12 months, Over 1 year.
 * **Budget Range** (`budget_range`, select_one, required): Select your desired budget range. Options: Less than 200000, 200000 - 400000, 400000 - 600000, 600000 - 800000, Over 800000.
-* **Mortgage Pre-Approved** (`preapproved`, select_one, required): Confirm your mortgage pre-approval status. Options: True, False, In process.
+* **Mortgage Pre-Approved** (`preapproved`, select_one, required): Confirm your mortgage pre-approval status. Options: Yes, No, In process.
 * **Desired Property Type** (`property_type_wanted`, select_multiple, required): Choose the type of property you are interested in buying. Options: Single Family, Condo, Townhouse, Multi-family, Land.
 * **Location Preferences** (`location_preferences`, text, required): Enter your preferred neighborhoods or areas.
 * **Necessary Features** (`necessary_features`, select_multiple, required): Choose any features you must have in your new home. Options: Garage, Yard, Pool, Updated Kitchen, Fireplace, Basement, View, Other.

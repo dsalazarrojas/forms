@@ -110,7 +110,7 @@ inputSchema:
       - Yes, to my manager
       - Yes, to HR
       - Yes, to both
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: previous_report_date
@@ -142,7 +142,7 @@ inputSchema:
       - Yes, emails
       - Yes, messages
       - Yes, other documents
-      - 'False'
+      - 'No'
       required: false
     - id: 19
       name: witnesses_available
@@ -150,8 +150,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: false
     - id: 20

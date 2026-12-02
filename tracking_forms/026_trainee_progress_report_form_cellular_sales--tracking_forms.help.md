@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 * **Attitude** (Attitude, select_multiple, required: false): Rate the trainee's attitude using the options Good, Fair, Poor.
 * **Work Knowledge** (Work Knowledge, select_multiple, required: false): Assess the trainee's work knowledge using the options Good, Fair, Poor.
 * **Areas for Improvement** (Areas for Improvement, select_multiple, required: false): Identify areas where the trainee needs improvement using the options Communication, Time Management, Skills, Attitude, Work Knowledge.
-* **Support Given** (Support Given, select_multiple, required: false): Indicate if the trainee received support during the training period using the options True, False.
+* **Support Given** (Support Given, select_multiple, required: false): Indicate if the trainee received support during the training period using the options Yes, No.
 * **Comments** (Comments, text, required: false): Provide any additional comments or feedback for the trainee.
 * **Trainee Name** (Trainee Name, text, required: false): Enter the trainee's name for accurate tracking and reference.
 * **Mentor Name** (Mentor Name, text, required: false): Enter the mentor's name for record-keeping purposes.

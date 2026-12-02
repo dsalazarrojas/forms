@@ -7,11 +7,11 @@ This form is used to gather information from users interested in requesting a fr
 To complete this form, simply fill in the required fields and provide any additional comments you may have. Make sure to enter a valid email address for our team to contact you regarding your demo request. If you have any specific requests or requirements for the demo, please include them in the comments field.
 
 ## Field-by-Field Explanation
-* **First Name** (`first_name`, `text`, **required/optional**: False): Please enter your first name to help us better understand who you are and what you're looking for.
-* **Email** (`email`, `email`, **required/optional**: False): Enter a valid email address that we can use to contact you about your demo request. This will also be used to keep you informed about any updates or changes related to your request.
-* **Phone Number** (`phone_number`, `text`, **required/optional**: False): If you have a preferred phone number where we can reach you, please enter it here. This will help our team contact you in case of any urgent matters related to your demo request.
-* **Location** (`location`, `text`, **required/optional**: False): Enter your location to help us better understand your preferences or requirements for the demo.
-* **Comments** (`comments`, `note`, **required/optional**: False): If you have any specific comments or requests about the demo, please enter them here. This will help our support team tailor the response to your needs.
+* **First Name** (`first_name`, `text`, **required/optional**: No): Please enter your first name to help us better understand who you are and what you're looking for.
+* **Email** (`email`, `email`, **required/optional**: No): Enter a valid email address that we can use to contact you about your demo request. This will also be used to keep you informed about any updates or changes related to your request.
+* **Phone Number** (`phone_number`, `text`, **required/optional**: No): If you have a preferred phone number where we can reach you, please enter it here. This will help our team contact you in case of any urgent matters related to your demo request.
+* **Location** (`location`, `text`, **required/optional**: No): Enter your location to help us better understand your preferences or requirements for the demo.
+* **Comments** (`comments`, `note`, **required/optional**: No): If you have any specific comments or requests about the demo, please enter them here. This will help our support team tailor the response to your needs.
 
 ## Tips
 - Make sure to fill in all required fields to ensure we can process your demo request.

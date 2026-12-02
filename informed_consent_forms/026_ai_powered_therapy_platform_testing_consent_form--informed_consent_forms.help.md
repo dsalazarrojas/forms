@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ Survey responses
 * **Withdrawal rights**: Please do not enter any information here.
 * **Permission to use anonymized data for research**: Please select one of the provided options to indicate your permission.
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Emergency contact information**: This is optional but provides emergency contact information.
 * **Electronic signature name**: This is your name for the purpose of signing the form.

@@ -46,7 +46,7 @@ To complete this form, please follow these steps:
 * **Service Location Preference** (`service_location`, `select_one`, required): Select your preferred service location.
 * **Service Address** (`address`, `text`, optional): Enter your full address for service.
 * **Estimated Budget Range** (`budget_range`, `select_one`, optional): Select your expected budget range.
-* **Have You Used Our Services Before** (`previous_service`, `select_one`, optional): If you have used our services before, select "True".
+* **Have You Used Our Services Before** (`previous_service`, `select_one`, optional): If you have used our services before, select Yes.
 * **How Did You Hear About Us** (`how_did_you_hear`, `select_one`, optional): If you found us through a different source, select the corresponding option.
 * **Additional Comments** (`additional_comments`, `text`, optional): Enter any additional comments or information.
 * **I Agree to Service Terms** (`terms_agreement`, `select_one`, required): Select "Yes I agree" to confirm that you have read and agree to our service terms.

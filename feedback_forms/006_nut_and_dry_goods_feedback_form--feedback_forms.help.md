@@ -17,7 +17,7 @@ To complete this form, simply follow the steps below:
 * **Feedback Form** (1, text, optional): Enter your thoughts, suggestions, or concerns about the product.
 * **Rating** (2, number, optional): Rate the product using the provided scale (not shown in this YAML, but a common 1-5 or 1-10 scale).
 * **Product Review** (3, text, optional): Write a detailed review of the product, describing your experience.
-* **Would you recommend this product to others?** (4, select_one, optional): Choose 'True' if you would recommend this product to others, and 'False' otherwise.
+* **Would you recommend this product to others?** (4, select_one, optional): Choose Yes if you would recommend this product to others, and No otherwise.
 * **Would you purchase this product again?** (5, select_one, optional): Decide if you would purchase this product again.
 * **Contact Information** (8, email, optional): Enter your email so we can reach out to you for further questions.
 * **Comments** (9, text, optional): Add any additional comments or feedback about your experience.

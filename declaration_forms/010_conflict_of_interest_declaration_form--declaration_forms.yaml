@@ -62,8 +62,8 @@ inputSchema:
       hint: Any business ownership or partnership
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: outside_business_details
@@ -78,8 +78,8 @@ inputSchema:
       hint: Any secondary employment or consulting
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: outside_employment_details
@@ -94,8 +94,8 @@ inputSchema:
       hint: Any connection to competing organizations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 13
       name: competitor_details
@@ -110,8 +110,8 @@ inputSchema:
       hint: Financial interest in business partners
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 15
       name: supplier_customer_details
@@ -126,8 +126,8 @@ inputSchema:
       hint: Any board of directors memberships
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: board_details
@@ -142,8 +142,8 @@ inputSchema:
       hint: Immediate family in competing organizations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Prefer Not to Disclose
       required: true
     - id: 19
@@ -159,8 +159,8 @@ inputSchema:
       hint: Gifts from vendors clients or partners over $100
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 21
       name: gifts_details
@@ -175,8 +175,8 @@ inputSchema:
       hint: Any disclosure of company confidential data
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: confidential_info_details
@@ -191,8 +191,8 @@ inputSchema:
       hint: Use of company assets for personal benefit
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 25
       name: resources_details
@@ -214,8 +214,8 @@ inputSchema:
       hint: Confirmation of policy understanding
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 28
       name: information_accuracy
@@ -224,7 +224,7 @@ inputSchema:
       type: select_one
       options:
       - Yes - I Confirm
-      - 'False'
+      - 'No'
       required: true
     - id: 29
       name: employee_signature

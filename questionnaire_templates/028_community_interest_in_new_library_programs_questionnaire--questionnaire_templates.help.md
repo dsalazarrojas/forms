@@ -33,7 +33,7 @@ To complete this form, follow the instructions below.
 * **Accessibility needs** (`accessibility_needs`, `text`, optional): If you have any accommodations or needs that we should be aware of, please specify them.
 
 ### 6. Willing to volunteer
-* **Willing to volunteer** (`willing_to_volunteer`, `select_one`, optional): If you'd like to help run or support our programs, select "True" below.
+* **Willing to volunteer** (`willing_to_volunteer`, `select_one`, optional): If you'd like to help run or support our programs, select Yes below.
 
 ### 7. Program suggestions
 * **Program suggestions** (`program_suggestions`, `text`, optional): If you have any other program ideas or suggestions, please let us know here.

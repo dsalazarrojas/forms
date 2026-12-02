@@ -36,7 +36,7 @@ The purpose of this form is to collect necessary information for registering you
 * **Location** (`location`, text, required): Enter the location of your program.
 * **Participant Details** (`participant_details`, text, required): Provide details about the participants in your program.
 * **Participant Interests** (`interests`, select_multiple, optional): Select the interests of the participants in your program.
-* **Consent** (`consent`, select_one, optional): If your program is not for public display, select "False". If it is, select "True".
+* **Consent** (`consent`, select_one, optional): If your program is not for public display, select No. If it is, select Yes.
 * **Email** (`email`, email, required): Enter your email address.
 * **Phone** (`phone`, text, required): Enter your phone number.
 * **Note** (`note`, note, optional): Add any additional note about your program.

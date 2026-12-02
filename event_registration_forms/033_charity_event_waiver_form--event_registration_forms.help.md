@@ -75,7 +75,7 @@ This is a Charity Event Waiver Form, used to collect participant information and
 
 ### Is Participant a Minor (17)
 * **Is participant a minor** (minor_participant, select_one, required): Is the participant under 18 years old:
-	+ True
+	+ Yes
 	+ False
 
 ### Parent or Guardian Name (18)

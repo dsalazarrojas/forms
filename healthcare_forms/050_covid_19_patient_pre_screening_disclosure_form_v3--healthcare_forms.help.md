@@ -28,12 +28,12 @@ To complete this form, follow these steps:
 *   **Fatigue or body aches** (`fatigue`, `select_one`, required): Answer 'True' if you are experiencing fatigue or body aches. Answer 'False' otherwise.
 *   **Sore throat or congestion** (`sore_throat`, `select_one`, required): Answer 'True' if you have a sore throat or congestion. Answer 'False' otherwise.
 *   **Close contact with positive COVID case** (`known_positive_contact`, `select_one`, required): Answer 'True' if you have had close contact with a positive COVID case. Answer 'False' otherwise.
-*   **Contact date if applicable** (`contact_date_range`, `date`, optional): If you have answered 'True' to close contact with positive COVID case, enter the date of contact.
+*   **Contact date if applicable** (`contact_date_range`, `date`, optional): If you have answered Yes to close contact with positive COVID case, enter the date of contact.
 *   **Quarantine or isolation period completed** (`quarantine_status`, `select_one`, required): Answer 'Yes, Completed' if you have completed the quarantine or isolation period. Answer 'In Progress' otherwise.
 *   **COVID-19 Test History** (`test_history`, `note`, required): This section is a summary of your COVID-19 test history.
 *   **Tested positive within 90 days** (`recent_positive`, `select_one`, required): Answer 'True' if you have had a positive test result within the past 90 days. Answer 'False' otherwise.
-*   **Approximate date of positive test** (`positive_date_range`, `date`, optional): If you answered 'True' to the previous question, enter the date of the positive test.
-*   **Symptoms fully resolved** (`recovery_symptoms`, `select_one`, optional): Answer 'True' if you have fully recovered from your symptoms. Answer 'False' otherwise.
+*   **Approximate date of positive test** (`positive_date_range`, `date`, optional): If you answered Yes to the previous question, enter the date of the positive test.
+*   **Symptoms fully resolved** (`recovery_symptoms`, `select_one`, optional): Answer Yes if you have fully recovered from your symptoms. Answer No otherwise.
 *   **Vaccination Information** (`vaccination_info`, `note`, required): This section is a summary of your vaccination information.
 *   **Fully vaccinated with all boosters** (`vaccination_complete`, `select_one`, required): Answer 'True' if you are fully vaccinated with all boosters. Answer 'False' otherwise.
 *   **Approved for procedure or visit** (`final_screening`, `select_one`, required): Answer 'Approved' if you have been approved for the procedure or visit. Answer 'Not Approved' otherwise.

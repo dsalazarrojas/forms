@@ -65,8 +65,8 @@ inputSchema:
       hint: Indicate if evidence of spills or incidents was found
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: immediate_actions
@@ -81,8 +81,8 @@ inputSchema:
       hint: Indicate if corrective actions are required
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 11
       name: corrective_action_details

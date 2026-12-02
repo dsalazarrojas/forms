@@ -16,7 +16,7 @@ To complete this form, please follow these steps:
 
 * **Personal Information** (`personal_info`, text, required: false): Enter your personal details, such as your name and ID number.
 * **Contact Details** (`contact_details`, text, required: false): Enter your contact information, including phone number and email address.
-* **Medical Insurance** (`medical_insurance`, select_one, required: false): Select whether you have medical insurance or not. Options are "True" or "False".
+* **Medical Insurance** (`medical_insurance`, select_one, required: false): Select whether you have medical insurance or not. Options are Yes or No.
 * **Birth Details** (`birth_details`, text, required: false): Enter your birth information, including date of birth and place of birth.
 * **Confirm Medical Insurance** (`confirm_medical_insurance`, text, required: false): Confirm your medical insurance status.
 * **Confirm Birth Details** (`confirm_birth_details`, text, required: false): Confirm your birth information.

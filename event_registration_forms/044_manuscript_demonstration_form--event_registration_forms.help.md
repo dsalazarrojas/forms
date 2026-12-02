@@ -43,11 +43,11 @@ The Manuscript Demonstration Form is used to register and showcase manuscripts, 
 * **Dissertation Location (9)** (`form_demonstration_location`, text, optional): The location of the manuscript's demonstration.
 * **Manuscript Description (10)** (`form_manuscript_description`, text, optional): A short description of the manuscript.
 * **Additional Notes (11)** (`form_additional_notes`, note, optional): Any additional notes related to the manuscript.
-* **Is Event (12)** (`form_is_event`, select_one, optional): Select "True" if the manuscript is an event, "False" otherwise.
-* **Is Public (13)** (`form_is_public`, select_one, optional): Select "True" if the manuscript is public, "False" otherwise.
-* **Is Free (14)** (`form_is_free`, select_one, optional): Select "True" if the manuscript is free, "False" otherwise.
+* **Is Event (12)** (`form_is_event`, select_one, optional): Select Yes if the manuscript is an event, No otherwise.
+* **Is Public (13)** (`form_is_public`, select_one, optional): Select Yes if the manuscript is public, No otherwise.
+* **Is Free (14)** (`form_is_free`, select_one, optional): Select Yes if the manuscript is free, No otherwise.
 * **Price (15)** (`form_price`, number, optional): The price of the manuscript.
-* **Is Discount (16)** (`form_is_discount`, select_one, optional): Select "True" if the manuscript is on discount, "False" otherwise.
+* **Is Discount (16)** (`form_is_discount`, select_one, optional): Select Yes if the manuscript is on discount, No otherwise.
 * **Discount Price (17)** (`form_discount_price`, number, optional): The price of the manuscript with discount.
 * **Email (18)** (`form_email`, email, optional): The email related to the manuscript.
 * **Phone (19)** (`form_phone`, text, optional): The phone number related to the manuscript.

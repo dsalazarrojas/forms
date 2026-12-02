@@ -34,8 +34,8 @@ To complete this form, follow the instructions below:
 * **Sessions You Plan to Attend** (`program_sessions`, required): Select the sessions you plan to attend.
 * **Dietary Restrictions** (`dietary_restrictions`, optional): If you have any dietary restrictions, enter them here.
 * **Accessibility or Special Accommodations Needed** (`accessibility_needs`, optional): If you need any accessibility or special accommodations, enter them here.
-* **Wheelchair Accessibility Required** (`wheelchair_accessible`, optional): If you require wheelchair accessibility, select True.
-* **Sign Language Interpreter Needed** (`sign_language_interpreter`, optional): If you need a sign language interpreter, select True.
+* **Wheelchair Accessibility Required** (`wheelchair_accessible`, optional): If you require wheelchair accessibility, select Yes.
+* **Sign Language Interpreter Needed** (`sign_language_interpreter`, optional): If you need a sign language interpreter, select Yes.
 * **How Did You Hear About This Event** (`how_heard`, optional): Select how you heard about this event.
 * **Is This Your First Campus Visit** (`campus_visit_first`, optional): Check if this is your first campus visit.
 * **Questions or Comments** (`questions_comments`, optional): Enter any questions or comments you have.

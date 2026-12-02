@@ -31,7 +31,7 @@ To complete this form, follow these steps:
     *   Annually
 *   **Effectiveness Scale Comment**: Provide more details about your experience with the meeting, if needed.
 *   **Will Meet Again**: Answer whether you plan to meet with the same group again:
-    *   True
+    *   Yes
     *   False
     *   Maybe
 *   **Meeting Notes**: Enter any additional comments about the meeting.

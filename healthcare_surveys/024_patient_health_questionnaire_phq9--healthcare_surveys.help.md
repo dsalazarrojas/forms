@@ -30,7 +30,7 @@ To complete this form, follow these steps:
 * **Physical Activity** (`physical_activity`, number, optional)
 	+ Enter the frequency of physical activity.
 * **Sleep History** (`sleep_history`, select_one, required)
-	+ Select one of the following options: 'True', 'False', Not Sure.
+	+ Select one of the following options: Yes, No, Not Sure.
 * **Diet History** (`diet_history`, select_multiple, optional)
 	+ Select all that apply: Fruits, Vegetables, Protein-rich foods.
 * **Medication History** (`medication_history`, text, optional)

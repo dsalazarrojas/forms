@@ -27,4 +27,4 @@ To complete this form, follow these steps:
 * **Flu Exposure Duration**: Enter the duration of the patient's flu exposure (if applicable).
 * **Flu Type**: Select the type of flu the patient has. Options are: Influenza A, Influenza B, Other.
 * **Flu Symptoms Other**: Enter any additional symptoms experienced by the patient that are not listed (if applicable).
-* **Flu Medicine Used**: Select if any medicine was used to treat the patient's flu. Choose from the options: True, False.
+* **Flu Medicine Used**: Select if any medicine was used to treat the patient's flu. Choose from the options: Yes, No.

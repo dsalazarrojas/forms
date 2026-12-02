@@ -31,9 +31,9 @@ To complete this form, please follow these steps:
 * **Employer Name** (`employer_name`, `text`, required): Enter the name of your current employer.
 * **Gross Monthly Income** (`gross_monthly_income`, `number`, required): Enter your income before taxes.
 * **Trade-In Available** (`trade_in_available`, `select_one`, required): Indicate whether you have a vehicle to trade in:
-	+ True
+	+ Yes
 	+ False
 * **Trade-In Details** (`trade_in_details`, `text`, not required): If you have a vehicle to trade in, provide details about it.
 * **Authorize Credit Check** (`authorize_credit_check`, `select_one`, required): Indicate whether you authorize the dealership to verify your credit history:
-	+ True
+	+ Yes
 	+ False

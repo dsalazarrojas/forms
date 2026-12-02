@@ -42,7 +42,7 @@ Please fill out this form to provide your honest feedback about the babysitting 
 	+ Definitely
 	+ Likely
 	+ Unlikely
-	+ False
+	+ No
 * **Overall satisfaction with the service** (`overall_experience_rating`, `number`, required): Rate your overall satisfaction with the service. Please use the scale:
 	+ 1 = Unsatisfied
 	+ 2

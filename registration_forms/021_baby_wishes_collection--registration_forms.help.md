@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 * **Permission to publish message**: Decide if you'd like your message to be **Published on social media or keepsake**.
 	+ Type: select_one
 	+ Optional
-	+ Options: 'True', 'False'
+	+ Options: Yes, No
 * **Delivery preference for keepsake**: Select the type of keepsake you'd like (Digital or Physical).
 	+ Type: select_one
 	+ Optional

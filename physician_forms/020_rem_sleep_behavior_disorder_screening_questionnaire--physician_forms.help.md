@@ -79,7 +79,7 @@ To fill out this form, please follow these steps:
 * This question asks for additional details on your REM disorder symptoms.
 ### **REM Disorder Diagnosis** (page 11)
 * This question asks about your diagnosis of REM disorder. Please select from the multiple-choice options:
-	+ True
+	+ Yes
 	+ False
 	+ Undetermined
 ### **REM Disorder Diagnosis Details** (page 11)

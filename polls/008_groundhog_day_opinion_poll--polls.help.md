@@ -23,7 +23,7 @@ This form is a collection of questions about Groundhog Day, a holiday celebrated
 	+ Medium
 	+ Low
 * **Have you ever witnessed the weather on Groundhog Day**: Select whether you've ever noticed the weather on Groundhog Day.
-	+ True
+	+ Yes
 	+ False
 * **How did you learn about Groundhog Day**: Choose how you usually learn about Groundhog Day.
 	+ School

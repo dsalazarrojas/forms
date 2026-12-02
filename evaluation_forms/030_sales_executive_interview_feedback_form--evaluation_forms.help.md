@@ -26,6 +26,6 @@ The Sales Executive Interview Feedback Form is designed to collect feedback from
 	+ Please provide specific and constructive feedback for the candidate's growth and development.
 	+ Ensure that your recommendations are clear and actionable for the candidate.
 * **Submission Review** (`submission_review`, select_multiple, required): Indicate if the submission has been reviewed:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable

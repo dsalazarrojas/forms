@@ -31,7 +31,7 @@ This form is for individuals to register for charity events. It is essential to 
 * **Payment Method** (`payment_method`, `select_one`, required): Choose a payment method (Credit card, Debit card, PayPal, Bank transfer, Check, Invoice requested).
 * **Additional Donation** (`donation_amount`, `select_one`, optional): If you wish, indicate any additional donation amount ($10, $25, $50, $100, Other amount).
 * **How Did You Hear About Us** (`how_heard`, `select_one`, optional): Choose how you heard about the event (Social media, Email, Website, Friend or family, Print media, Radio or TV, Other).
-* **Interested in Volunteering** (`volunteer_interest`, `select_one`, optional): If you're interested, choose 'True', otherwise select 'False' or 'Maybe'.
+* **Interested in Volunteering** (`volunteer_interest`, `select_one`, optional): If you're interested, choose Yes, otherwise select No or 'Maybe'.
 * **Do you agree to terms and conditions** (`terms_agreement`, `select_one`, required): Select 'Yes I agree' to confirm you've read and understand the terms and conditions.
 
 ## Tips

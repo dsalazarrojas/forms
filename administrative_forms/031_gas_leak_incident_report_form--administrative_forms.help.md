@@ -13,12 +13,12 @@ To complete this form, select the relevant options for each field and ensure tha
 * **Gas Leak Size** (`gas_leak_size`, select_multiple, required/optional): The size of the gas leak (Small, Medium, Large).
 * **Gas Leak Location** (`gas_leak_location`, select_one, required/optional): The location of the gas leak (Inside, Outside, Both).
 * **Gas Leak Duration** (`gas_leak_duration`, time, required/optional): The duration of the gas leak.
-* **Gas Leak Odor** (`gas_leak_odor`, select_multiple, required/optional): Was there a detectable odor associated with the gas leak? (True, False, Not Applicable).
-* **Gas Leak Sound** (`gas_leak_sound`, select_multiple, required/optional): Was there a detectable sound associated with the gas leak? (True, False, Not Applicable).
-* **Gas Leak Smell** (`gas_leak_smell`, select_multiple, required/optional): Was there a detectable smell associated with the gas leak? (True, False, Not Applicable).
-* **Emergency Contacted** (`emergency_contacted`, select_one, required/optional): Was emergency contacted during the gas leak? (True, False).
-* **Gas Leak Reported** (`gas_leak_reported`, select_one, required/optional): Was the gas leak reported? (True, False).
-* **Gas Leak Investigation** (`gas_leak_investigation`, select_one, required/optional): Was a gas leak investigation conducted? (True, False).
+* **Gas Leak Odor** (`gas_leak_odor`, select_multiple, required/optional): Was there a detectable odor associated with the gas leak? (Yes, No, Not Applicable).
+* **Gas Leak Sound** (`gas_leak_sound`, select_multiple, required/optional): Was there a detectable sound associated with the gas leak? (Yes, No, Not Applicable).
+* **Gas Leak Smell** (`gas_leak_smell`, select_multiple, required/optional): Was there a detectable smell associated with the gas leak? (Yes, No, Not Applicable).
+* **Emergency Contacted** (`emergency_contacted`, select_one, required/optional): Was emergency contacted during the gas leak? (Yes, No).
+* **Gas Leak Reported** (`gas_leak_reported`, select_one, required/optional): Was the gas leak reported? (Yes, No).
+* **Gas Leak Investigation** (`gas_leak_investigation`, select_one, required/optional): Was a gas leak investigation conducted? (Yes, No).
 * **Gas Leak Report Status** (`gas_leak_report_status`, select_one, required/optional): The status of the gas leak report (Open, Closed).
 * **Assigned User** (`assigned_user`, select_one, required/optional): The user assigned to handle the gas leak incident (Yes, No).
 * **Incident Number** (`incident_number`, number, required): A unique identifier for the gas leak incident.

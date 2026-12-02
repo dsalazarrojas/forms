@@ -18,10 +18,10 @@ This form is designed to gather information about the condition of a vehicle's v
     This field is used to indicate if the vehicle is in good or bad condition. Please select all that apply.
 
 ### Exterior (Page 2)
-* Exterior (id: 3, name: exterior, label: Exterior, type: select_one, options: ['True', 'False'], required: true)
+* Exterior (id: 3, name: exterior, label: Exterior, type: select_one, options: [Yes, No], required: true)
     This field is used to rate the overall condition of the vehicle's exterior. Select True if the vehicle's exterior is in good condition, False otherwise.
 
-* Exterior (id: 4, name: interior, label: Interior, type: select_multiple, options: ['True', 'False'], required: true)
+* Exterior (id: 4, name: interior, label: Interior, type: select_multiple, options: [Yes, No], required: true)
     This field is used to rate the condition of the vehicle's interior. Select True if the interior is in good condition, False otherwise.
 
 ### Engine (Page 3)

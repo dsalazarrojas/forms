@@ -17,7 +17,7 @@ This form is designed to gather information from clients about their dietary hab
 ### 2. Dietary Habits
 * **Dietary Habits (2)** (`select_multiple`, required: true)
 	+ Select all the following that apply:
-		+ True
+		+ Yes
 		+ False
 		+ Undisclosed
 	+ This question helps us understand your current eating habits and whether you have any specific dietary restrictions.

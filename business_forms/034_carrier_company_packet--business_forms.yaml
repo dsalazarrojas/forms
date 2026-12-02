@@ -51,8 +51,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: non_compete_ack
@@ -60,8 +60,8 @@ inputSchema:
       hint: as outlined in section 5 of the agreement
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: payment_terms_ack
@@ -69,8 +69,8 @@ inputSchema:
       hint: choose alternative if needed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Request QuickPay
       required: true
     - id: 10
@@ -86,8 +86,8 @@ inputSchema:
       hint: required for tax purposes
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Will provide later
       required: true
     - id: 12
@@ -96,8 +96,8 @@ inputSchema:
       hint: must list us as additional insured
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Will provide later
       required: true
     - id: 13
@@ -106,8 +106,8 @@ inputSchema:
       hint: FMCSA authorization
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Will provide later
       required: true
     - id: 14
@@ -123,8 +123,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 16
       name: auto_liability_verified
@@ -132,8 +132,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 17
       name: section_banking
@@ -165,8 +165,8 @@ inputSchema:
       hint: null
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - N/A
       required: false
     - id: 21
@@ -182,8 +182,8 @@ inputSchema:
       hint: any change must be reported immediately
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 23
       name: section_signature

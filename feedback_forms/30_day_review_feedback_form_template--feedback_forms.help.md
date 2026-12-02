@@ -26,5 +26,5 @@ The 30 Day Review Feedback Form is a tool to gather feedback from new hires to u
 * **Manager support and feedback quality** (`manager_support`, select_one, required): Evaluate the support from your manager from the following options: Excellent, Good, Adequate, Poor, Not applicable.
 * **Clarity of goals for the next 60 days** (`goals_understanding`, select_one, required): Choose how clear your goals for the next 60 days are from the following options: Clear, Somewhat clear, Unclear, Not set.
 * **Additional training or resources needed** (`training_needs`, select_multiple, optional): Select all the areas where more support would be beneficial from the list provided.
-* **Would you recommend this company/team to new hires?** (`would_recommend`, select_one, required): Choose whether you would recommend the company/team from the following options: Definitely, Probably, Not sure, Probably not, False.
+* **Would you recommend this company/team to new hires?** (`would_recommend`, select_one, required): Choose whether you would recommend the company/team from the following options: Definitely, Probably, Not sure, Probably not, No.
 * **Additional comments or suggestions** (`additional_comments`, text, optional): Provide any other observations, concerns, or praise you have about the onboarding process.

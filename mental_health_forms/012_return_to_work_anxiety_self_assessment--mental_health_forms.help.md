@@ -52,7 +52,7 @@ This form is designed to assess your return to work anxiety after a period of ab
 *   **support_team** (`support_team`, select_multiple, required/true): Select all that apply from: HR, Manager, Colleague, Mental Health Team, Other.
 ### Page 14: return_to_work_anxiety_support_needed
 
-*   **return_to_work_anxiety_support_needed** (`return_to_work_anxiety_support_needed`, select_one, required/true): Select one option from: True, False.
+*   **return_to_work_anxiety_support_needed** (`return_to_work_anxiety_support_needed`, select_one, required/true): Select one option from: Yes, No.
 ### Page 15: mental_health_referral
 
 *   **mental_health_referral** (`mental_health_referral`, select_multiple, required/true): Select all that apply from: True, False, Undecided.
@@ -61,7 +61,7 @@ This form is designed to assess your return to work anxiety after a period of ab
 *   **return_to_work_concerns** (`return_to_work_concerns`, select_multiple, required/true): Select all that apply from: Work schedule, Workload, Office noise, Colleague relationships, Office layout, Office equipment, Office climate, Other.
 ### Page 17: return_to_work_support_plan
 
-*   **return_to_work_support_plan** (`return_to_work_support_plan`, select_one, required/true): Select one option from: True, False.
+*   **return_to_work_support_plan** (`return_to_work_support_plan`, select_one, required/true): Select one option from: Yes, No.
 
 ## Tips
 

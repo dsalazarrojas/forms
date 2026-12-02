@@ -81,5 +81,5 @@ This form is designed to request access to the Bank API for your organization. P
 * **Additional Comments** (23, `text`, not required): Enter any additional information.
 * **Terms and Conditions Acceptance** (24, `select_one`, required): Confirm your acceptance of the terms and conditions:
 	+ Yes, I agree
-	+ False
+	+ No
 * **Submission Date** (25, `date`, required): Date of this request.

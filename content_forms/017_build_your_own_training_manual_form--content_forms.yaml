@@ -140,7 +140,7 @@ inputSchema:
       options:
       - Yes - After Each Section
       - Yes - At End Only
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: include_checklists
@@ -148,8 +148,8 @@ inputSchema:
       hint: Should checklists be included
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: include_references
@@ -157,8 +157,8 @@ inputSchema:
       hint: Additional resources section
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 19
       name: format_preference

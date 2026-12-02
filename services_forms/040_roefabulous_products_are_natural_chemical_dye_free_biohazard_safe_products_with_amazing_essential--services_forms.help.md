@@ -21,7 +21,7 @@ To complete this form, simply follow the instructions below for each field:
 	+ Vanilla
 	+ Cinnamon
 * **biohazard_safe** (`biohazard_safe`, select one, optional): Please indicate if the product is biohazard safe:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **more_products** (`more_products`, note, optional): This field is for additional comments or requests.
 * **description** (`description`, text, optional): Enter any additional description or details about the products you are interested in.

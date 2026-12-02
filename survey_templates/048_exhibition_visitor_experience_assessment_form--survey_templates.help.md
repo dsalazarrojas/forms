@@ -19,7 +19,7 @@ The **Exhibition Visitor Experience Assessment Form** is used to gather feedback
 		- Poor
 * **Event Attendant** (`event_attendant`):
 	+ Indicate if you attended the event, with options:
-		- True
+		- Yes
 		- False
 		- Not Sure
 		- Prefer not to say

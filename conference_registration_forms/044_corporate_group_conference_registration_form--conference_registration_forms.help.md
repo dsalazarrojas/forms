@@ -28,11 +28,11 @@ This form is used to register a corporate group for a conference. Please fill ou
 * **Conference Registration Additional Requirements** (`conference_registration_additional_requirements`, note, optional): Enter any additional requirements or requests your group may have.
 * **Conference Registration Additional Notes** (`conference_registration_additional_notes`, note, optional): Enter any additional comments or notes for our reference.
 * **Conference Registration is Paid** (`conference_registration_is_paid`, select_one, optional): Select 'Paid' if your registration is paid, 'Not Paid' otherwise.
-* **Conference Registration is Free** (`conference_registration_is_free`, select_one, optional): Select 'True' if your registration is free, 'False' otherwise.
-* **Conference Registration is Meeting Planner** (`conference_registration_is_meeting_planner`, select_one, optional): Select 'True' if you are a meeting planner, 'False' otherwise.
-* **Conference Registration is Visa Required** (`conference_registration_is_visa_required`, select_one, optional): Select 'True' if visa is required for your group, 'False' otherwise.
-* **Conference Registration has Food and Beverages** (`conference_registration_has_food_and_beverages`, select_one, optional): Select 'True' if you require food and beverages, 'False' otherwise.
-* **Conference Registration has Travel Reimbursement** (`conference_registration_has_travel_reimbursement`, select_one, optional): Select 'True' if travel reimbursement is required, 'False' otherwise.
-* **Conference Registration has Meeting Space** (`conference_registration_has_meeting_space`, select_one, optional): Select 'True' if you require meeting space, 'False' otherwise.
-* **Conference Registration has Audio Visual Equipment** (`conference_registration_has_audio_visual_equipment`, select_one, optional): Select 'True' if you require audio visual equipment, 'False' otherwise.
-* **Conference Registration has Catering** (`conference_registration_has_catering`, select_one, optional): Select 'True' if you require catering, 'False' otherwise.
+* **Conference Registration is Free** (`conference_registration_is_free`, select_one, optional): Select Yes if your registration is free, No otherwise.
+* **Conference Registration is Meeting Planner** (`conference_registration_is_meeting_planner`, select_one, optional): Select Yes if you are a meeting planner, No otherwise.
+* **Conference Registration is Visa Required** (`conference_registration_is_visa_required`, select_one, optional): Select Yes if visa is required for your group, 'False' otherwise.
+* **Conference Registration has Food and Beverages** (`conference_registration_has_food_and_beverages`, select_one, optional): Select Yes if you require food and beverages, No otherwise.
+* **Conference Registration has Travel Reimbursement** (`conference_registration_has_travel_reimbursement`, select_one, optional): Select Yes if travel reimbursement is required, 'False' otherwise.
+* **Conference Registration has Meeting Space** (`conference_registration_has_meeting_space`, select_one, optional): Select Yes if you require meeting space, No otherwise.
+* **Conference Registration has Audio Visual Equipment** (`conference_registration_has_audio_visual_equipment`, select_one, optional): Select Yes if you require audio visual equipment, No otherwise.
+* **Conference Registration has Catering** (`conference_registration_has_catering`, select_one, optional): Select Yes if you require catering, No otherwise.

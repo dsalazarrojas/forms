@@ -38,9 +38,9 @@ To complete this form, follow these steps:
 * **Switch Condition** (`switch_condition`, select_multiple, required: false): This field is a dropdown menu with three options: Good, Fair, or Poor. Select the condition of the switch.
 * **Switch Manufacturer** (`switch_manufacturer`, text, required: false): This field is used to enter the manufacturer of the switch.
 * **Switch Make** (`switch_make`, text, required: false): This field is used to enter the make of the switch.
-* **Photo Documentation** (`photo_documentation`, select_multiple, required: false): This field is a dropdown menu with three options: True, False, or N/A. Check if photo documentation is required.
-* **Photo Upload** (`photo_upload`, select_multiple, required: false): This field is a dropdown menu with three options: True, False, or N/A. Check if photo upload is required.
-* **Reporting** (`reporting`, select_multiple, required: false): This field is a dropdown menu with three options: True, False, or N/A. Select if reporting is required.
+* **Photo Documentation** (`photo_documentation`, select_multiple, required: false): This field is a dropdown menu with three options: Yes, No, or N/A. Check if photo documentation is required.
+* **Photo Upload** (`photo_upload`, select_multiple, required: false): This field is a dropdown menu with three options: Yes, No, or N/A. Check if photo upload is required.
+* **Reporting** (`reporting`, select_multiple, required: false): This field is a dropdown menu with three options: Yes, No, or N/A. Select if reporting is required.
 * **Reporting Date** (`reporting_date`, date, required: false): This field is used to enter the date of reporting.
 * **Reporting Status** (`reporting_status`, text, required: false): This field is used to enter the status of reporting.
 * **Comments** (`comments`, text, required: false): This field is used to enter any additional comments.

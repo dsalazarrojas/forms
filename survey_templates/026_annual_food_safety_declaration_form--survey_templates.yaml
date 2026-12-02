@@ -88,7 +88,7 @@ inputSchema:
       options:
       - Yes, Current
       - Expired, Renewing
-      - 'False'
+      - 'No'
       - Not Required
       required: true
     - id: 11
@@ -125,7 +125,7 @@ inputSchema:
       options:
       - Yes, Implemented
       - In Development
-      - 'False'
+      - 'No'
       - Not Required
       required: true
     - id: 14
@@ -136,7 +136,7 @@ inputSchema:
       options:
       - Yes, Regularly
       - Occasionally
-      - 'False'
+      - 'No'
       required: true
     - id: 15
       name: allergen_management
@@ -146,7 +146,7 @@ inputSchema:
       options:
       - Yes, Comprehensive
       - Basic Procedures
-      - 'False'
+      - 'No'
       required: true
     - id: 16
       name: supplier_verification
@@ -156,7 +156,7 @@ inputSchema:
       options:
       - Yes, All Suppliers
       - Some Suppliers
-      - 'False'
+      - 'No'
       required: true
     - id: 17
       name: pest_control
@@ -166,7 +166,7 @@ inputSchema:
       options:
       - Yes, Professional Service
       - Yes, In-House
-      - 'False'
+      - 'No'
       required: true
     - id: 18
       name: last_inspection_date
@@ -205,8 +205,8 @@ inputSchema:
       hint: Any incidents this year?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 22
       name: incident_details
@@ -223,7 +223,7 @@ inputSchema:
       options:
       - Yes, Documented
       - Informal
-      - 'False'
+      - 'No'
       required: true
     - id: 24
       name: declaration_statement
@@ -232,7 +232,7 @@ inputSchema:
       type: select_one
       options:
       - Yes, I Declare
-      - 'False'
+      - 'No'
       required: true
     - id: 25
       name: signature_date

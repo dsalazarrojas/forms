@@ -42,17 +42,17 @@ The Stadium Security Assessment Form is designed to assess the security readines
 * **Location** (Text, Required): Enter the location of the assessment.
 * **Security Readiness** (Select One, Required): Select the security readiness level (High, Medium, or Low).
 * **Security Readiness 2** (Select Multiple, Required): Select the security readiness levels for multiple areas (High, Medium, or Low).
-* **Previous Assessment** (Select One, Optional): Select the status of the previous assessment ('True' or 'False').
-* **Next Assessment** (Select One, Optional): Select the status of the next assessment ('True' or 'False').
-* **Previous Assessment 2** (Select One, Optional): Select the status of the previous assessment 2 ('True' or 'False').
-* **Next Assessment 2** (Select One, Optional): Select the status of the next assessment 2 ('True' or 'False').
+* **Previous Assessment** (Select One, Optional): Select the status of the previous assessment (Yes or No).
+* **Next Assessment** (Select One, Optional): Select the status of the next assessment (Yes or No).
+* **Previous Assessment 2** (Select One, Optional): Select the status of the previous assessment 2 (Yes or No).
+* **Next Assessment 2** (Select One, Optional): Select the status of the next assessment 2 (Yes or No).
 * **Security Readiness 3** (Select One, Required): Select the security readiness level 3 (High, Medium, or Low).
 * **Security Readiness 4** (Select Multiple, Required): Select the security readiness levels 4 (High, Medium, or Low).
 * **Security Readiness 5** (Select One, Required): Select the security readiness level 5 (High, Medium, or Low).
-* **Previous Assessment 3** (Select One, Optional): Select the status of the previous assessment 3 ('True' or 'False').
-* **Next Assessment 3** (Select One, Optional): Select the status of the next assessment 3 ('True' or 'False').
+* **Previous Assessment 3** (Select One, Optional): Select the status of the previous assessment 3 (Yes or No).
+* **Next Assessment 3** (Select One, Optional): Select the status of the next assessment 3 (Yes or No).
 * **Security Readiness 6** (Select One, Required): Select the security readiness level 6 (High, Medium, or Low).
 * **Security Readiness 7** (Select One, Required): Select the security readiness level 7 (High, Medium, or Low).
-* **Next Assessment 4** (Select One, Optional): Select the status of the next assessment 4 ('True' or 'False').
+* **Next Assessment 4** (Select One, Optional): Select the status of the next assessment 4 (Yes or No).
 * **Security Readiness 8** (Select One, Optional): Select the security readiness level 8 (High, Medium, or Low).
 * **Comments** (Text, Optional): Enter any comments about the assessment.

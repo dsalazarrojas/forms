@@ -35,8 +35,8 @@ The Dance Competition Time Off Form is used to collect information about dance e
 * **Rehearsal End Date** (`date`, required/optional): Enter the end date of the rehearsal.
 * **Rehearsal End Time** (`time`, required/optional): Enter the end time of the rehearsal.
 * **Dance Style** (`select_one`, required/optional): Choose the dance style for the event (Ballet, Contemporary, Hip Hop, Jazz, Modern, Other).
-* **Rehearsal Attendance** (`select_multiple`, required/optional): Indicate if you plan to attend the rehearsal (True, False, maybe).
-* **Event Attendance** (`select_multiple`, required/optional): Indicate if you plan to attend the event (True, False, maybe).
+* **Rehearsal Attendance** (`select_multiple`, required/optional): Indicate if you plan to attend the rehearsal (Yes, No, maybe).
+* **Event Attendance** (`select_multiple`, required/optional): Indicate if you plan to attend the event (Yes, No, maybe).
 * **Note** (`note`, required/optional): Enter any additional notes.
 * **Assigned To** (`text`, required/optional): Assign the form to a specific staff member.
 

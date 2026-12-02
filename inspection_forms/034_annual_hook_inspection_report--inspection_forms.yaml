@@ -211,7 +211,7 @@ inputSchema:
       hint: Any heat damage observed?
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes, Minor
       - Yes, Significant
       required: true
@@ -271,8 +271,8 @@ inputSchema:
       hint: Are photos included?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 32
       name: photo_details

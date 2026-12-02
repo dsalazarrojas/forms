@@ -38,7 +38,7 @@ This form is designed to collect essential information from individuals who plan
 *  **Additional Items Desired** (`additional_items`, `select_multiple`, optional): Choose any Additional Items you would like to have available during the event.
 *  **Would You Like to Volunteer** (`volunteer_interest`, `select_one`, required): Choose Yes - Before Event, Yes - During Event, Yes - After Event, or No - Just Attending.
 *  **Preferred Volunteer Tasks** (`volunteer_tasks`, `select_multiple`, optional): Select all that apply from Setup, Cooking, Serving, Cashier, Cleanup, or Greeting.
-*  **Would You Like to Make a Donation** (`donation_interest`, `select_one`, optional): Choose True, False, or Maybe.
+*  **Would You Like to Make a Donation** (`donation_interest`, `select_one`, optional): Choose Yes, No, or Maybe.
 *  **Donation Amount** (`donation_amount`, `number`, optional): Enter the donation amount in dollars.
 *  **How Did You Hear About This Event** (`how_heard`, `select_one`, optional): Choose from Social Media, Flyer/Poster, Word of Mouth, Email Newsletter, Local Newspaper, Community Website, or Other.
 *  **Are You Bringing Friends or Neighbors** (`bring_friends`, `select_one`, optional): Choose True or False.

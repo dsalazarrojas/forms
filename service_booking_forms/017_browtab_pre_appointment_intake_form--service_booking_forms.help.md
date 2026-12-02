@@ -25,7 +25,7 @@ The purpose of this form is to gather information from clients before their appo
 	+ Correction
 ### 7. **Have you had cosmetic tattoos before?**
 * (Have you had cosmetic tattoos before, select one, required): Choose one of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 ### 8. **Current Brow Type**
@@ -50,14 +50,14 @@ The purpose of this form is to gather information from clients before their appo
 * (Current medications, text, not required): If you're currently taking any medications, especially blood thinners or antibiotics, please list them.
 ### 13. **Any history of poor wound healing?**
 * (Any history of poor wound healing, select one, required): Choose one of the options:
-	+ True
+	+ Yes
 	+ False
 	+ Not sure
 ### 14. **Are you pregnant or nursing?**
 * (Are you pregnant or nursing, select one, required): Choose one of the options:
 	+ Yes, pregnant
 	+ Yes, nursing
-	+ False
+	+ No
 ### 15. **Your desired brow look and shape**
 * (Your desired brow look and shape, text, required): Describe your desired brow shape and style, and include reference photos if possible.
 ### 16. **Preferred brow color**

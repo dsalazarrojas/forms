@@ -9,8 +9,8 @@ inputSchema:
       hint: Please select the reasons for your sign out
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 2
       name: confirmation
@@ -18,8 +18,8 @@ inputSchema:
       hint: Please confirm your sign out
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 3
       name: sign_out_time
@@ -41,8 +41,8 @@ inputSchema:
       hint: Please confirm your sign out status
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 6
       name: notes
@@ -57,7 +57,7 @@ inputSchema:
       hint: How often do you sign out?
       type: select_multiple
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Occasionally
       required: false

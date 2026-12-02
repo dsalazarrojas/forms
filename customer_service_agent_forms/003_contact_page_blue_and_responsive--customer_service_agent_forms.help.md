@@ -47,6 +47,6 @@ To complete this form, follow these steps:
 	+ 3
 	+ 4
 	+ 5 (very easy)
-* **Join our monthly product update newsletter?** (`sign_up_newsletter`, `select_one`, optional): If you'd like to stay updated on our services, choose "True" to join our newsletter.
+* **Join our monthly product update newsletter?** (`sign_up_newsletter`, `select_one`, optional): If you'd like to stay updated on our services, choose Yes to join our newsletter.
 
 Please review and fill out the form carefully to ensure that your request is handled efficiently. If you have any questions or need assistance, don't hesitate to contact us.

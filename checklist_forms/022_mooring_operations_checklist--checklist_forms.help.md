@@ -39,16 +39,16 @@ This form is used to document the outcome of mooring operations performed on ves
 	+ Winch
 	+ Mooring
 * **Check for any other issues** (`mooring_operations_checklist_9`, select multiple, optional): Choose all necessary items:
-	+ True
+	+ Yes
 	+ False
 * **Record the result** (`mooring_operations_checklist_10`, select multiple, optional): Choose all necessary items:
-	+ True
+	+ Yes
 	+ False
 * **Mooring operations completed?** (`mooring_operations_checklist_11`, select one, optional): Select one of the options:
-	+ True
+	+ Yes
 	+ False
 * **Mooring operations checklist completed?** (`mooring_operations_checklist_12`, select one, optional): Select one of the options:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

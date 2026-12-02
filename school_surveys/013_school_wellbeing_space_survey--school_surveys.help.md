@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 	+ Better facilities
 	+ Other (please specify)
 * **Support Services**: Are support services available within the wellbeing spaces? Select all that apply.
-	+ True
+	+ Yes
 	+ False
 * **Comments**: If you have any additional comments or suggestions, please provide them here.
 * **E-mail**: Please enter your email address so we can get back to you.

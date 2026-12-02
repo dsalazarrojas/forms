@@ -42,11 +42,11 @@ This form is designed to be completed by patients to provide information and con
 * **Chronic Medical Conditions**: A text field to list any ongoing health conditions.
 	+ A field to list any ongoing health conditions.
 * **Do You Have a Weakened Immune System**: Confirm that you do not have a weakened immune system.
-	+ A select-one field with options: True; False; Unsure.
+	+ A select-one field with options: Yes; No; Unsure.
 * **Are You Pregnant or Breastfeeding**: A select-one field to confirm your pregnancy or breastfeeding status.
 	+ A select-one field with options: Pregnant; Breastfeeding; Neither; Prefer Not to Say.
 * **Have You Had COVID-19 Before**: Confirm that you have not had COVID-19 before.
-	+ A select-one field with options: True; False; Unsure.
+	+ A select-one field with options: Yes; No; Unsure.
 * **Previous COVID-19 Vaccine Doses**: A number field to indicate the number of doses you have received previously.
 	+ A field to enter the number of doses you have received previously.
 * **Final Consent**: A select-one field to confirm that you authorize vaccination and understand the risks and benefits.

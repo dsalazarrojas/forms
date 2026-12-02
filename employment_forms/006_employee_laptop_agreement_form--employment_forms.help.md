@@ -14,17 +14,17 @@ Each field is explained below:
 	+ I am partially responsible for
 	+ I am not responsible for
 *   **I am fully responsible for**: This question asks if the employee is fully responsible for the laptop. The options are:
-	+ True
+	+ Yes
 	+ False
 *   **Laptop Model**: This question asks the employee to select the model of their laptop. The options are:
 	+ Dell
 	+ Lenovo
 	+ HP
 *   **I am responsible for maintenance and repairs**: This question asks if the employee is responsible for maintenance and repairs of the laptop. The options are:
-	+ True
+	+ Yes
 	+ False
 *   **I have read the laptop use policy**: This question asks if the employee has read the laptop use policy. The options are:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

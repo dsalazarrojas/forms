@@ -82,7 +82,7 @@ To complete this form, please follow these steps:
 
 ### 18. Sponsor 
 * **Sponsor** (Select One, required): This question asks about the type of sponsor.
-* **Options:** True, False
+* **Options:** Yes, No
 
 ### 19. Frequency of Sponsorship 
 * **Frequency of Sponsorship** (Select One, required): This question asks about how often the sponsorship occurs.
@@ -90,7 +90,7 @@ To complete this form, please follow these steps:
 
 ### 20. Team Sponsorship 
 * **Team Sponsorship** (Select Multiple, required): This question asks about the team's sponsorship status.
-* **Options:** True, False
+* **Options:** Yes, No
 
 ### 21. Team Sponsorship Visibility Feedback Survey Page 21 
 * **Team Sponsorship Visibility Feedback Survey Page 21** (Select One, required): This question asks about the team's sponsorship status.
@@ -98,15 +98,15 @@ To complete this form, please follow these steps:
 
 ### 22. Team Sponsorship Visibility Feedback Survey Page 23 
 * **Team Sponsorship Visibility Feedback Survey Page 23** (Select One, required): This question asks about the team's sponsorship status.
-* **Options:** True, False
+* **Options:** Yes, No
 
 ### 23. Team Sponsorship Visibility Feedback Survey Page 24 
 * **Team Sponsorship Visibility Feedback Survey Page 24** (Select One, required): This question asks about the team's sponsorship status.
-* **Options:** True, False
+* **Options:** Yes, No
 
 ### 24. Team Sponsorship Visibility Feedback Survey Page 25 
 * **Team Sponsorship Visibility Feedback Survey Page 25** (Select One, required): This question asks about the team's sponsorship status.
-* **Options:** True, False
+* **Options:** Yes, No
 
 ## Tips
 

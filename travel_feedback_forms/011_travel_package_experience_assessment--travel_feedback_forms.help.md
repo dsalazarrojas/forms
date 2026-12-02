@@ -41,7 +41,7 @@ To complete this form, simply follow these steps:
 	* Enter the time you traveled, if applicable.
 ### 11. **Travel Agent Involved** (`travel_agent`, `select_one`, required: false)
 	* Indicate whether a travel agent was involved in your travel arrangements. Options are:
-		+ True
+		+ Yes
 		+ False
 ### 12. **Accommodation Type** (`accommodation_type`, `select_multiple`, required: false)
 	* Select all types of accommodation you used during your travel. Options are:

@@ -24,14 +24,14 @@ To complete this form, follow these steps:
 
 * **Evaluation Period** (`evaluation_period`, date, required): Enter the date of the evaluation period.
 * **Nurse Educator** (`nurse_educator`, text, optional): Enter the name of the nurse educator you worked with.
-* **Have you worked with this preceptor before?** (`worked_with_preceptor`, select_one, optional): Select "True" if you have worked with the preceptor before, "False" otherwise.
-* **Are you a Program Coordinator?** (`program_coordinator`, select_one, optional): Select "True" if you are a Program Coordinator, "False" otherwise.
+* **Have you worked with this preceptor before?** (`worked_with_preceptor`, select_one, optional): Select Yes if you have worked with the preceptor before, No otherwise.
+* **Are you a Program Coordinator?** (`program_coordinator`, select_one, optional): Select Yes if you are a Program Coordinator, No otherwise.
 * **How often are evaluations performed for this program?** (`evaluation_frequency`, select_one, optional): Choose how often evaluations are performed for this program (Daily, Weekly, or Monthly).
 * **What is the evaluation due date?** (`evaluation_due_date`, date, required): Enter the date by which the evaluation is due.
 * **What are your evaluation comments for this feedback?** (`evaluation_comments`, text, optional): Provide comments on your evaluation.
 * **What rating would you give to this program?** (`evaluation_rating`, number, optional): Rate the program by entering a number.
 * **What are your next evaluation plans?** (`next_evaluation`, date, optional): Enter the date for your next evaluation.
-* **How often will you evaluate this program?** (`evaluation_frequency_2`, select_one, optional): Select "True" if you will evaluate this program again, "False" otherwise.
+* **How often will you evaluate this program?** (`evaluation_frequency_2`, select_one, optional): Select Yes if you will evaluate this program again, No otherwise.
 * **What are your evaluation comments?** (`evaluation_comments_2`, text, optional): Provide additional comments on your evaluation.
 * **Evaluation Rating 2** (`evaluation_rating_2`, number, optional): Rate the program again by entering a number.
 

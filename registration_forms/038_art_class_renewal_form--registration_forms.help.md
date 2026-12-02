@@ -58,7 +58,7 @@ To complete this form, follow these steps:
 	+ Have not met goals
 	+ Goals changed
 * **Do you want to renew the same class**: Please select whether you want to renew the same class:
-	+ 'True'
+	+ Yes
 	+ No - different class
 	+ Unsure
 * **Preferred Next Class or Level**: Please select your preferred next class or level:

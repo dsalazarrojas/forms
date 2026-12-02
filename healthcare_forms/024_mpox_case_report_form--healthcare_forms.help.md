@@ -29,7 +29,7 @@ To complete this form, follow these steps:
 	+ Fatal
 	+ Unknown
 * **Contact Trace** (id: 11, type: select_multiple, required: false): Indicate if contact tracing was completed:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Reporting Unit** (id: 12, type: select_one, required: false): Select the reporting unit where the case was reported:
@@ -41,12 +41,12 @@ To complete this form, follow these steps:
 * **Reported By** (id: 13, type: text, required: false): Enter the name of the person who reported the case.
 * **Reporting Date** (id: 14, type: date, required: false): Enter the date when the case was reported.
 * **Case Closed** (id: 15, type: select_one, required: false): Indicate if the case is closed:
-	+ True
+	+ Yes
 	+ False
 * **Case Closed Date** (id: 16, type: date, required: false): Enter the date when the case was closed.
 * **Additional Notes** (id: 17, type: text, required: false): Enter any additional information about the case.
 * **Contact Trace Completed** (id: 18, type: select_multiple, required: false): Indicate if contact tracing was completed:
-	+ True
+	+ Yes
 	+ False
 	+ Unknown
 * **Contact Trace Completed Date** (id: 19, type: date, required: false): Enter the date when contact tracing was completed.

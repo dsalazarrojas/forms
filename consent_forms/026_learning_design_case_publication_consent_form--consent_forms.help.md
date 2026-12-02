@@ -17,8 +17,8 @@ The Learning Design Case Publication Consent Form is a required document that he
 * **Form Title** (text, optional): Enter a brief and descriptive title for the form that will be published.
 * **Category** (select_one, optional): Select a category from the dropdown menu that best describes the form's purpose.
 * **Description** (text, optional): Provide a detailed description of the form.
-* **Anonymous Release** (select_multiple, optional): Check **True** to remove your name when the form is published.
-* **Optional** (select_one, optional): If you choose **Anonymous Release**, select **True** or **False** to determine if your contact information is visible when the form is published.
+* **Anonymous Release** (select_multiple, optional): Check **Yes** to remove your name when the form is published.
+* **Optional** (select_one, optional): If you choose **Anonymous Release**, select **Yes** or **No** to determine if your contact information is visible when the form is published.
 * **Email** (email, optional): Enter your email address if you want your contact information to be visible in the published form.
 * **Phone** (text, optional): Enter your phone number if you want your contact information to be visible in the published form.
 * **Notes** (note, optional): Add any additional notes about your form.

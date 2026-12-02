@@ -13,7 +13,7 @@ The Veterinary Hospital Treatment Form is used to record information about a pet
 * **Date** (Required): The date of the pet's treatment is essential for tracking the pet's medical history.
 * **Pet Name** (Required): The pet's name with a dash (e.g., "Buddy - Dog") is required for identification purposes.
 * **Pet Weight** (Required): The pet's weight is necessary for determining the correct dosage and treatment plan.
-* **Monitoring Tracker** (Optional): If the pet is being monitored for any conditions, select "True" to indicate that monitoring is required. If not, select "False".
+* **Monitoring Tracker** (Optional): If the pet is being monitored for any conditions, select Yes to indicate that monitoring is required. If not, select "False".
 * **Complications** (Optional): Describe any complications that arose during the treatment process, which will help us provide better care and follow-up.
 
 ## Tips

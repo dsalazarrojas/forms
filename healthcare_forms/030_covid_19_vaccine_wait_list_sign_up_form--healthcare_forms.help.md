@@ -45,10 +45,10 @@ To complete this form, please follow these steps:
 * **Previous COVID-19 Vaccine Doses** (`waitlist_previous_doses`, integer, required): Enter the number of doses you have previously received.
 * **Vaccine Type if Previously Vaccinated** (`waitlist_vaccine_type`, select_one, optional): Select the type of vaccine you received if you have been vaccinated.
 * **Previous COVID-19 Infection** (`waitlist_had_covid`, select_one, required): Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
-* **Date of COVID-19 Infection** (`waitlist_covid_date`, date, optional): If you selected "True" for the previous question, enter the date of your COVID-19 infection.
+* **Date of COVID-19 Infection** (`waitlist_covid_date`, date, optional): If you selected Yes for the previous question, enter the date of your COVID-19 infection.
 * **Preferred Contact Method** (`waitlist_contact_preference`, select_one, required): Select one of the following:
 	+ Email
 	+ Phone Call

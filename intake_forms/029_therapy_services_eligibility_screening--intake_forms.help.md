@@ -17,7 +17,7 @@ This form is used to gather information from clients who are interested in seeki
 * **Available Dates and Times** (`dates_and_times`, date, optional): Please provide the dates and times that you are available to attend therapy sessions.
 * **Preferred Time** (`preferred_time`, time, optional): Please indicate your preferred time for therapy sessions.
 * **Medical History** (`medical_history`, note, optional): Please provide any relevant medical history or concerns.
-* **Do you have any medical conditions?** (`medical_condition`, select_one, optional): Answer "True" if you have any medical conditions that may impact your therapy sessions.
+* **Do you have any medical conditions?** (`medical_condition`, select_one, optional): Answer Yes if you have any medical conditions that may impact your therapy sessions.
 * **Current Medications** (`medications`, text, optional): Please list any current medications you are taking.
 * **Have you had any major medical procedures?** (`medical_procedure`, select_multiple, optional): Check all that apply, such as Surgery, Chemotherapy, or Radiotherapy.
 * **Emergency Contact** (`emergency_contact`, text, optional): If you have an emergency contact, please list their name, phone number, and relationship.

@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 	+ Not Sure
 * **Health Declaration** (`health_declaration`): Provide a brief health declaration, including any relevant medical information.
 * **Vaccination Status** (`vaccination_status`): Select your current vaccination status:
-	+ False
+	+ No
 	+ Partially Vaccinated
 	+ Fully Vaccinated
 * **Test Result** (`test_result`): Select your current test result:

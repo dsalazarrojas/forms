@@ -94,7 +94,7 @@ To complete this form, follow these steps:
 	+ Bank Transfer
 	+ Online Payment
 * **Have You Played In Bocce Leagues Before** (`prior_league_experience`, select_one, required): Select if you have played in Bocce leagues before:
-	+ True
+	+ Yes
 	+ False
 	+ Competitive only
 	+ Casual only

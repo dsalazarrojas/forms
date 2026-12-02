@@ -210,8 +210,8 @@ inputSchema:
       hint: Any DUI in past 5 years
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 26
       name: coverage_preferences
@@ -251,7 +251,7 @@ inputSchema:
       hint: Will others drive this vehicle
       type: select_one
       options:
-      - 'False'
+      - 'No'
       - Yes spouse
       - Yes children
       - Yes other

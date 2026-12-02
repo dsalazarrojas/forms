@@ -30,8 +30,8 @@ inputSchema:
       hint: Permission to use photo in camp communications
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 5
       name: photo_description
@@ -67,8 +67,8 @@ inputSchema:
       hint: Whether parent or guardian was informed
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 10
       name: additional_notes

@@ -24,7 +24,7 @@ To complete this form, follow these steps:
     * Type: `select_multiple` with options: `9:00 am - 10:00 am, 10:00 am - 11:00 am, 11:00 am - 12:00 pm`
     * Mandatory: Not mandatory
 * **Visit Campus**: Choose whether you want to visit the campus.
-    * Type: `select_one` with options: `True, False`
+    * Type: `select_one` with options: `Yes, No`
     * Mandatory: Not mandatory
 * **Booking Status**: Choose the booking status of your time slot.
     * Type: `select_one` with options: `Available, Not Available`

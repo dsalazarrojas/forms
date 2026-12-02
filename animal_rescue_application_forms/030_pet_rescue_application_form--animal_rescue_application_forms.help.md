@@ -22,7 +22,7 @@ This form is used for pet rescue applications. The purpose of this form is to co
 * **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the pet's owner or fosterer.
 * **Address** (`address`, text, optional): Enter the address of the pet's owner or fosterer.
 * **Adoption Date** (`adoption_date`, date, optional): Enter the date when the pet was adopted or is expected to be adopted.
-* **Available for Adoption** (`available_for_adoption`, select_one, optional): Answer "True" if the pet is available for adoption. 
+* **Available for Adoption** (`available_for_adoption`, select_one, optional): Answer Yes if the pet is available for adoption. 
 * **Adoption Status** (`adoption_status`, select_one, optional): Answer "Active" if the pet is currently available for adoption, or "Inactive" if it is not.
 * **Adoption Reason** (`adoption_reason`, text, optional): Briefly describe the reason the pet is available for adoption.
 

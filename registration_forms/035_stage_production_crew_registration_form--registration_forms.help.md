@@ -61,11 +61,11 @@ To complete this form, follow these steps:
 * **Stage Production Crew Registration Form Backstage Details**: Enter any additional details about the backstage.
 	+ Optional field.
 * **Stage Production Crew Registration Form Front of House**: Select whether you will be working front of house.
-	+ Options include True and False.
+	+ Options include Yes and No.
 * **Stage Production Crew Registration Form Back of House**: Select whether you will be working back of house.
-	+ Options include True and False.
+	+ Options include Yes and No.
 * **Stage Production Crew Registration Form Stage Equipment**: Select whether you will be working with stage equipment.
-	+ Options include True and False.
+	+ Options include Yes and No.
 * **Stage Production Crew Registration Form Other Equipment**: Enter any additional information about other equipment.
 	+ Optional field.
 

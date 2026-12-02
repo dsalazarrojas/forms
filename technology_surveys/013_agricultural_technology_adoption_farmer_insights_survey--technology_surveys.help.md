@@ -23,11 +23,11 @@ This survey aims to collect information on your experiences, perceptions, and op
 * **Main barriers to adoption**: If you have difficulty adopting new technologies, please describe the main challenges you face. (e.g., cost, training, availability, trust, or other)
 * **Perceived benefits**: If you are using new technologies, please list the benefits you perceive from their use (e.g., productivity, cost savings, labor reduction, or quality)
 * **Interest in training or demonstration**: Indicate if you would be interested in hands-on training or demonstration of new technologies. Please select:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Interest in financing options for technology**: Indicate if you would consider accessing credit to adopt new technologies. Please select:
-	+ True
+	+ Yes
 	+ False
 * **Additional comments**: Provide any other feedback or comments you may have on technology adoption.
 

@@ -23,11 +23,11 @@ The Fashion Show Leave of Absence Request form is designed to allow employees to
 * **Role** (Role, text, optional): Enter your role in the Fashion Show, e.g., producer, coordinator.
 * **Shift** (Shift, text, optional): Enter the shift you will be working, e.g., morning, afternoon.
 * **Supervisor** (Supervisor, select_one, optional): Select your supervisor, options: Producer, Coordinator, Manager.
-* **Notify Supervisor** (Notify Supervisor, select_multiple, optional): If you are working during work hours, select 'True' to notify your supervisor.
+* **Notify Supervisor** (Notify Supervisor, select_multiple, optional): If you are working during work hours, select Yes to notify your supervisor.
 * **Notes** (Notes, note, optional): Enter any additional notes about your leave request.
 * **Email** (Email, email, optional): Enter your email for contact purposes.
 * **Phone** (Phone, text, optional): Enter your phone number for contact purposes.
-* **Event Staff** (Event Staff, select_multiple, optional): If you are working on the event, select 'True'.
+* **Event Staff** (Event Staff, select_multiple, optional): If you are working on the event, select Yes.
 * **Time Off** (Time Off, number, optional): Enter the number of hours you will be taking off during the event.
 * **Approved** (Approved, select_multiple, optional): This field will be populated automatically after your request has been approved or rejected by your supervisor.
 

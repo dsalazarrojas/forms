@@ -39,7 +39,7 @@ This form is designed to gather informed consent from patients before administer
 * **Risks and Benefits** (page 5): This section provides an overview of the potential risks and benefits associated with the procedure.
 * **Have the Risks Been Explained to You** (page 5): Select 'True' if the risks have been explained to you.
 * **Have the Benefits Been Explained to You** (page 5): Select 'True' if the benefits have been explained to you.
-* **Have Alternative Options Been Explained** (page 5): Select 'True' if alternative options have been explained to you.
+* **Have Alternative Options Been Explained** (page 5): Select Yes if alternative options have been explained to you.
 * **Consent** (page 6): Sign and date the form to indicate your consent to the administration of contrast agents.
 * **Signature Date** (page 6): Enter the date of your signature in the format mm/dd/yyyy.
 * **Witness Name** (page 6): Enter the name of the healthcare provider witness.

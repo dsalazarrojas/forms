@@ -17,7 +17,7 @@ To complete this form, simply select the relevant answers to each field, and typ
 	+ Yes
 	+ No
 * **Medical Attention Needed** (`Medical Attention Needed`, `select_one`, required/optional): Indicate if the employee will need medical attention as a result of the incident:
-	+ True
+	+ Yes
 	+ False
 * **Reported By** (`Reported By`, `text`, required/optional): Provide the name and title of the person reporting the incident, if different from the employee who experienced the incident.
 * **Reporting Manager** (`Reporting Manager`, `text`, required/optional): Provide the name and title of the manager who should be informed about the incident, if different from the person reporting.

@@ -27,7 +27,7 @@ To complete this form, follow these steps:
 	+ Unknown Medical Condition
 * **Patient Medical History (page 5)** (`patient_medical_history`, note, required: false): Write any relevant medical history or concerns.
 * **Interested in Vaccine (page 6)** (`vaccine_interest`, select_one, required: false): Indicate if the patient is interested in receiving a vaccine.
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Patient Symptoms (page 7)** (`patient_symptoms`, select_multiple, required: false): Select any current symptoms the patient is experiencing.
@@ -37,7 +37,7 @@ To complete this form, follow these steps:
 	+ Fatigue
 	+ Headache
 * **Medical Travel History (page 8)** (`medical_travel_history`, select_one, required: false): Answer whether the patient has a history of medical travel.
-	+ False
+	+ No
 	+ True
 * **Medical Conditions Present (page 9)** (`medical_conditions_present`, select_multiple, required: false): Select any current medical conditions the patient is managing.
 	+ High Blood Pressure
@@ -48,7 +48,7 @@ To complete this form, follow these steps:
 	+ Vaccinated
 * **Medical Device Use (page 11)** (`medical_device_use`, select_multiple, required: false): Indicate if the patient uses any medical devices.
 	+ None
-	+ True
+	+ Yes
 
 ## Tips
 - Please answer all questions accurately and thoroughly to ensure the patient receives proper medical attention.

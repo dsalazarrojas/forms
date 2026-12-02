@@ -38,7 +38,7 @@ To complete this form, follow these steps:
 **Other Contact** (`other_contact`, text, optional): If you selected "Other (Specify)" above, enter your preferred contact method here.
 
 ### 10. Program Organizer
-**Program Organizer** (`program_organizer`, select_one, optional): Confirm if you are a program organizer. Select "True" to confirm.
+**Program Organizer** (`program_organizer`, select_one, optional): Confirm if you are a program organizer. Select Yes to confirm.
 
 ### 11. Follow Up
 **Follow Up** (`follow_up`, number, optional): Enter a number to allow us to follow up with you, if necessary.

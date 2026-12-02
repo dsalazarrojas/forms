@@ -24,7 +24,7 @@ To complete this form, follow these steps:
 9. **Step 9: Notes** (`notes`): This field is for any incidents or observations recorded during the activity.
    - Enter any relevant notes or incidents that occurred during the activity.
 10. **Step 10: Supervisor Signature Required** (`signature_required`): This field is for indicating if a supervisor's signature is needed for the form.
-   - Choose from options: **True** or **False**.
+   - Choose from options: **Yes** or **No**.
 
 ## Field-by-Field Explanation
 

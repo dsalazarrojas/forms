@@ -22,7 +22,7 @@ To complete this form, simply fill in the required fields with your information 
 * **Job satisfaction** (`job_satisfaction`, select multiple, optional): Rate your satisfaction with your job: Satisfied, Unsatisfied, or Neutral.
 * **Feedback frequency** (`feedback_frequency`, select multiple, optional): Indicate how often you provide feedback: Often, Occasionally, Rarely, or Never.
 * **Type of feedback** (`feedback_type`, select multiple, optional): Choose the type of feedback you provide: Positive, Negative, or Neutral.
-* **Follow-up** (`follow_up`, select one, optional): Indicate if you want to be followed up: 'True', 'False', or Maybe.
+* **Follow-up** (`follow_up`, select one, optional): Indicate if you want to be followed up: Yes, No, or Maybe.
 * **Follow-up timeframe** (`follow_up_timeframe`, select multiple, optional): Choose the timeframe for follow-up: Immediately, Within a day or two, Within a week or two, Within a month or so, or Never.
 * **Follow-up method** (`follow_up_method`, select one, optional): Choose the method for follow-up: Phone, Email, In-person, Video call, or None.
 * **Follow-up comments** (`follow_up_comments`, text, optional): Provide any comments for follow-up.

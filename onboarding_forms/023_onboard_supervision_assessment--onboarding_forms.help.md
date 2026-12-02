@@ -20,27 +20,27 @@ This form is used to assess the onboarding process for new hires, collecting fee
 15. Enter any comments about the onboarding process in the "Onboarding Process Comments" field.
 
 ## Field-by-Field Explanation
-* **Onboarding Status** (Required/Optional: False): Choose the current status of the onboarding process for the new hire.
-* **Feedback** (Required/Optional: False): Select any feedback the new hire received during the onboarding process.
-* **New Hire Survey** (Required/Optional: True): Choose the area where the new hire received the most feedback on the onboarding process.
-* **Date of Joining** (Required/Optional: False): Record the date the new hire started.
-* **Supervision** (Required/Optional: False): Enter any information about the supervision received by the new hire.
-* **Communication Channels** (Required/Optional: False): Select any communication methods used with the new hire.
-* **Communication Frequency** (Required/Optional: False): Enter the frequency of communication with the new hire.
-* **Job Expectations** (Required/Optional: False): Enter any comments or feedback about job expectations.
-* **Job Satisfaction** (Required/Optional: False): Rate your satisfaction with the job.
-* **Supervisor Satisfaction** (Required/Optional: False): Rate your supervisor's satisfaction with the job.
-* **Supervisor Feedback** (Required/Optional: False): Enter any comments or feedback about the supervisor's feedback.
-* **New Hire Survey Comments** (Required/Optional: False): Enter any comments or feedback about the new hire survey.
-* **Onboarding Issues** (Required/Optional: False): Enter any issues or problems with the onboarding process.
-* **Onboarding Recommendations** (Required/Optional: False): Enter any suggestions or recommendations on how to improve the onboarding process.
-* **Communication Issues** (Required/Optional: False): Enter any issues or problems with communication.
-* **Supervision Issues** (Required/Optional: False): Enter any issues or problems with supervision.
-* **Onboarding Comments** (Required/Optional: False): Enter any comments about the onboarding process.
-* **Overall Satisfaction** (Required/Optional: False): Rate your overall satisfaction with the job.
-* **Overall Satisfaction Comments** (Required/Optional: False): Enter any comments about your overall satisfaction with the job.
-* **Supervisor Communication** (Required/Optional: False): Enter any comments about the communication with the supervisor.
-* **Communication Frequency Comments** (Required/Optional: False): Enter any comments about the communication frequency with the supervisor.
-* **Job Expectations Comments** (Required/Optional: False): Enter any comments about the job expectations.
-* **Onboarding Process Improvements** (Required/Optional: False): Enter any comments or suggestions on how to improve the onboarding process.
-* **Onboarding Process Comments** (Required/Optional: False): Enter any comments about the onboarding process.
+* **Onboarding Status** (Required/Optional: No): Choose the current status of the onboarding process for the new hire.
+* **Feedback** (Required/Optional: No): Select any feedback the new hire received during the onboarding process.
+* **New Hire Survey** (Required/Optional: Yes): Choose the area where the new hire received the most feedback on the onboarding process.
+* **Date of Joining** (Required/Optional: No): Record the date the new hire started.
+* **Supervision** (Required/Optional: No): Enter any information about the supervision received by the new hire.
+* **Communication Channels** (Required/Optional: No): Select any communication methods used with the new hire.
+* **Communication Frequency** (Required/Optional: No): Enter the frequency of communication with the new hire.
+* **Job Expectations** (Required/Optional: No): Enter any comments or feedback about job expectations.
+* **Job Satisfaction** (Required/Optional: No): Rate your satisfaction with the job.
+* **Supervisor Satisfaction** (Required/Optional: No): Rate your supervisor's satisfaction with the job.
+* **Supervisor Feedback** (Required/Optional: No): Enter any comments or feedback about the supervisor's feedback.
+* **New Hire Survey Comments** (Required/Optional: No): Enter any comments or feedback about the new hire survey.
+* **Onboarding Issues** (Required/Optional: No): Enter any issues or problems with the onboarding process.
+* **Onboarding Recommendations** (Required/Optional: No): Enter any suggestions or recommendations on how to improve the onboarding process.
+* **Communication Issues** (Required/Optional: No): Enter any issues or problems with communication.
+* **Supervision Issues** (Required/Optional: No): Enter any issues or problems with supervision.
+* **Onboarding Comments** (Required/Optional: No): Enter any comments about the onboarding process.
+* **Overall Satisfaction** (Required/Optional: No): Rate your overall satisfaction with the job.
+* **Overall Satisfaction Comments** (Required/Optional: No): Enter any comments about your overall satisfaction with the job.
+* **Supervisor Communication** (Required/Optional: No): Enter any comments about the communication with the supervisor.
+* **Communication Frequency Comments** (Required/Optional: No): Enter any comments about the communication frequency with the supervisor.
+* **Job Expectations Comments** (Required/Optional: No): Enter any comments about the job expectations.
+* **Onboarding Process Improvements** (Required/Optional: No): Enter any comments or suggestions on how to improve the onboarding process.
+* **Onboarding Process Comments** (Required/Optional: No): Enter any comments about the onboarding process.

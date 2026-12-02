@@ -66,31 +66,31 @@ The National Policy Reforms Poll is a survey designed to gather responses on nat
 * **response_other_2** (Page 16, Text): Enter any other information that is not covered in the previous questions.
 * **note** (Page 17, Note): Enter any additional comments or notes you may have.
 * **national_survey** (Page 18, Select One): Choose whether national policies are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **regional_survey** (Page 19, Select Multiple): Choose the regional policies that are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **local_survey** (Page 20, Select One): Choose the local policies that are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **state_survey** (Page 21, Select Multiple): Choose the state policies that are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **county_survey** (Page 22, Select Multiple): Choose the county policies that are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **national_survey_2** (Page 23, Select Multiple): Choose the national policies that are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **regional_survey_2** (Page 24, Select Multiple): Choose the regional policies that are a priority.
-	+ True
+	+ Yes
 	+ False
 	+ prefer not to answer
 * **other_comments** (Page 25, Text): Enter any other comments or suggestions you may have.

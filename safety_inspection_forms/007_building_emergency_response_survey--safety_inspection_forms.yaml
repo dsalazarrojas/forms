@@ -54,7 +54,7 @@ inputSchema:
       options:
       - Yes, Clearly
       - Somewhat
-      - 'False'
+      - 'No'
       - Unsure
       required: true
     - id: 7
@@ -65,7 +65,7 @@ inputSchema:
       options:
       - Yes, Recently
       - Yes, Long Ago
-      - 'False'
+      - 'No'
       required: true
     - id: 8
       name: drill_effectiveness
@@ -95,8 +95,8 @@ inputSchema:
       hint: Do you require special accommodations
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Unsure
       required: true
     - id: 11
@@ -116,8 +116,8 @@ inputSchema:
       hint: Relevant to emergency response
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: false
     - id: 13
       name: confidence_level

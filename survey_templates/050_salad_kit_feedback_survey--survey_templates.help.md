@@ -47,7 +47,7 @@ To complete this survey, follow these steps:
 
 ### Would Recommend
 * **Would Recommend**: This field allows you to choose if you would recommend the product. Please choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 
 ### Additional Comments

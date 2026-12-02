@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 	+ Very much
 	+ Extremely much
 * **Do you snore?** (`snore`, select_one, optional): Indicate if you snore:
-	+ False
+	+ No
 	+ True
 * **Sleep turbulence** (`sleep_turbulence`, note, optional): Provide any notes about your sleep experiences, such as frequency of sleep disruptions.
 * **Medication** (`medication`, select_one, optional): Select if you take any medication for sleep:
@@ -47,7 +47,7 @@ To complete this form, follow these steps:
 	+ Sleep apnea
 	+ Other
 * **Medical treatments** (`medical_treatments`, select_one, optional): Indicate if you receive any medical treatments for sleep:
-	+ True
+	+ Yes
 	+ None
 
 Note: If you have any further questions or concerns, please consult with a healthcare professional. This form is not a substitute for professional medical advice.

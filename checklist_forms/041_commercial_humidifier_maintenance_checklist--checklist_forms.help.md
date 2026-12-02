@@ -134,7 +134,7 @@ This form is designed to guide service technicians in performing regular mainten
 * **-- Maintenance Performed --**: A section header.
 * **Filter Replaced**: Was filter replaced?
 	+ Type: Select One
-	+ Options: True, False, Not Applicable
+	+ Options: Yes, No, Not Applicable
 	+ Required: Yes
 	+ Hint: Was filter replaced.
 * **System Cleaned**: Was system cleaned?

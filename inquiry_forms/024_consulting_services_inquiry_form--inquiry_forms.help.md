@@ -46,7 +46,7 @@ To complete this form, follow these steps:
 * **Budget Range** (`budget_range`, select_one, optional): Estimate your budget range (if applicable).
 * **Decision Timeframe** (`decision_timeframe`, select_one, optional): Determine when you will decide on the project (if applicable).
 * **Decision Makers** (`decision_makers`, text, optional): Identify who will be involved in the decision-making process (if applicable).
-* **Have You Used Consultants Before** (`previous_consulting`, select_one, optional): Select "True" if you have used consulting services before.
+* **Have You Used Consultants Before** (`previous_consulting`, select_one, optional): Select Yes if you have used consulting services before.
 * **How Did You Hear About Us** (`how_did_you_hear`, select_one, optional): Choose how you heard about us (if applicable).
 * **Referred By** (`referral_source`, text, optional): Identify who referred you (if applicable).
 * **Preferred Contact Method** (`preferred_contact_method`, select_one, required): Choose the preferred method of contact.

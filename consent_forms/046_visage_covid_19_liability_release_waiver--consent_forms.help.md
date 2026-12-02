@@ -16,8 +16,8 @@ To complete this form, follow these steps:
 
 ## Field-by-Field Explanation
 * **General Informations** (`general_informations`, `text`, optional): This field is a free-text field where you can enter any information you feel is relevant to your participation in the study or program.
-* **I have been exposed to COVID-19** (`consent_1`, `select_one`, optional): Answer this question with either "True" or "False" based on your current status.
-* **I am currently positive for COVID-19** (`consent_2`, `select_one`, optional): Answer this question with either "True" or "False" based on your current status.
+* **I have been exposed to COVID-19** (`consent_1`, `select_one`, optional): Answer this question with either Yes or No based on your current status.
+* **I am currently positive for COVID-19** (`consent_2`, `select_one`, optional): Answer this question with either Yes or No based on your current status.
 * **Do you have any of these symptoms?** (`symptoms`, `select_multiple`, optional): Select all the symptoms that you currently experience.
 	+ **Fever**
 	+ **Cough**
@@ -32,8 +32,8 @@ To complete this form, follow these steps:
 * **Detail** (`medical_condition_detail`, `text`, optional): If you selected a medical condition in the previous field, provide additional details about your condition here.
 * **Contact Information** (`contact_info`, `text`, optional): Enter your contact information here (e.g., phone number, email).
 * **Emergency Contact** (`emergency_contact`, `text`, optional): Enter the name and contact information of your emergency contact.
-* **I am consenting to participate in this study** (`consent_3`, `select_one`, optional): Answer this question with either "True" or "False" based on your consent to participate.
-* **I am consenting to share information with VISAGE** (`consent_4`, `select_one`, optional): Answer this question with either "True" or "False" based on your consent to share information with VISAGE.
+* **I am consenting to participate in this study** (`consent_3`, `select_one`, optional): Answer this question with either Yes or No based on your consent to participate.
+* **I am consenting to share information with VISAGE** (`consent_4`, `select_one`, optional): Answer this question with either Yes or No based on your consent to share information with VISAGE.
 
 ## Tips
 * Answer all questions truthfully and accurately.

@@ -40,7 +40,7 @@ This form is designed to gather essential information about your skin type, conc
 	+ Dull complexion
 	+ Uneven texture
 * **Have you had chemical peels before?** (`previous_peels`, select_one, required): Please select one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Type of peel you are interested in** (`peel_type_interest`, select_one, required): Please select one of the following options:
@@ -50,7 +50,7 @@ This form is designed to gather essential information about your skin type, conc
 	+ Combination
 	+ Unsure
 * **Do you currently use retinoids?** (`retinoid_use`, select_one, required): Please select one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Recently stopped
 * **Do you use daily sun protection?** (`sun_protection`, select_one, required): Please select one of the following options:
@@ -60,7 +60,7 @@ This form is designed to gather essential information about your skin type, conc
 	+ Rarely
 	+ Never
 * **Have you had other skin procedures in the last 6 months?** (`recent_procedures`, select_one, required): Please select one of the following options:
-	+ True
+	+ Yes
 	+ False
 * **If yes, please describe** (`procedure_details`, text, optional): Please provide more information about the procedure.
 * **Do you have any medical conditions we should know about?** (`medical_conditions`, text, optional): Please provide more information about any medical conditions.
@@ -73,7 +73,7 @@ This form is designed to gather essential information about your skin type, conc
 * **Please describe your allergies** (`allergy_details`, text, optional): Please provide more information about your allergies.
 * **Current medications** (`medications`, text, optional): Please list any current medications.
 * **Do you have realistic expectations for the results?** (`realistic_expectations`, select_one, required): Please select one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Need more information
 * **Are you aware of potential downtime requirements?** (`downtime_expectations`, select_one, required): Please select one of the following options:

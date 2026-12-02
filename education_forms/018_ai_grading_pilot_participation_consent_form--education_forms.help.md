@@ -41,7 +41,7 @@ The AI Grading Pilot Participation Consent Form is designed to collect informati
 	+ I understand I can withdraw from the pilot at any time without academic penalty.
 	+ Other
 * **Would you like to receive the final summary report of this pilot?** (`research_feedback_optin`, `select_one`, optional): Choose if you want to receive a summary report.
-	+ True
+	+ Yes
 	+ False
 * **Academic Integrity Acknowledgment** (`academic_integrity_promise`, `select_one`, required): Confirm your understanding of the academic integrity policies.
 	+ I understand that this pilot does not change the existing academic integrity policies of the institution.

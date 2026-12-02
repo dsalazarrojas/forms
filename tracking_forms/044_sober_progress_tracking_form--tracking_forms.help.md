@@ -9,7 +9,7 @@ This form is designed to track progress in recovery, monitoring changes in behav
 4. Enter the "Challenge" field to describe any obstacles or difficulties encountered.
 5. Enter the "Goal" field to set and document your short-term goals.
 6. Select the "Support System" field to indicate your current support system, such as a support group or sponsor.
-7. Select "Relapse" to indicate if you have relapsed, with options for "True" or "False".
+7. Select "Relapse" to indicate if you have relapsed, with options for Yes or No.
 8. Enter the "Next Appointment" field to schedule the next appointment with your treatment provider.
 9. Select the "Next Appointment Time" field to schedule the next appointment time.
 
@@ -20,6 +20,6 @@ This form is designed to track progress in recovery, monitoring changes in behav
 * **Challenge** (`challenge`, text, required: false): Describe any obstacles or difficulties encountered.
 * **Goal** (`goal`, text, required: false): Set and document your short-term goals.
 * **Support System** (`support_system`, select_multiple, required: false): Select your current support system, such as "Support Groups", "Sponsor", "Therapist".
-* **Relapse** (`relapse`, select_one, required: false): Indicate if you have relapsed, with options for "True" or "False".
+* **Relapse** (`relapse`, select_one, required: false): Indicate if you have relapsed, with options for Yes or No.
 * **Next Appointment** (`next_appointment`, date, required: false): Schedule the next appointment with your treatment provider.
 * **Next Appointment Time** (`next_appointment_time`, time, required: false): Schedule the next appointment time.

@@ -16,7 +16,7 @@ To complete this form, follow these steps:
 	* Not attending
 	* Maybe
 8. If bringing a guest, select **Will you bring a plus one?**:
-	* True
+	* Yes
 	* False
 9. If you have any **Dietary needs** (Allergies or restrictions), enter them
 10. If you have a **Message for the host**, enter it (optional)

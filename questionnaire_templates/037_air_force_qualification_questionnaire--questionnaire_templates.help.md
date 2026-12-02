@@ -27,7 +27,7 @@ The Air Force Qualification Questionnaire is a comprehensive form designed to as
 ### 4. Highest Education Level (Required: True)
 * **Highest Education Level**: Choose your highest level of education completed or in progress, such as "High School Diploma", "GED", "Some College", "Associate's Degree", "Bachelor's Degree", or "Master's Degree or higher".
 
-### 5. ASVAB Score (Optional: False)
+### 5. ASVAB Score (Optional: No)
 * **ASVAB Score**: If you have taken the ASVAB previously, enter your score (0-99).
 
 ### 6. Height (Required: True)
@@ -39,7 +39,7 @@ The Air Force Qualification Questionnaire is a comprehensive form designed to as
 ### 8. Medical Conditions (Required: True)
 * **Medical Conditions**: Disclose any chronic health issues you may have, such as asthma or heart conditions.
 
-### 9. Medical Explanation (Optional: False)
+### 9. Medical Explanation (Optional: No)
 * **Medical Explanation**: If you have disclosed any medical conditions, provide a brief explanation.
 
 ### 10. Tattoos (Required: True)

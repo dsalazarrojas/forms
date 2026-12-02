@@ -32,7 +32,7 @@ This form is designed for volunteers in the animal rescue training program to re
 * **Preferred Make-up Date** (`preferred_makeup_date`, `date`, optional): If requesting a make-up session, enter a date you prefer for the session.
 * **Are You Aware of the Next Available Session?** (`next_available_session`, `select_one`, required): Indicate if you are aware of the next available session. Choose from the options: Yes I Know the Date, No Please Inform Me.
 * **Do You Need Training Materials Sent to You?** (`materials_needed`, `select_one`, required): Indicate if you need training materials sent to you. Choose from the options: Yes Please Send Materials, No I Will Review Later, I Have Access to Materials.
-* **Have You Notified Your Supervisor?** (`supervisor_notified`, `select_one`, required): Indicate if you have informed your supervisor about your absence. Choose from the options: True, False, Not Applicable.
+* **Have You Notified Your Supervisor?** (`supervisor_notified`, `select_one`, required): Indicate if you have informed your supervisor about your absence. Choose from the options: Yes, No, Not Applicable.
 * **Will Your Absence Impact Other Volunteers or Activities?** (`impact_on_others`, `select_one`, required): Indicate if your absence will impact other volunteers or activities. Choose from the options: Yes - Please Explain, False, Unsure.
 * **Impact Details** (`impact_details`, `text`, optional): If yes, provide further explanation about how your absence will impact others.
 * **Expected Return Date** (`return_date`, `date`, optional): If you know when you will be available again, enter the date.

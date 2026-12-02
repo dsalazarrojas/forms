@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 * **Location** (`location`, text, required/optional): Enter the location where the photo was taken.
 * **Description** (`description`, text, required/optional): Add a description of your photo.
 * **Photographer** (`photographer`, text, required/optional): If you are the photographer, enter your name. If not, leave this field blank.
-* **Exhibition** (`exhibition_id`, select_one, required/optional): Confirm whether you would like your photo to be part of an exhibition ('True' or 'False').
+* **Exhibition** (`exhibition_id`, select_one, required/optional): Confirm whether you would like your photo to be part of an exhibition (Yes or No).
 * **Terms and Conditions** (`terms_conditions`, note, required/optional): Read and agree to the terms and conditions of the contest.
 * **Submit** (`submit`, text, required/optional): Click the "Submit" button to complete your registration.
 

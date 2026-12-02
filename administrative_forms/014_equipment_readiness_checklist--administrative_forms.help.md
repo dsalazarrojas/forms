@@ -13,7 +13,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 
 * **Checklist Form** (`checklist_form`, text, optional): This is the main section of the form where you can enter any additional comments or notes about the equipment.
-* **Checklist Section One** (`checklist_section_one`, select_one, optional): This section is used to check if the equipment is currently available or not. Choose "True" if the equipment is available, or "False" if it's not.
+* **Checklist Section One** (`checklist_section_one`, select_one, optional): This section is used to check if the equipment is currently available or not. Choose Yes if the equipment is available, or No if it's not.
 * **Checklist Section Two** (`checklist_section_two`, select_multiple, optional): This section is used to check which maintenance tasks have been completed for the equipment. Choose all that apply.
 * **Checklist Section Three** (`checklist_section_three`, date, optional): This section is used to enter the date of the last maintenance performed on the equipment.
 * **Checklist Section Four** (`checklist_section_four`, time, optional): This section is used to enter the time of the last maintenance performed on the equipment.

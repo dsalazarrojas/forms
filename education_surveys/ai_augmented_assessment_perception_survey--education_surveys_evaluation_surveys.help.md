@@ -75,7 +75,7 @@ To complete this form, please follow these steps:
 * **Would you be willing to use AI-augmented assessments in the future? (select_one, required):** Select whether you would be willing to use the AI-augmented assessment in the future:
 	+ Definitely
 	+ Maybe with oversight
-	+ False
+	+ No
 * **What would you improve or change about the AI-augmented assessment? (text, optional):** Enter any suggested improvements or changes you would make to the AI-augmented assessment.
 * **Consent to anonymized use of responses for product improvement (select_one, required):** Select whether you consent to the anonymized use of your responses:
 	+ I consent to anonymized use of my responses

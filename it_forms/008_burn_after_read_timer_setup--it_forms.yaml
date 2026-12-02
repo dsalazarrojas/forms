@@ -97,8 +97,8 @@ inputSchema:
       hint: Should sender be notified when message is read
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 12
       name: access_control
@@ -143,8 +143,8 @@ inputSchema:
       hint: Can recipient forward this message
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - With Permission
       required: true
     - id: 17
@@ -153,8 +153,8 @@ inputSchema:
       hint: Can recipient print this message
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: security_options

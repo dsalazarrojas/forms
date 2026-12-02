@@ -19,6 +19,6 @@ To complete this form, please follow these steps:
 * **Priority (`priority`, `select_one`, required)**: Select the priority level of your request (Low, Medium, or High) to help the BI team schedule and prioritize their work.
 * **Estimated effort hours (`estimated_effort_hours`, `number`, optional)**: If you have a rough estimate of the effort required to deliver the enhancement, please provide it. This will help the BI team plan and resource their work.
 * **Data sources affected (`data_sources_affected`, `text`, optional)**: List the major data sources involved in the enhancement request. This will help the BI team understand the scope and complexity of the request.
-* **Approval required (`approval_required`, `select_one`, optional)**: If this enhancement requires executive approval, please select 'True'. This will ensure that the necessary approvals are obtained before proceeding with the enhancement.
+* **Approval required (`approval_required`, `select_one`, optional)**: If this enhancement requires executive approval, please select Yes. This will ensure that the necessary approvals are obtained before proceeding with the enhancement.
 
 Note: Please ensure that you have the necessary approvals before submitting this form, if required.

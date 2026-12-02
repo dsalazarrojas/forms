@@ -38,7 +38,7 @@ To complete this form, follow these steps:
   - Hybrid
   - No Form Completion
 - **Data Analytics** (`data_analytics`, select_one, optional): This question asks about whether you use data analytics when evaluating teachers. Options include:
-  - True
+  - Yes
   - False
 - **Survey Frequency** (`survey_frequency`, number, optional): This question asks about how often you conduct surveys. Enter a numerical value.
 - **Survey Length** (`survey_length`, number, optional): This question asks about the length of each survey. Enter a numerical value.

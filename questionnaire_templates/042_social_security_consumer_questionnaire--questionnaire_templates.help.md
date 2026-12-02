@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 	+ Not Very Likely
 	+ Not At All Likely
 * **Usage** (`usage`, select_multiple, optional): This question asks about your use of the social security system. Please select all applicable options:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Concerns** (`concerns`, text, optional): Please type any concerns or issues you have with the social security system.
 * **Satisfaction** (`satisfaction`, select_one, optional): This question asks about your level of satisfaction with the social security system. Please select one of the options:

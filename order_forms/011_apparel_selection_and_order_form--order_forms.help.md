@@ -29,8 +29,8 @@ To complete this form, follow these steps:
 *   **Color** (`color_selection`, **Select One, required): Choose the color for your selected garment from the available options: Black, White, Navy, Blue, Red, Green, Gray, or Custom.
 *   **Material Preference** (`material_preference`, **Select One, optional): Select from 100 percent Cotton, Cotton Blend, Polyester, Performance Fabric, or Organic Cotton.
 *   **Quantity Ordered** (`quantity_ordered`, **Number, required): Indicate the amount of the garment you wish to purchase.
-*   **Add Custom Logo or Design?** (`add_custom_logo`, **Select One, optional): If you want to add a custom logo or design, select 'True'. Otherwise, select 'False'.
-*   **Design or Logo Details** (`design_details`, **Text, optional): If you've selected 'True' for the previous field, describe the design or logo here.
+*   **Add Custom Logo or Design?** (`add_custom_logo`, **Select One, optional): If you want to add a custom logo or design, select Yes. Otherwise, select No.
+*   **Design or Logo Details** (`design_details`, **Text, optional): If you've selected Yes for the previous field, describe the design or logo here.
 *   **Shipping Address** (`shipping_address`, **Text, required): Enter your shipping address.
 *   **City** (`city`, **Text, required): Enter the city where you want the order delivered.
 *   **State/Province** (`state`, **Text, required): Enter the state or province.

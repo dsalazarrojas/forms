@@ -28,7 +28,7 @@ Please follow these steps to complete the form:
 	+ Other (please specify)
 * **Feedback** (`feedback`, note, required): Share your thoughts about our initiatives. This helps us improve and adapt our efforts.
 * **Future Participation** (`future_participation`, select_one, required): Indicate whether you are willing to participate in future Movember events.
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Other interest** (`other_interest`, select_multiple, optional): If you have other interests in Movember, select all that apply.

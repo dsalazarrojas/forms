@@ -24,7 +24,7 @@ The Cooperative Appointment Request Form is designed to collect information for 
 - **Meeting Details** (Text, Optional): Enter any additional meeting details.
 - **Preferred Contact Method** (Select One, Optional): Choose your preferred contact method (Meeting, Phone, Email, In-person).
 - **Cooperative Name** (Text, Optional): Enter the name of the cooperative.
-- **Cooperative Member** (Select Multiple, Optional): Specify your status as a cooperative member (True, False).
+- **Cooperative Member** (Select Multiple, Optional): Specify your status as a cooperative member (Yes, No).
 - **Member Status** (Select Multiple, Optional): Specify your status as a member (active, inactive, on leave).
 - **Request Message** (Text, Optional): Enter any request message.
 - **Cooperative Phone** (Text, Optional): Enter the phone number of the cooperative.

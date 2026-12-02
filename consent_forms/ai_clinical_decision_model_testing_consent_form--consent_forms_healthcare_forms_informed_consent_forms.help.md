@@ -48,7 +48,7 @@ The AI Clinical Decision Model Testing Consent Form is a document that outlines 
 	+ Yes, I understand
 	+ No, I need clarification
 * **Would you like to be contacted about future studies?**: Choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Additional comments or concerns**: If you have any questions or concerns about the study, please provide them here.

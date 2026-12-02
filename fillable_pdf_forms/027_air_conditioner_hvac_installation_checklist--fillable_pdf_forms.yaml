@@ -37,8 +37,8 @@ inputSchema:
       hint: Confirm proper wiring and breakers
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 6
       name: refrigerant_charge_verified
@@ -46,8 +46,8 @@ inputSchema:
       hint: Charge level matches specification
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       - Not applicable
       required: true
     - id: 7
@@ -56,8 +56,8 @@ inputSchema:
       hint: Measured airflow meets requirements
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 8
       name: condensate_drain_checked
@@ -65,8 +65,8 @@ inputSchema:
       hint: Ensure no leaks and proper slope
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 9
       name: customer_notes

@@ -88,7 +88,7 @@ This form is designed to collect inspection information for building systems, en
 	+ Not Functional
 * **Additional Notes** (`additional_notes`, `text`, optional): Use this field to capture any other observations or concerns that are not captured in the previous fields.
 * **Follow-Up Required** (`follow_up_required`, `select_one`, required): Select whether immediate follow-up action is required:
-	+ False
+	+ No
 	+ Yes - Routine
 	+ Yes - Urgent
 	+ Yes - Emergency

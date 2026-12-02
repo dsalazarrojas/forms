@@ -45,12 +45,12 @@ This form is designed to help you understand your current alcohol intake habits 
 	+ Rarely
 * **Alcohol consumption frequency other**: If your alcohol consumption frequency is not listed above, please describe it in this field.
 * **Have you always consumed alcohol?**: Please select the frequency of your alcohol consumption in the past:
-	+ True
+	+ Yes
 	+ False
 	+ Rarely
 * **Have you always consumed alcohol other**: If your alcohol consumption frequency in the past is not listed above, please describe it in this field.
 * **Do you feel guilty about your consumption?**: Please select the frequency of your guilt feelings:
-	+ True
+	+ Yes
 	+ False
 	+ Rarely
 * **Do you feel guilty about your consumption other**: If your guilt feelings are not listed above, please describe them in this field.
@@ -61,7 +61,7 @@ This form is designed to help you understand your current alcohol intake habits 
 	+ Rarely
 * **Do you feel guilty about your consumption frequency other**: If your guilt feelings about your consumption frequency are not listed above, please describe them in this field.
 * **Have you also consumed others?**: Please select the frequency of alcohol consumption by others:
-	+ True
+	+ Yes
 	+ False
 	+ Rarely
 * **Have you also consumed others other**: If your alcohol consumption by others is not listed above, please describe it in this field.

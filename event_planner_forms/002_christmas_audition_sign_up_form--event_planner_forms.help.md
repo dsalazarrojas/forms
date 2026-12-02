@@ -15,7 +15,7 @@ To complete this form, fill out the required fields with accurate and up-to-date
 * **Age category** (Age category, select_one, required): Select the age group that best describes you.
 * **Experience level** (Experience level, select_one, required): Choose the experience level that best describes your skills and experience.
 * **Preferred audition time slot** (Preferred audition time slot, time, optional): Indicate your availability, if possible.
-* **Accompanist needed** (Accompanist needed, select_one, optional): If you require accompaniment, select 'True'.
+* **Accompanist needed** (Accompanist needed, select_one, optional): If you require accompaniment, select Yes.
 * **Special requirements or notes** (Special requirements or notes, text, optional): If you have any accessibility or technical needs, provide them here.
 
 ## Tips

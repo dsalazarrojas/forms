@@ -17,7 +17,7 @@ To complete this form, follow these steps:
 * **Application Form** (`extension_application`, text, optional): This section is where you can provide a clear and concise explanation for your request. Please include any relevant details that support your reason for requesting an extension.
 * **Work Details** (`work_details`, text, optional): In this section, please describe your current project, including its nature and any relevant context.
 * **Employee Information** (`employee_info`, text, optional): Here, you can input your name, job title, and employee ID for reference purposes.
-* **Employee Signature** (`signature`, select_one, optional): Please indicate whether you have read and understand the terms and conditions of the extension by selecting 'True' or 'False'.
+* **Employee Signature** (`signature`, select_one, optional): Please indicate whether you have read and understand the terms and conditions of the extension by selecting Yes or No.
 * **Reason for Rejection** (`reason_for_rejection`, text, optional): If your request is being rejected, please provide a brief explanation for the rejection.
 * **Comments** (`comments`, text, optional): Add any additional comments or information that may be relevant to your request.
 * **Submit** (`submit`, text, optional): Click this button to submit your form once you have filled out all the required sections.

@@ -20,7 +20,7 @@ To complete this form, follow these steps:
 * **Phone Number** (`client_phone`, text, required): Enter your phone number for communication purposes.
 * **Photography Session Date** (`session_date`, date, required): Choose the date for your photography session.
 * **Session Duration** (`session_duration`, select_one, optional): Select the approximate length of your session (30 minutes, 1 hour, 2 hours, 3 hours, or Full day).
-* **Professional Styling and Makeup** (`styling_included`, select_one, optional): If you'd like professional styling and makeup services, select "True".
+* **Professional Styling and Makeup** (`styling_included`, select_one, optional): If you'd like professional styling and makeup services, select Yes.
 * **Session Location Type** (`location_type`, select_one, optional): Choose where you'd like your session to take place (Studio, Client provided location, Hotel room, Outdoor, or Other).
 * **Content Sharing Permissions** (`sharing_consent`, select_multiple, required): Select where you'd like your images shared (Photographer portfolio, Social media, Website and online, Wedding/event websites, Industry publications, Photography competitions, Limited sharing, or Personal use only).
 * **Specific Social Media Sharing Approval** (`social_media_consent`, select_multiple, optional): If you'd like to specify which social media platforms your images can be shared on, select them here (Instagram, Facebook, Pinterest, Twitter, TikTok, LinkedIn, or No social media sharing).

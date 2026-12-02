@@ -56,7 +56,7 @@ This form is designed to collect customer feedback on satisfaction with MscIM's 
 * **What Do You Think About Our Products And Service?**: Please provide any thoughts about our products and service.
 * **What Do You Think About Our Service?**: Please provide any thoughts about our service.
 * **Do You Recommend Our Products And Service?**: Please select whether you recommend our products and service.
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Why Would You Recommend Our Products And Service?**: Please provide any reasons why you would recommend our products and service.

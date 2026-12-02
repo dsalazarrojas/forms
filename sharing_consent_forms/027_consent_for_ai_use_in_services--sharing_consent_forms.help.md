@@ -42,30 +42,30 @@ This form is designed to obtain informed consent for the use of AI technology in
 * **Benefits of AI Use Explained** (`benefits_explained`, Select One, required): Select whether benefits of AI use have been explained to you.
 	+ Yes - Fully Understood
 	+ Yes - Partially Understood
-	+ False
+	+ No
 * **Risks and Limitations Explained** (`risks_explained`, Select One, required): Select whether risks and limitations of AI use have been explained to you.
 	+ Yes - Fully Understood
 	+ Yes - Partially Understood
-	+ False
+	+ No
 * **Data Storage Information Provided** (`data_storage`, Select One, required): Select whether you know how data will be stored.
-	+ True
+	+ Yes
 	+ False
 * **Data Retention Period** (`data_retention`, Text, required): Specify the period for which data will be kept.
 * **Will Data Be Shared with Third Parties?** (`data_sharing`, Select One, required): Select whether data will be shared with third parties.
 	+ Yes - With Named Partners
 	+ Yes - With Anonymous Partners
-	+ False
+	+ No
 	+ Unsure
 * **Third Party Details** (`third_party_details`, Text, optional): Provide names of third parties if data is shared.
 * **Security Measures Explained** (`security_measures`, Select One, required): Select whether you understand security measures.
-	+ True
+	+ Yes
 	+ False
 * **Right to Withdraw Understood** (`right_to_withdraw`, Select One, required): Select whether you know you can withdraw consent.
 	+ Yes - Fully Understood
 	+ Yes - Partially Understood
-	+ False
+	+ No
 * **Withdrawal Process Explained** (`withdrawal_process`, Select One, required): Select whether you know the withdrawal process.
-	+ True
+	+ Yes
 	+ False
 * **Alternative Options Available** (`alternative_options`, Select One, required): Select whether alternative options are available.
 	+ Yes - Full Alternative Available

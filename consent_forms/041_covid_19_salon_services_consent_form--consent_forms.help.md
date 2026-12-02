@@ -21,9 +21,9 @@ To complete this form, simply fill out each field with the requested information
 	+ Runny nose/congestion
 	+ Other (please specify)
 * **Travel History** (Travel History, select one, required): Have you traveled recently or plan to travel soon?
-	+ True
+	+ Yes
 	+ False
-* **Reason for Travel** (Reason for Travel, text, optional): If you answered "True" to the previous question, please provide the reason for your travel here.
+* **Reason for Travel** (Reason for Travel, text, optional): If you answered Yes to the previous question, please provide the reason for your travel here.
 * **Exposure** (Exposure, select multiple, required): If you have been exposed to anyone with COVID-19, please select the relevant circumstances:
 	+ Close contact with someone with COVID-19
 	+ Shared living space with someone with COVID-19
@@ -42,9 +42,9 @@ To complete this form, simply fill out each field with the requested information
 	+ Has died of COVID-19
 * **Health Details** (Health Details, text, optional): If you answered "Has symptoms of COVID-19" or "Has COVID-19", please provide more information about your health status here.
 * **Salon Visit** (Salon Visit, select one, required): Do you have a scheduled salon visit?
-	+ True
+	+ Yes
 	+ False
-* **Reason for Salon Visit** (Reason for Salon Visit, text, optional): If you answered "True", please provide the reason for your salon visit here.
+* **Reason for Salon Visit** (Reason for Salon Visit, text, optional): If you answered Yes, please provide the reason for your salon visit here.
 * **Service Provided** (Service Provided, select multiple, required): Which services do you wish to receive?
 	+ Haircut
 	+ Color

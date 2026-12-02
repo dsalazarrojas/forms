@@ -5,7 +5,7 @@ The Panelist Dinner RSVP Form is used to collect information from panelists rega
 ## How To Complete This Form
 To complete the form, follow these steps:
 
-1. Select your attendance from the options provided. You can choose 'True' if you will attend, 'False' if you will not attend, or 'Maybe' if your attendance is uncertain.
+1. Select your attendance from the options provided. You can choose Yes if you will attend, No if you will not attend, or 'Maybe' if your attendance is uncertain.
 2. If you have any dietary needs, select the options that apply from the list of dietary needs.
 3. If you are bringing a guest, enter their details in the 'Guest Details' field.
 4. If your guest will be attending, select their attendance from the options provided.
@@ -17,7 +17,7 @@ To complete the form, follow these steps:
 
 ## Field-by-Field Explanation
 ### **Attendance** (`panelist_attendance`):
-*Select your attendance from the options provided.* You can choose 'True' if you will attend, 'False' if you will not attend, or 'Maybe' if your attendance is uncertain.*
+*Select your attendance from the options provided.* You can choose Yes if you will attend, No if you will not attend, or 'Maybe' if your attendance is uncertain.*
 
 ### **Dietary Needs** (`dietary_needs`):
 *Select your dietary needs from the options provided. If you select any options, please be prepared to discuss your choices with us.*
@@ -26,7 +26,7 @@ To complete the form, follow these steps:
 *Enter your guest's details here, if you are bringing a guest to the panelist dinner event.*
 
 ### **Guest Attendance** (`guest_attendance`):
-*Select your guest's attendance from the options provided. If they will be attending, select 'True', if they will not be attending, select 'False', or if their attendance is uncertain, select 'Maybe'.*
+*Select your guest's attendance from the options provided. If they will be attending, select Yes, if they will not be attending, select No, or if their attendance is uncertain, select 'Maybe'.*
 
 ### **Guest Dietary Needs** (`guest_dietary_needs`):
 *Select your guest's dietary needs from the options provided. If they have any dietary needs, select the options that apply.*

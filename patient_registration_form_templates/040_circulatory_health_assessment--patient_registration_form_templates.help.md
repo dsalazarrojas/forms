@@ -17,7 +17,7 @@ The Circulatory Health Assessment form is used to collect information from patie
 12. Select your **Family History of Heart Disease**:
 	* Yes, immediate family
 	* Yes, extended family
-	* False
+	* No
 	* Not sure
 13. Select your **Smoking Status**:
 	* Never smoked

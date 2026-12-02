@@ -20,7 +20,7 @@ The purpose of this form is to ensure accurate and efficient recording of member
 * **Book Rating** (`book_rating`, Select One, Required): Select your overall rating for the book. This helps us understand your opinion.
 * **Favorite Character** (`favorite_character`, Text, Optional): If you enjoyed a character, enter their name here. This gives us insight into your favorite character.
 * **Discussion Topics** (`discussion_topics`, Select Multiple, Optional): Choose the topics you'd like to discuss at the next meeting. Select all that apply.
-* **Brought Snacks** (`brought_snacks`, Select One, Optional): If you brought snacks, select True. If not, select False. This helps us plan future meetings.
+* **Brought Snacks** (`brought_snacks`, Select One, Optional): If you brought snacks, select Yes. If not, select No. This helps us plan future meetings.
 * **Next Meeting Availability** (`next_meeting_availability`, Select Multiple, Optional): Choose when you are available to attend the next meeting.
 * **Book Suggestions** (`book_suggestions`, Text, Optional): If you have book suggestions, enter them here. This helps us plan future reading materials.
 * **Additional Comments/Feedback** (`feedback_comments`, Text, Optional): Enter any comments or feedback about the meeting or book. This helps us improve our book club.

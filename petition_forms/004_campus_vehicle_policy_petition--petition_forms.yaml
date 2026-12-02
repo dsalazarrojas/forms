@@ -55,8 +55,8 @@ inputSchema:
       hint: Permit name to be published with petition results
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: true
     - id: 8
       name: postal_code
@@ -71,6 +71,6 @@ inputSchema:
       hint: Receive updates about petition progress
       type: select_one
       options:
-      - 'False'
-      - 'True'
+      - 'No'
+      - 'Yes'
       required: false

@@ -18,7 +18,7 @@ To complete this form, follow these steps:
 * **Emergency contact number** (`emergency_contact`, text, required): Provide a working phone number that we can use to contact you in case of an emergency or if we need to reach out with any urgent information.
 * **Allergies or medical conditions** (`allergies_or_conditions`, text, optional): If your child has any allergies or medical conditions that we should be aware of, please note them here. This information will be kept confidential.
 * **Activity consent** (`activity_consent`, select_one, required): Please indicate whether you consent to your child participating in bounce house activities. You can choose between "I consent" and "I do not consent".
-* **Photo permission** (`photo_permission`, select_one, optional): If you want to allow us to use your child's photo in promotional materials, please select "True". Otherwise, choose "False".
+* **Photo permission** (`photo_permission`, select_one, optional): If you want to allow us to use your child's photo in promotional materials, please select Yes. Otherwise, choose No.
 * **Signature confirmation email** (`signature_email`, email, required): Enter your email address to confirm your permission submission. We will use this email to confirm that you've successfully submitted this form.
 
 ## Tips

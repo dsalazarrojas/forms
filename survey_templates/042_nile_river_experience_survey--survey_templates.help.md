@@ -27,7 +27,7 @@ This form is designed to collect feedback from customers about their experience 
 - **Additional comments** (`question_5`, note, Optional): This is a text field where you can provide any additional comments or thoughts about your experience. 
 
 ### Do you recommend our Nile River cruises to others? (Page 6)
-- **Do you recommend our Nile River cruises to others?** (`question_7`, select_multiple, Optional): This question asks about your willingness to recommend our cruises to others. Please select one or both of the options: 'True' or 'False'.
+- **Do you recommend our Nile River cruises to others?** (`question_7`, select_multiple, Optional): This question asks about your willingness to recommend our cruises to others. Please select one or both of the options: Yes or No.
 
 ### How many days did you spend on the cruise? (Page 7)
 - **How many days did you spend on the cruise?** (`question_8`, number, Optional): This question asks about the duration of your cruise. Please enter the number of days you spent on the cruise.

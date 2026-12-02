@@ -38,7 +38,7 @@ To complete this form, follow these steps:
 * **How Will You Arrive** (`transportation`, select_one, required): Select how you will arrive, such as By car, By train, By plane, By cruise ship, or Other.
 * **Do You Need Parking Information** (`parking_needed`, select_one, required): Select whether you need parking information, such as True or False.
 * **Is This a Special Occasion** (`special_occasion`, select_one, required): Select whether this is a special occasion, such as an anniversary or birthday.
-* **Please Specify Special Occasion** (`special_occasion_detail`, text, optional): If you selected "True" as your special occasion, please specify here.
+* **Please Specify Special Occasion** (`special_occasion_detail`, text, optional): If you selected Yes as your special occasion, please specify here.
 * **Have You Visited Cinque Terre Before** (`previous_visit`, select_one, required): Select whether you have visited Cinque Terre before, such as Yes, multiple times, Yes, once, or No, first time.
 * **Any Additional Requests or Questions** (`additional_requests`, text, optional): If you have any additional requests or questions, please specify here.
 * **Preferred Contact Method** (`contact_preference`, select_one, required): Select your preferred contact method, such as Email, Phone, or Either.

@@ -58,7 +58,7 @@ This guide will walk you through the Sustainable Lodging Partnership Survey form
 	+ Ongoing Partnership
 	+ Inactive Partnership
 * **Last Evaluation** (`last_evaluation`, select_one, required: false): Select one of the following options to describe the last time you were evaluated:
-	+ True
+	+ Yes
 	+ False
 * **Sustainability Focus Area Comments** (`sustainability_focus_area_comments`, text, required: false): This is an optional field for you to provide any additional comments about your sustainability focus areas.
 * **Certification Date Comment** (`certification_date_comment`, text, required: false): This is an optional field for you to provide any additional comments about your certification date.

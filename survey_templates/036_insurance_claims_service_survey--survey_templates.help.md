@@ -15,9 +15,9 @@ To complete this form, follow the on-screen instructions and fill in the require
 	+ Not satisfied
 	+ Not at all satisfied
 * **Were Delays Experienced?** (`delay`, `select_multiple`, optional): Select all that apply if you experienced any delays during the claims process.
-	+ True
+	+ Yes
 	+ False
-* **Reason for Delay** (`delay_reason`, `select_one`, optional): If you answered "True" to the previous question, choose one of the following reasons for the delay.
+* **Reason for Delay** (`delay_reason`, `select_one`, optional): If you answered Yes to the previous question, choose one of the following reasons for the delay.
 	+ Communication
 	+ Unclear about process
 	+ Unclear about outcome
@@ -41,27 +41,27 @@ To complete this form, follow the on-screen instructions and fill in the require
 	+ Phone
 	+ Other
 * **Do you wish to provide your email?** (`email`, `select_one`, optional): Select if you wish to provide your email address for future communication.
-	+ True
+	+ Yes
 	+ False
-* **Your Email** (`email_addr`, `email`, optional): If you selected "True" for the previous question, enter your email address here.
+* **Your Email** (`email_addr`, `email`, optional): If you selected Yes for the previous question, enter your email address here.
 * **Do you wish to provide your phone number?** (`phone`, `select_one`, optional): Select if you wish to provide your phone number for future communication.
-	+ True
+	+ Yes
 	+ False
-* **Your Phone Number** (`phone_num`, `text`, optional): If you selected "True" for the previous question, enter your phone number here.
+* **Your Phone Number** (`phone_num`, `text`, optional): If you selected Yes for the previous question, enter your phone number here.
 * **Other** (`other`, `text`, optional): If there's anything else you'd like to share about your experience or suggest improvements, please use this field.
 * **Do you wish to provide a follow-up?** (`follow_up`, `select_one`, optional): Select if you wish to provide additional information or comments at a later date.
-	+ True
+	+ Yes
 	+ False
-* **Follow-up Date** (`follow_up_date`, `date`, optional): If you selected "True" for the previous question, choose a date for the follow-up.
-* **Follow-up Time** (`follow_up_time`, `time`, optional): If you selected "True" for the previous question, choose a time for the follow-up.
-* **Reason for Follow-up** (`follow_up_reason`, `text`, optional): If you selected "True" for the previous question, provide more details about why you wish to follow up.
+* **Follow-up Date** (`follow_up_date`, `date`, optional): If you selected Yes for the previous question, choose a date for the follow-up.
+* **Follow-up Time** (`follow_up_time`, `time`, optional): If you selected Yes for the previous question, choose a time for the follow-up.
+* **Reason for Follow-up** (`follow_up_reason`, `text`, optional): If you selected Yes for the previous question, provide more details about why you wish to follow up.
 * **Preferred Follow-up Method** (`follow_up_method`, `select_one`, optional): Choose how you would like to follow up.
 	+ Call
 	+ Email
 	+ Message
 	+ Phone
 	+ Other
-* **Follow-up Message** (`follow_up_message`, `text`, optional): If you selected "True" for the previous question, provide a follow-up message.
+* **Follow-up Message** (`follow_up_message`, `text`, optional): If you selected Yes for the previous question, provide a follow-up message.
 * **Overall Satisfaction** (`overall`, `select_one`, optional): Choose how satisfied you are overall with the insurance claims service.
 	+ Very satisfied
 	+ Somewhat satisfied

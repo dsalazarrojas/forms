@@ -29,5 +29,5 @@ This form is for individuals or groups to schedule a battery drop off at our fac
 * **Is This Your First Donation?** (`first_time_donor`, Select One, Required): Answer if this is your first time donating batteries.
 * **How Did You Hear About Us?** (`how_did_you_hear`, Select One, Optional): Tell us how you found out about us (e.g., Website, Social Media).
 * **Do You Need a Receipt?** (`receipt_needed`, Select One, Required): If you want a receipt for tax purposes, select 'True'.
-* **Interested in Volunteering?** (`volunteer_interest`, Select One, Optional): If you're interested in helping us, select 'True'.
+* **Interested in Volunteering?** (`volunteer_interest`, Select One, Optional): If you're interested in helping us, select Yes.
 * **Additional Comments** (`additional_comments`, Text, Optional): Enter any other information you'd like to share with us.

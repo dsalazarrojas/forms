@@ -134,7 +134,7 @@ inputSchema:
       hint: Do you need financing?
       type: select_one
       options:
-      - 'True'
+      - 'Yes'
       - No - paying cash
       - Maybe - depends on rates
       required: true
@@ -144,8 +144,8 @@ inputSchema:
       hint: Do you have a vehicle to trade?
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 18
       name: trade_in_details

@@ -12,7 +12,7 @@ To complete this form, follow these steps:
 ## Field-by-Field Explanation
 * **Upload Form** (1, Upload Form, Optional): This field is used to upload a single file or multiple files depending on your selection in the "Multiple Uploads" field. Please choose the relevant upload option before uploading your file(s).
 * **Upload Data** (2, Upload Data, Optional): If you selected "Multiple Uploads" in the "Multiple Uploads" field, this field will allow you to upload a single file. However, it will not be used as it is not relevant for multiple uploads.
-* **Multiple Uploads** (3, Multiple Uploads, Optional): This field allows you to select whether you need to upload one or multiple files. Select "True" if you need to upload multiple files and "False" if you only need to upload a single file.
+* **Multiple Uploads** (3, Multiple Uploads, Optional): This field allows you to select whether you need to upload one or multiple files. Select Yes if you need to upload multiple files and No if you only need to upload a single file.
  
 ## Tips
 - Make sure to select the correct upload option to avoid errors in the processing of your payroll information.

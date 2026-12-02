@@ -41,34 +41,34 @@ To complete this form, follow these steps:
 	+ Medium Term
 	+ Long Term
 * **11. Asset Protection**: Check one or more options that best describe your current asset protection strategies. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Estate Planning
 * **12. Trusts**: Select one option that best describes your current trusts status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **13. Wills**: Select one option that best describes your current wills status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **14. Powers of Attorney**: Select one option that best describes your current powers of attorney status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **15. Advance Directives**: Select one option that best describes your current advance directives status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **16. Guardianship**: Select one option that best describes your current guardianship status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **17. Alternate Guardian**: If you have an alternate guardian, please select one or more options that best describe them. Options include:
 	+ Primary Caregiver
 	+ Spouse
 	+ Child
 * **18. Probate**: Select one option that best describes your current probate status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **19. Guardianship Fess**: This field is currently not used in the form. Please ignore it.
 * **20. Estate Taxation**: Select one option that best describes your current estate taxation status. Options include:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **21. Asset Allocation Fees**: This field is currently not used in the form. Please ignore it.
 * **22. Investment Management Fees**: This field is currently not used in the form. Please ignore it.

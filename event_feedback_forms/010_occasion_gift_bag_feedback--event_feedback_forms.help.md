@@ -14,11 +14,11 @@ To complete this form, simply answer each question to the best of your ability. 
 	+ Not Gifted
 	+ Other
 * **Will Use Again** (`occasion_gift_bag_feedback_4`, select_multiple, optional): Indicate whether or not you will use the gift bag again, with the following options:
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Will Recommend** (`occasion_gift_bag_feedback_5`, select_one, optional): Choose one of the following options to indicate if you would recommend the gift bag:
-	+ True
+	+ Yes
 	+ False
 * **Overall Satisfaction** (`occasion_gift_bag_feedback_6`, number, required): Provide a numerical value between 1 and 10 to rate your overall satisfaction with the gift bag.
 * **Why Not** (`occasion_gift_bag_feedback_7`, text, optional): If you selected "Not Gifted" for the "Overall Experience" question, please provide a brief explanation on why you didn't feel gifted.

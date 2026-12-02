@@ -26,7 +26,7 @@ This form is designed to gather feedback on the quality of care provided by the 
 	+ Surgical Procedure
 * **Provider name** (`provider_name`, text, optional): If you want to give feedback about the specific provider who treated you, please enter their name here.
 * **Did you receive cardiac care?** (`cardiac_care_received`, select_one, required): Choose whether you received cardiac care or not.
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Provider knowledge about cardiac conditions** (`cardiac_provider_knowledge`, select_one, optional): Rate the provider's knowledge about your cardiac condition.
@@ -48,7 +48,7 @@ This form is designed to gather feedback on the quality of care provided by the 
 	+ Fair
 	+ Poor
 * **Did you receive neurological care?** (`neuro_care_received`, select_one, required): Choose whether you received neurological care or not.
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Provider knowledge about neurological conditions** (`neuro_provider_knowledge`, select_one, optional): Rate the provider's knowledge about your neurological condition.

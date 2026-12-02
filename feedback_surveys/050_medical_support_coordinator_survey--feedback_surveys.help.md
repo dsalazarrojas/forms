@@ -19,7 +19,7 @@ This form is designed to gather feedback from patients about their experience at
 * **Form End**: This is the end of the form, please click here to submit your answers.
 
 * **Were you happy with the care you received today?**: Please choose all options that apply:
-	+ True
+	+ Yes
 	+ False
 * **How would you rate the communication with your healthcare provider?**: Please rate the communication with your healthcare provider as:
 	+ Excellent
@@ -34,7 +34,7 @@ This form is designed to gather feedback from patients about their experience at
 * **What time of day did you depart from the medical facility?**: Please enter the time you left the medical facility (e.g., 10:00 AM).
 * **How long did you wait in the waiting room?**: Please enter the length of time you waited in the waiting room (e.g., 30 minutes).
 * **Did you have any issues with your visit today?**: Please choose all options that apply:
-	+ True
+	+ Yes
 	+ False
 * **Was this visit to the medical facility for an emergency?**: Please choose:
 	+ True

@@ -19,7 +19,7 @@ To complete this form, please follow these steps:
 	+ Fair
 	+ Poor
 * **Recommend Program**: <Recommend Program> (`recommend_program`, select_multiple, required: false): Please indicate whether you would recommend the program to others:
-	+ True
+	+ Yes
 	+ False
 	+ Undecided
 * **Comments**: <Comments> (`comments`, note, required: false): Please provide any additional comments or feedback you have about the program.

@@ -18,7 +18,7 @@ To complete this form, please follow these steps:
 * **Preferred Contact Method** (Preferred Contact Method, Select One, Required): Choose how you would like to be contacted: Email, Phone Call, Text Message, or Video Call.
 * **Household Size** (Household Size, Number, Required): Enter the number of people living in your household.
 * **Do You Have Children Under 18?** (Has Children, Select One, Required): Answer "True" if you have children under the age of 18 living in your household. If not, select "False".
-* **Number of Children Under 18** (Children Count, Number, Optional): If you answered "True" to the previous question, enter the number of children under 18 in your household.
+* **Number of Children Under 18** (Children Count, Number, Optional): If you answered Yes to the previous question, enter the number of children under 18 in your household.
 * **Service Needed** (Service Needed, Select One, Required): Select the primary reason you are seeking consultation services.
 * **Additional Services** (Additional Services, Select Multiple, Optional): If applicable, select all services that you are interested in.
 * **Urgency Level** (Urgency Level, Select One, Required): Choose the level of urgency for your situation: Low, Medium, High, or Critical.

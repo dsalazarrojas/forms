@@ -52,7 +52,7 @@ The Premium Credit Card Application Form is a collection of questions to assess 
 17. Enter "Email" (format not specified, use at your discretion)
 18. Enter "Driver's License" details
 19. Select "Employment Verification" status:
-    * True
+    * Yes
     * False
 20. Enter "Bank Statement" and "Credit Report" (no specific guidance, use at your discretion)
 21. Enter "Proof of Employment" details

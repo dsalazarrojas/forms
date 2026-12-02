@@ -26,22 +26,22 @@ To complete this form, please follow these steps:
 • **Rate The Service** (`rating_service`, `number`, optional): Rate the service you received on a scale of 1-5.
 
 ### Recommend For Taste
-• **Recommend For Taste** (`recommendation_taste`, `select_one`, optional): Would you recommend this product for its taste? Select "True" or "False".
+• **Recommend For Taste** (`recommendation_taste`, `select_one`, optional): Would you recommend this product for its taste? Select Yes or No.
 
 ### Recommend For Quality
-• **Recommend For Quality** (`recommendation_quality`, `select_one`, optional): Would you recommend this product for its quality? Select "True" or "False".
+• **Recommend For Quality** (`recommendation_quality`, `select_one`, optional): Would you recommend this product for its quality? Select Yes or No.
 
 ### Recommend For Appearance
-• **Recommend For Appearance** (`recommendation_appearance`, `select_one`, optional): Would you recommend this product for its appearance? Select "True" or "False".
+• **Recommend For Appearance** (`recommendation_appearance`, `select_one`, optional): Would you recommend this product for its appearance? Select Yes or No.
 
 ### Are You Satisfied
 • **Are You Satisfied** (`rating_satisfied`, `select_one`, optional): How satisfied are you with the grilled wing? Select one of the options (Very Satisfied, Somewhat Satisfied, Somewhat Dissatisfied, Very Dissatisfied, Not At All).
 
 ### Would You Buy
-• **Would You Buy** (`rating_would_buy`, `select_one`, optional): Would you purchase this product again? Select "True" or "False".
+• **Would You Buy** (`rating_would_buy`, `select_one`, optional): Would you purchase this product again? Select Yes or No.
 
 ### Would You Improve
-• **Would You Improve** (`rating_improve`, `select_one`, optional): Would you recommend this product to someone else? Select "True" or "False".
+• **Would You Improve** (`rating_improve`, `select_one`, optional): Would you recommend this product to someone else? Select Yes or No.
 
 ### Why Would You Improve
 • **Why Would You Improve** (`rating_improve_reason`, `select_multiple`, optional): Select the reason(s) you would improve, if any.

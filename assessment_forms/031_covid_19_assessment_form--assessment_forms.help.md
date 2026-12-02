@@ -22,7 +22,7 @@ The COVID-19 Assessment Form is used to evaluate the risk level of patients pres
 * **Assessment Date**: Enter the current date in the format MM/DD/YYYY. (\*)
 * **Current Temperature**: Enter your current body temperature in Fahrenheit. (\*)
 * **Fever Present**: Indicate if you currently have a fever over 100.4F. Options are:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Current Symptoms**: Select all symptoms you are currently experiencing. Options are:
@@ -48,7 +48,7 @@ The COVID-19 Assessment Form is used to evaluate the risk level of patients pres
 * **Known COVID-19 Exposure**: Indicate if you have had close contact with a confirmed or suspected COVID-19 case in the past 14 days. Options are:
 	+ Yes - Confirmed case
 	+ Yes - Suspected case
-	+ False
+	+ No
 	+ Unsure
 * **Recent Travel History**: Indicate if you have traveled domestically or internationally in the past 14 days. Options are:
 	+ Yes - Domestic
@@ -73,7 +73,7 @@ The COVID-19 Assessment Form is used to evaluate the risk level of patients pres
 * **Previous COVID-19 Infection**: Indicate if you have had COVID-19 before. Options are:
 	+ Yes - Confirmed by test
 	+ Yes - Suspected but not tested
-	+ False
+	+ No
 	+ Unsure
 * **Vaccination Status**: Select your COVID-19 vaccination status. Options are:
 	+ Not vaccinated

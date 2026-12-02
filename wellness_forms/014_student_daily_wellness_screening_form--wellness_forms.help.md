@@ -46,14 +46,14 @@ The Student Daily Wellness Screening Form is designed to help students assess th
 ### **Difficulty Swallowing** (id: 6)
 - Answer how often you experience difficulty swallowing.
 - Select the option that best describes your current state:
-  - 'False'
+  - No
   - Yes, occasionally
   - Yes, often
 
 ### **Physical Health Question 3** (id: 7)
 - Answer if you have had any recent episodes of dizziness or lightheadedness.
 - Select the option that best describes your current state: 
-  - 'False'
+  - No
   - 'True'
 
 ### **Emotional & Mental Health** (id: 8)
@@ -110,7 +110,7 @@ The Student Daily Wellness Screening Form is designed to help students assess th
 ### **Difficulty Making Social Interactions** (id: 15)
 - Answer if you experience difficulty making social interactions or conversations.
 - Select the option that best describes your current state:
-  - 'False'
+  - No
   - Yes, occasionally
   - Yes, often
 
@@ -122,14 +122,14 @@ The Student Daily Wellness Screening Form is designed to help students assess th
 ### **Difficulty Concentrating** (id: 17)
 - Answer if you experience difficulty concentrating or staying focused.
 - Select the option that best describes your current state:
-  - 'False'
+  - No
   - Yes, occasionally
   - Yes, often
 
 ### **Difficulty Sleeping** (id: 18)
 - Answer if you experience difficulty falling or staying asleep.
 - Select the option that best describes your current state:
-  - 'False'
+  - No
   - Yes, occasionally
   - Yes, often
 

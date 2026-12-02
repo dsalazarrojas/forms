@@ -113,7 +113,7 @@ The Caries Risk Assessment Form is designed to evaluate the risk of dental carie
 	+ Yes - twice daily
 	+ Yes - once daily
 	+ Occasionally
-	+ False
+	+ No
 * **Dental Visits** (`dental_visits`, select_one, **required**): Select the patient's dental visit frequency:
 	+ Every 6 months
 	+ Annually
@@ -122,11 +122,11 @@ The Caries Risk Assessment Form is designed to evaluate the risk of dental carie
 * **Dental Sealants Present** (`sealants_present`, select_one, **required**): Select the presence of dental sealants:
 	+ Yes - all molars
 	+ Yes - some molars
-	+ False
+	+ No
 * **Xylitol Use** (`xylitol_use`, select_one, **optional**): Select the patient's xylitol product use:
 	+ Yes - daily
 	+ Yes - occasionally
-	+ False
+	+ No
 * **Overall Caries Risk Assessment** (`risk_assessment`, select_one, **required**): Select the overall caries risk level:
 	+ Low risk
 	+ Moderate risk

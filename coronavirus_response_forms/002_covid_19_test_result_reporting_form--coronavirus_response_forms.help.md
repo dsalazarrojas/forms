@@ -27,5 +27,5 @@ To complete this form, follow these steps:
 * **Upload Test Result Document** (`result_document_upload`, text, optional): Attach a copy of your test result or test documentation if applicable.
 * **Close Contacts** (`close_contacts_count`, number, optional): If applicable, enter the number of people you had close contact with.
 * **Number of Household Members** (`household_members_count`, number, optional): If applicable, enter the number of people living in your household.
-* **Have You Notified Your Close Contacts** (`notify_close_contacts`, select_one, optional): Select whether you have informed exposed individuals (True, False, or In Progress).
+* **Have You Notified Your Close Contacts** (`notify_close_contacts`, select_one, optional): Select whether you have informed exposed individuals (Yes, No, or In Progress).
 * **Additional Medical Notes** (`medical_notes`, text, optional): Provide any relevant medical information or concerns.

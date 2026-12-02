@@ -28,7 +28,7 @@ To complete this form, follow these steps:
 - **Payment Username** (`lauren_payment_user`, text, required): Enter your payment username associated with your chosen payment method.
 - **Delivery Choice** (`lauren_delivery`, select_one, required): Select your preferred delivery option (Standard Shipping ($4.00), Priority Shipping ($8.50), or Lauren's Porch Pick-up (Free)).
 - **Hostess Name** (`lauren_host_credit`, text, optional): If this is for a party, enter the hostess's name to acknowledge their credit.
-- **Interested in the Stylist opportunity?** (`lauren_business_interest`, select_one, optional): Indicate if you're interested in the Stylist opportunity by selecting "True" or "False".
+- **Interested in the Stylist opportunity?** (`lauren_business_interest`, select_one, optional): Indicate if you're interested in the Stylist opportunity by selecting Yes or No.
 - **Message for Lauren** (`lauren_comments`, text, optional): Add any message or comment for Lauren in this field.
 
 ## Tips

@@ -21,7 +21,7 @@ This form is used to document employee consent and medical information to facili
 * **Current Medications** (10, Text, Optional): List any current medications that might interact with the vaccine.
 * **Are you currently pregnant or breastfeeding** (11, Select One, Required): Choose 'True' if you are currently pregnant or breastfeeding.
 * **Other vaccines received in past 14 days** (12, Select One, Required): Choose 'True' if you have received any other vaccines in the past 14 days.
-* **Had COVID-19 infection in past 3 months** (13, Select One, Optional): Choose 'True' if you have had COVID-19 in the past 3 months.
+* **Had COVID-19 infection in past 3 months** (13, Select One, Optional): Choose Yes if you have had COVID-19 in the past 3 months.
 * **Currently experiencing fever or illness** (14, Select One, Required): Choose 'True' if you are currently experiencing fever or illness.
 * **Previous adverse vaccine reactions** (15, Select One, Required): Choose 'True' if you have had previous adverse vaccine reactions.
 * **Describe Previous Reaction** (16, Text, Optional): Describe any previous adverse reactions.

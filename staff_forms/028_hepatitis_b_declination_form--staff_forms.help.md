@@ -31,7 +31,7 @@ This form is for healthcare professionals to collect and document a patient's He
 * **Medical Record Number** (`medical_record_number`, text, optional): Enter the patient's medical record number.
 * **Declination Date** (`declination_date`, date, optional): Enter the date of the declination.
 * **Declination Provider Signature** (`declination_provider_signature`, select_one, optional): Select whether the declination was signed by the provider:
-	+ True
+	+ Yes
 	+ False
 	+ Not Signed
 * **Declination Date Signed By** (`declination_date_signed_by`, text, optional): Enter the name of the healthcare provider who signed the declination.

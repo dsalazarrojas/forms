@@ -32,6 +32,6 @@ This form is designed to collect safety inspection information about a building'
 * **Fire Extinguishing System Type** (`fire_extinguishing_system_type`, select_multiple, optional): Select the type of fire extinguishing system, such as "Wet Pipe System" or "Dry Pipe System".
 * **Fire Extinguishing System Description 2** (`fire_extinguishing_system_description_2`, text, optional): Enter a description of the fire extinguishing system 2.
 * **Electrical Systems Notes** (`electrical_systems_notes`, note, optional): Add any notes or comments about the electrical systems.
-* **Fire Extinguishing System Testing** (`fire_extinguishing_system_testing`, select_one, optional): Select whether the fire extinguishing system has been tested, such as "True" or "False".
+* **Fire Extinguishing System Testing** (`fire_extinguishing_system_testing`, select_one, optional): Select whether the fire extinguishing system has been tested, such as Yes or No.
 * **Fire Extinguishing System Testing Frequency** (`fire_extinguishing_system_testing_frequency`, select_multiple, optional): Select the testing frequency of the fire extinguishing system, such as "Annually" or "Bi-Annually".
 * **Fire Extinguishing System Testing Frequency 2** (`fire_extinguishing_system_testing_frequency_2`, select_multiple, optional): Select the testing frequency 2 of the fire extinguishing system.

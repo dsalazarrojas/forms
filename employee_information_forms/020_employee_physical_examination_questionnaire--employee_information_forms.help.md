@@ -54,15 +54,15 @@ To complete this form, please follow these steps:
 
 ### Medical Conditions
 * **Medical Conditions**: A statement indicating whether you have any known medical conditions.
-  (Required: False, Type: select_one, Options: True, False)
+  (Required: False, Type: select_one, Options: Yes, No)
 
 ### Chronic Conditions
 * **Chronic Conditions**: A list of any chronic conditions you have.
-  (Required: False, Type: select_multiple, Options: True, False)
+  (Required: False, Type: select_multiple, Options: Yes, No)
 
 ### Smoking or Tobacco Use
 * **Smoking or Tobacco Use**: A statement indicating whether you use tobacco or smoke.
-  (Required: False, Type: select_one, Options: True, False)
+  (Required: False, Type: select_one, Options: Yes, No)
 
 ### Medical Devices or Equipment
 * **Medical Devices or Equipment**: A list of any medical devices or equipment you use.
@@ -74,12 +74,12 @@ To complete this form, please follow these steps:
 
 ### Regular Medications
 * **Regular Medications**: A list of any medications you take regularly.
-  (Required: False, Type: select_multiple, Options: True, False)
+  (Required: False, Type: select_multiple, Options: Yes, No)
 
 ### Medical Procedures or Surgeries
 * **Medical Procedures or Surgeries**: A list of any medical procedures or surgeries you have undergone.
-  (Required: False, Type: select_multiple, Options: True, False)
+  (Required: False, Type: select_multiple, Options: Yes, No)
 
 ### Medical Insurance
 * **Medical Insurance**: A statement indicating whether you have any medical insurance.
-  (Required: False, Type: select_multiple, Options: True, False)
+  (Required: False, Type: select_multiple, Options: Yes, No)

@@ -61,7 +61,7 @@ This form is designed to gather feedback from students about their experiences d
 
 ### Question 11: Do you like hybrid classes?
 * **Do_you_like_hybrid_classes** (`question_11`, `select_one`, required/optional): Do you like hybrid classes? Choose one of the following options:
-	+ True
+	+ Yes
 	+ False
 
 ### Question 12: Any comments?

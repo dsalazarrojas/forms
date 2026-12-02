@@ -60,12 +60,12 @@ This form is used to collect your preferences and feedback about the ambiance of
 
 ### 10. Would you recommend the current ambiance?
 - Select one of the following:
-  - True
+  - Yes
   - False
 
 ### 11. Will you return to this spa in the next 6 months?
 - Select one of the following:
-  - True
+  - Yes
   - False
 
 ### 12. How likely are you to recommend this spa to friends and family?

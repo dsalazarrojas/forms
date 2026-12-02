@@ -32,37 +32,37 @@ To complete this form, follow these steps:
 	+ Other
 * **Date of Visit** (`visit_date`, date, required): Select the date of your visit.
 * **Do you have a fever or elevated temperature?** (`fever`, select_one, required):
-	+ False
+	+ No
 	+ True
 	+ Unsure
 * **Do you have a cough or shortness of breath?** (`cough`, select_one, required):
-	+ False
+	+ No
 	+ True
 * **Do you have a sore throat or body aches?** (`sore_throat`, select_one, required):
-	+ False
+	+ No
 	+ True
 * **Have you lost your sense of taste or smell?** (`taste_smell`, select_one, required):
-	+ False
+	+ No
 	+ True
 * **Have you tested positive for COVID-19 in the past 14 days?** (`covid_diagnosis`, select_one, required):
-	+ False
+	+ No
 	+ True
 	+ Unsure
 * **Have you been in close contact with a COVID-19 positive person?** (`close_contact`, select_one, required):
-	+ False
+	+ No
 	+ True
 	+ Unsure
 * **Have you traveled to a high-risk COVID-19 area recently?** (`travel_exposure`, select_one, required):
-	+ False
+	+ No
 	+ True
 * **I confirm that my answers are truthful and accurate** (`accurate_answers`, select_one, required):
-	+ True
+	+ Yes
 	+ False
 * **I agree to follow all facility safety guidelines during my visit** (`follow_safety`, select_one, required):
-	+ True
+	+ Yes
 	+ False
 * **I agree to wear a mask if required** (`mask_compliance`, select_one, required):
-	+ True
+	+ Yes
 	+ False
 	+ As needed
 * **Screening Date** (`screening_date`, date, required): Select the date you completed this form.

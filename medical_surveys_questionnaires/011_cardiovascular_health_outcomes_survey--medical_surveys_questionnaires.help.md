@@ -21,7 +21,7 @@ The Cardiovascular Health Outcomes Survey is a form designed to collect data on 
 * **Participant ID (Required)** (`participant_id_reference`, `text`): Enter your assigned study ID to associate your responses with your identity.
 * **Current Age (Required)** (`age_years`, `number`): Enter your current age in years.
 * **Gender (Required)** (`gender_identity`, `select_one`): Select one of the following options: Male, Female, Non-binary, or Prefer not to say.
-* **Have you been diagnosed with hypertension? (Required)** (`hypertension_diagnosis_status`, `select_one`): Select one of the following options: True, False, or Not Sure.
+* **Have you been diagnosed with hypertension? (Required)** (`hypertension_diagnosis_status`, `select_one`): Select one of the following options: Yes, No, or Not Sure.
 * **Average Daily Physical Activity (minutes) (Required)** (`daily_physical_activity_minutes`, `number`): Report your average daily physical activity in minutes.
 * **Daily Fruit and Vegetable Intake (servings) (Required)** (`fruit_vegetable_intake_servings`, `number`): Report your daily fruit and vegetable intake in servings.
 * **Current Smoking Status (Required)** (`smoking_status_current`, `select_one`): Select one of the following options: Never Smoked, Former Smoker (Quit >1 year ago), Recent Quitter (Quit <1 year ago), or Current Smoker.

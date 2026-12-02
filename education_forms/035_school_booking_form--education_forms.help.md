@@ -33,10 +33,10 @@ To complete this form, follow the steps below:
 * **Email** (`email`, email, required/optional): Enter your contact email.
 * **Phone** (`phone`, text, required/optional): Enter your contact phone number.
 * **Confirm Email** (`confirm_email`, select_one, required/optional): Confirm that your provided email is correct.
-	+ True
+	+ Yes
 	+ False
 * **Confirm Phone** (`confirm_phone`, select_one, required/optional): Confirm that your provided phone number is correct.
-	+ True
+	+ Yes
 	+ False
 * **Submit** (`submit_button`, text, required/optional): Click this button to submit your booking request.
 

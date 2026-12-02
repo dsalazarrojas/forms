@@ -42,10 +42,10 @@ This form is designed to help assess and manage the risk of coronavirus (COVID-1
 * **Test Result Date** (`test_result_date`, date, optional): Enter the date the client received their COVID-19 test results.
 * **Test Result Time** (`test_result_time`, time, optional): Enter the time the client received their COVID-19 test results.
 * **Medical Attention Required** (`medical_attention_required`, select_one, optional): Indicate if medical attention is required:
-	+ False
+	+ No
 	+ True
 * **Medical Attention Provided** (`medical_attention_provided`, select_one, optional): Indicate if medical attention has been provided:
-	+ False
+	+ No
 	+ True
 * **Follow-Up Visit** (`follow_up_visit`, select_one, optional): Indicate the status of the follow-up visit:
 	+ Not Scheduled

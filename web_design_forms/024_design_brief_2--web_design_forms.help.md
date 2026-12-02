@@ -32,7 +32,7 @@ To complete this form, follow these steps:
 - **Contact Phone** (`contact_phone`, text, optional): Enter the phone number of the person responsible for the project.
 - **Project Description** (`project_description`, text, optional): Briefly describe the project in this field.
 - **Project Deadline** (`project_deadline`, date, required): Select the deadline for the project.
-- **Project Scope** (`project_scope`, select_one, required): This field indicates whether the project scope includes "True" or "False" options. Select "True" if the project scope includes options.
+- **Project Scope** (`project_scope`, select_one, required): This field indicates whether the project scope includes "True" or "False" options. Select Yes if the project scope includes options.
 - **Project Budget** (`project_budget`, number, optional): Enter the budget for the project, if applicable.
 - **Project Goals** (`project_goals`, text, optional): Enter the project's goals.
 - **Client Goals** (`client_goals`, text, optional): Enter the client's goals.

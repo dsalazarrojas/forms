@@ -25,6 +25,6 @@ This form is designed to collect information from donors about their charitable 
 * **Name as it should appear in recognition materials** (Recognition Name, text, required): Enter the name as you would like it to appear in our recognition materials.
 * **Is this donation in honor or memory of someone?** (In Honor or Memory of, text, optional): If this donation is in honor or memory of someone, please provide their name.
 * **Preferred Payment Method** (Payment Method, select_one, required): Choose your preferred payment method, such as credit card or PayPal.
-* **Will your employer match this donation?** (Company Match, select_one, optional): If your employer offers a matching donation program, select True.
+* **Will your employer match this donation?** (Company Match, select_one, optional): If your employer offers a matching donation program, select Yes.
 * **Company Name for Matching** (Matching Company Name, text, optional): If your employer offers a matching donation program, provide their name.
 * **Date of Donation** (Donation Date, date, required): Enter the date of the donation.

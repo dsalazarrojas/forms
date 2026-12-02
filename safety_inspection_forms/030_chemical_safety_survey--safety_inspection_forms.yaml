@@ -195,7 +195,7 @@ inputSchema:
       options:
       - Yes, multiple locations
       - Yes, one location
-      - 'False'
+      - 'No'
       - Not sure
       required: true
     - id: 19
@@ -204,8 +204,8 @@ inputSchema:
       hint: Any chemical-related incidents in the past year
       type: select_one
       options:
-      - 'True'
-      - 'False'
+      - 'Yes'
+      - 'No'
       required: true
     - id: 20
       name: incident_details
@@ -222,7 +222,7 @@ inputSchema:
       options:
       - Yes, multiple
       - Yes, one or two
-      - 'False'
+      - 'No'
       required: true
     - id: 22
       name: safety_communication

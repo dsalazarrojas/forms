@@ -41,7 +41,7 @@ To complete this form, simply fill out the fields with accurate and truthful inf
 * **Advocacy History** (`Advocacy History`, select one, optional): Have you previously advocated for healthcare or medication access issues?
 * **Details of Previous Advocacy** (`Details of Previous Advocacy`, text, optional): If yes, please describe your previous advocacy efforts.
 * **Willingness to Participate** (`Willingness to Participate`, select one, required): Are you willing to participate in further advocacy efforts?
-	+ True
+	+ Yes
 	+ False
 	+ Maybe
 * **Preferred Method of Participation** (`Preferred Method of Participation`, select multiple, optional): How would you prefer to participate in advocacy efforts?

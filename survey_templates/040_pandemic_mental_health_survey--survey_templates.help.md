@@ -39,14 +39,14 @@ To complete this form, follow these steps:
 	+ Community
 	+ Professional Help
 * **Healthcare Access**: Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Healthcare Provider Contact**: Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Healthcare Provider Name**: If you have a healthcare provider, enter their name here.
 * **Mental Health History**: Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
 * **Mental Health Services**: Select all that apply to you:
@@ -58,17 +58,17 @@ To complete this form, follow these steps:
 * **Healthcare Facility Visits**: Enter the number of times you visited a healthcare facility in the last month.
 * **Healthcare Facility Visits Last Month**: Enter the number of times you visited a healthcare facility in the last month.
 * **Medication Use**: Select one or both of the following:
-	+ True
+	+ Yes
 	+ False
 * **Medication Name**: If you are taking medication, enter the name here.
 * **Medication Dosage**: If you are taking medication, enter the dosage here.
 * **Symptoms**: Describe any symptoms you are experiencing.
 * **Symptoms Last Month**: Describe any symptoms you experienced in the last month.
 * **Mental Health Survey**: Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Mental Health Survey Last Month**: Select one of the following:
-	+ True
+	+ Yes
 	+ False
 * **Mental Health Survey Frequency**: Select one of the following:
 	+ Daily
@@ -77,10 +77,10 @@ To complete this form, follow these steps:
 	+ Rarely
 	+ Never
 * **Survey Completion**: Select one or both of the following:
-	+ True
+	+ Yes
 	+ False
 * **Survey Completion Last Month**: Select one or both of the following:
-	+ True
+	+ Yes
 	+ False
 
 ## Tips

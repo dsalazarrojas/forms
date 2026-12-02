@@ -43,7 +43,7 @@ The "Nurse Satisfaction Survey" is designed to collect feedback from nurses on t
 		- Extremely dissatisfied
 * **Do you feel supported by your supervisor?** (`do_you_feel_supported_by_your_supervisor`, select_one)
 	+ This question asks about whether you feel supported by your supervisor. Select the option that best matches your feelings:
-		- True
+		- Yes
 		- False
 * **How satisfied do you feel with your job security?** (`how_satisfied_do_you_feel_with_your_job_security`, select_one)
 	+ This question asks about your level of satisfaction with your job security. Select the option that best matches your feelings:
@@ -75,15 +75,15 @@ The "Nurse Satisfaction Survey" is designed to collect feedback from nurses on t
 		- Extremely dissatisfied
 * **Do you believe your workload is fair?** (`do_you_believe_your_workload_is_fair`, select_one)
 	+ This question asks about your belief about the fairness of your workload. Select the option that best matches your feelings:
-		- True
+		- Yes
 		- False
 * **Do you believe your workload is too high?** (`do_you_believe_your_workload_is_too_high`, select_one)
 	+ This question asks about your belief about whether your workload is too high. Select the option that best matches your feelings:
-		- True
+		- Yes
 		- False
 * **Do you believe your workload is too low?** (`do_you_believe_your_workload_is_too_low`, select_one)
 	+ This question asks about your belief about whether your workload is too low. Select the option that best matches your feelings:
-		- True
+		- Yes
 		- False
 
 ## Tips

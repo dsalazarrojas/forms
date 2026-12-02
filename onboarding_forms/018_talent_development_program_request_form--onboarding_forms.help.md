@@ -43,7 +43,7 @@ To complete this form, follow these steps:
 * **Trainer Email** (`trainer_email`, text, required): Enter the email of the trainer you would like to have for the training.
 * **Training Location** (`training_location`, text, required): Enter the location where you would like to have the training.
 * **Travel Expense Reimbursment** (`travel_expense_reimbursment`, number, optional): If you would like to be reimbursed for travel expenses, enter the amount.
-* **Training Funding** (`training_funding`, select_one, optional): If you would like to be funded, select 'True'.
+* **Training Funding** (`training_funding`, select_one, optional): If you would like to be funded, select Yes.
 * **Comments** (`comments`, note, optional): Enter any additional comments about the training you need.
 * **Submitter** (`submitter`, select_one, required): Choose who will be submitting the request (Employee, Manager, or Team Lead).
 * **Approver** (`approver`, select_one, required): Choose who will be approving the request (Employee, Manager, or Team Lead).

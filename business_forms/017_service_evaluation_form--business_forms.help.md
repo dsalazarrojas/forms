@@ -20,6 +20,6 @@ To complete this form, follow these steps:
 * **Facilitator Name** (`facilitator_name`, text, required/optional): If there was a facilitator or instructor for the course, enter their name.
 * **Knowledge of Subject Matter** (`knowledge_of_subject_matter`, number, required/optional): Please rate your level of knowledge on the subject matter on a scale from 1-5.
 * **Suggestions** (`suggestions`, text, required/optional): Share any suggestions you have for improving the program.
-* **Recommend** (`recommend`, select_one, required/optional): Answer the question "Would you recommend this course to your colleagues?" with the options "I would", "False", or "I do not know".
+* **Recommend** (`recommend`, select_one, required/optional): Answer the question "Would you recommend this course to your colleagues?" with the options "I would", No, or "I do not know".
 * **Additional Comments** (`additional_comments`, note, required/optional): Leave any additional comments or questions you have.
 * **Rating** (`rating`, number, required/optional): Rate your overall satisfaction with the service on a scale from 1-5.

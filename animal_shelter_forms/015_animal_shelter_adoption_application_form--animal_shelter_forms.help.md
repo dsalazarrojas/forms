@@ -27,18 +27,18 @@ To complete this form, simply fill out each field with the requested information
 * **If Renting Do You Have Landlord Approval for Pets** (9, select_one, required): Select how you've obtained approval from your landlord:
 	+ Yes - Written Approval Available
 	+ Yes - Verbal Approval
-	+ False
+	+ No
 	+ Not Applicable - I Own
 * **Do You Have a Yard** (10, select_one, required): Select the status of your yard:
 	+ Yes - Fenced
 	+ Yes - Unfenced
-	+ False
+	+ No
 	+ Not Applicable
 * **Fence Height** (11, text, required): If you selected "Yes" for "Do You Have a Yard", enter the height of your fence in feet.
 * **Number of People in Household** (12, number, required): Enter the number of people living in your household, including yourself.
 * **Ages of Children in Home** (13, text, required): If you have children, list their ages.
 * **Do You Currently Have Other Pets** (14, select_one, required): Select whether you currently have other pets:
-	+ True
+	+ Yes
 	+ False
 * **Describe Your Current Pets** (15, text, required): If you selected "True" for "Do You Currently Have Other Pets", describe your current pets, including species, breed, age, and temperament.
 * **Have You Ever Owned Pets Before** (16, select_one, required): Select whether you've ever owned pets before:

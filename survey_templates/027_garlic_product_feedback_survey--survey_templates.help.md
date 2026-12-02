@@ -23,7 +23,7 @@ To complete this form, follow the steps below:
 * **How Often Do You Buy This Product?** (`purchase_frequency`, select_multiple, optional): Choose how frequently you buy this product (Frequently, Occasionally, Rarely).
 * **Age** (`age_range`, number, optional): If you're comfortable sharing, please indicate your age.
 * **Email** (`email`, email, required): Enter your contact email address so we can respond to your feedback.
-* **Comments** (`comments`, select_multiple, optional): Check if you have any comments or suggestions about our product (True, False, Undecided).
+* **Comments** (`comments`, select_multiple, optional): Check if you have any comments or suggestions about our product (Yes, No, Undecided).
 * **Product Type** (`product_type`, select_one, optional): Choose the type of product you are providing feedback on (Garlic, Onion, Shallots).
 * **Location** (`location`, number, optional): If you'd like to share, please indicate your location.
 * **Name** (`name`, text, required): Enter your name so we can address you by name in our response.

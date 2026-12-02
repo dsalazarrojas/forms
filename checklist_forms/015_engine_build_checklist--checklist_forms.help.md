@@ -15,40 +15,40 @@ To complete this form, follow these steps:
 * **oil_pump** (oil_pump, select_one, required: false): Select the type of oil pump used in your engine.
 	+ Options: oil pump, electric pump
 * **oil_leak_test** (oil_leak_test, select_multiple, required: false): Check the oil leak test results for your engine.
-	+ Options: True, False
+	+ Options: Yes, No
 * **coolant_leak_test** (coolant_leak_test, select_multiple, required: false): Check the coolants leak test results for your engine.
-	+ Options: True, False
+	+ Options: Yes, No
 * **engine_mounts** (engine_mounts, text, required: false): Enter any additional information about the engine mounts.
 * **fuel_system_check** (fuel_system_check, select_one, required: false): Check the status of the fuel system.
-	+ Options: True, False
+	+ Options: Yes, No
 * **oil_system_check** (oil_system_check, select_one, required: false): Check the status of the oil system.
-	+ Options: True, False
+	+ Options: Yes, No
 * **engine_block** (engine_block, select_multiple, required: false): Check the status of the engine block.
-	+ Options: True, False
+	+ Options: Yes, No
 * **engine_block_location** (engine_block_location, text, required: false): Enter the location of the engine block.
 * **engine_cylinder_head** (engine_cylinder_head, text, required: false): Enter any additional information about the engine cylinder head.
 * **engine_cylinder_head_location** (engine_cylinder_head_location, text, required: false): Enter the location of the engine cylinder head.
 * **engine_cylinder_head_type** (engine_cylinder_head_type, select_one, required: false): Check the type of engine cylinder head.
-	+ Options: True, False
+	+ Options: Yes, No
 * **crankshaft** (crankshaft, select_multiple, required: false): Check the status of the crankshaft.
-	+ Options: True, False
+	+ Options: Yes, No
 * **crankshaft_location** (crankshaft_location, text, required: false): Enter any additional information about the crankshaft location.
 * **crankshaft_type** (crankshaft_type, select_one, required: false): Check the type of crankshaft.
-	+ Options: True, False
+	+ Options: Yes, No
 * **camshaft** (camshaft, select_multiple, required: false): Check the status of the camshaft.
-	+ Options: True, False
+	+ Options: Yes, No
 * **camshaft_location** (camshaft_location, text, required: false): Enter any additional information about the camshaft location.
 * **camshaft_type** (camshaft_type, select_one, required: false): Check the type of camshaft.
-	+ Options: True, False
+	+ Options: Yes, No
 * **connecting_rods** (connecting_rods, select_multiple, required: false): Check the status of the connecting rods.
-	+ Options: True, False
+	+ Options: Yes, No
 * **connecting_rods_location** (connecting_rods_location, text, required: false): Enter any additional information about the connecting rods location.
 * **camshaft_lube** (camshaft_lube, text, required: false): Enter any information about the camshaft lube.
 * **piston_pin** (piston_pin, select_multiple, required: false): Check the status of the piston pin.
-	+ Options: True, False
+	+ Options: Yes, No
 * **piston_pin_location** (piston_pin_location, text, required: false): Enter the location of the piston pin.
 * **piston_cylinder** (piston_cylinder, select_multiple, required: false): Check the status of the piston cylinder.
-	+ Options: True, False
+	+ Options: Yes, No
 * **piston_cylinder_location** (piston_cylinder_location, text, required: false): Enter any additional information about the piston cylinder location.
 
 ## Tips

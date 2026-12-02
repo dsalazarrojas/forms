@@ -21,33 +21,33 @@ This form is used to collect health-related information from students, which wil
 * **Screening Date** (`screening_date`, date, required): Enter the date you are submitting this form.
 * **-- Health Screening Questions --** (`health_section`, note, required): This section will help guide you through the subsequent questions.
 * **Do you have a fever or high temperature?** (`fever_symptoms`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
-* **Temperature Reading if Applicable** (`temperature_reading`, number, optional): If you answered "True" above, enter your current temperature in Fahrenheit.
+* **Temperature Reading if Applicable** (`temperature_reading`, number, optional): If you answered Yes above, enter your current temperature in Fahrenheit.
 * **Do you have a persistent cough?** (`cough_symptoms`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Do you have difficulty breathing?** (`breathing_difficulty`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Have you experienced loss of taste or smell?** (`loss_taste_smell`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Are you experiencing unusual fatigue or weakness?** (`fatigue`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Do you have a headache or body aches?** (`headache_body_ache`, select_one, optional): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Do you have nausea, vomiting, or diarrhea?** (`nausea_vomiting`, select_one, optional): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Have you been exposed to someone with COVID-19?** (`covid_exposure`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Unknown
 * **Have you tested positive for COVID-19?** (`covid_diagnosis`, select_one, required): Answer:
-	+ 'True'
+	+ Yes
 	+ 'False'
 	+ Currently awaiting results
 * **If yes, when was the positive test?** (`diagnosis_date`, date, optional): Enter the date of the positive test.

@@ -31,7 +31,7 @@ To complete this form, follow these steps:
 * **Email**: This field is for your email address. If you have an email address associated with your account, please enter it.
 * **Phone**: This field is for your phone number. If you have a phone number associated with your account, please enter it.
 * **In App**: This field allows you to select which methods you would like to receive notifications through our app.
-* **Event Reminders**: This field asks you to select whether you want to receive event reminders or not. You can choose from three options: True, False, or not preferred.
+* **Event Reminders**: This field asks you to select whether you want to receive event reminders or not. You can choose from three options: Yes, No, or not preferred.
 
 Tips:
 

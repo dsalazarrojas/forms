@@ -22,7 +22,7 @@ This form is designed to register employees for training sessions and collect in
 * **Session Time Preference** (Optional): Choose your preferred session time (Morning, Afternoon, Evening, Full Day, or Online).
 * **Preferred Delivery Format** (Optional): Choose your preferred delivery format (In-person classroom, Online/Virtual, Hybrid, or Self-paced).
 * **Expected Training Hours** (Optional): Not required but can be used for tracking purposes.
-* **Will This Lead to Certification?** (Optional): Select 'True' if the training will lead to certification.
+* **Will This Lead to Certification?** (Optional): Select Yes if the training will lead to certification.
 * **Learning Objectives** (Optional): Describe what you hope to gain from this training.
 * **Accessibility or Accommodation Needs** (Optional): If you have any special requirements, enter them here.
 * **Dietary Restrictions** (Optional): If meals are provided, enter any dietary restrictions you have.

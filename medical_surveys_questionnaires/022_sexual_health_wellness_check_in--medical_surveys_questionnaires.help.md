@@ -19,7 +19,7 @@ To complete this form, follow these steps:
 * **Age**: Enter your current age.
 * **Sexual Orientation**: Select all options that apply from Gay, Lesbian, Bisexual, Heterosexual, Asexual, Aromantic, Pansexual, Polysex, Other, or Prefer Not to Say.
 * **Sexual Activity**: Select all options that apply from Frequently, Occasionally, Rarely, or Never.
-* **Pain**: Select all options that apply from True, False.
+* **Pain**: Select all options that apply from Yes, No.
 * **Mental Health**: Select True or False.
 * **Alcohol Use**: Select all options that apply from Frequently, Occasionally, Rarely, or Never.
 * **Drug Use**: Select all options that apply from Frequently, Occasionally, Rarely, or Never.

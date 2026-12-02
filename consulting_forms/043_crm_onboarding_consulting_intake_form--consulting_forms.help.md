@@ -48,10 +48,10 @@ To complete this form, simply fill out the fields as instructed, providing as mu
 	+ API access
 	+ Integration with other systems
 * **Data Migration Needed** (`data_migration`, select_one, required): Select if you need to import existing data:
-	+ True
+	+ Yes
 	+ False
 	+ Unsure
-* **Data Source for Migration** (`data_source`, text, optional): If you selected "True" above, enter the current system or format of your data.
+* **Data Source for Migration** (`data_source`, text, optional): If you selected Yes above, enter the current system or format of your data.
 * **CRM User Team Size** (`team_size`, number, required): Enter the number of team members who will use the CRM.
 * **Training and Support Needs** (`training_needs`, select_multiple, optional): Check all the training and support needs you require:
 	+ User training

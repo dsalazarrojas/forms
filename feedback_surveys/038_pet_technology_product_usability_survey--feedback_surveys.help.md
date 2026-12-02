@@ -26,9 +26,9 @@ This form is designed to gather your opinions and feedback on the usability of P
 - **pet_usability_survey_feature_ideas** (`pet_usability_survey_feature_ideas`, text, optional): Please share any feature ideas you think would enhance the PetTech product usability.
 - **pet_product_improvement_ideas** (`pet_product_improvement_ideas`, text, optional): If you could suggest improvements to the existing PetTech products, please type them here.
 - **pet_survey_completion** (`pet_survey_completion`, select_one, optional): Would you be willing to participate in future surveys about PetTech products?
-  - 'True'
+  - Yes
   - 'False'
-- **pet_survey_completion_reason** (`pet_survey_completion_reason`, text, optional): If you selected 'False', please explain why.
+- **pet_survey_completion_reason** (`pet_survey_completion_reason`, text, optional): If you selected No, please explain why.
 
 ## Tips
 - Please be honest and provide as much detail as you'd like.

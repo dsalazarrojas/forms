@@ -18,7 +18,7 @@ To complete this form, please follow the instructions below:
 * **Phone Number** (`phone`, text, required): Enter your phone number.
 * **Screening Date** (`screening_date`, date, required): The date of the screening.
 * **Previous COVID-19 Infection** (`previous_covid`, select_one, required): Answer 'True' if you have previously had COVID-19.
-* **Date of Infection** (`covid_infection_date`, date, optional): If you answered 'True' to the previous question, enter the date of your previous COVID-19 infection.
+* **Date of Infection** (`covid_infection_date`, date, optional): If you answered Yes to the previous question, enter the date of your previous COVID-19 infection.
 * **Currently Experiencing Illness** (`current_illness`, select_one, required): Answer 'True' if you are currently experiencing fever, cough, or other symptoms.
 * **Severe Allergies** (`severe_allergies`, select_one, required): Answer 'True' if you have severe allergies, especially to vaccine components.
 * **Allergy Details** (`allergy_details`, text, optional): If you have severe allergies, describe them here.

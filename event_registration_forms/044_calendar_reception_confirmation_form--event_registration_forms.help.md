@@ -44,14 +44,14 @@ This form is used to confirm your attendance and details for an event. Please fi
 	+ Coffee or tea
 * **Accessibility Needs** (Accessibility Needs, text, optional): If you need any special accommodations, please let us know.
 * **Transportation Needed** (Transportation Needed, select_one, optional):
-	+ False
+	+ No
 	+ Yes, need information
 	+ Yes, need arrangement
 * **Parking Needed** (Parking Needed, select_one, optional):
-	+ True
+	+ Yes
 	+ False
 * **Hotel Accommodation Needed** (Hotel Accommodation Needed, select_one, optional):
-	+ False
+	+ No
 	+ Yes, please send information
 	+ Yes, need booking assistance
 * **Special Requests** (Special Requests, text, optional): If you have any special requests or notes, please mention them here.

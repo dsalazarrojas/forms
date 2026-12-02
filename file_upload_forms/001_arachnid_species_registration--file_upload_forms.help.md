@@ -36,5 +36,5 @@ The Arachnid Species Registration form is designed to collect detailed informati
 * **Distinctive Features**: Describe any distinctive features or markings of the species.
 * **Observed Behavior**: Describe any observed behavior of the species, such as web-building or hunting.
 * **Research Priority**: (Optional) Select the research priority level, which can be low, medium, high, or critical.
-* **Data Sharing Consent**: Select whether data can be shared with other researchers, with options for 'True', 'False', or 'Ask me first'.
+* **Data Sharing Consent**: Select whether data can be shared with other researchers, with options for Yes, No, or 'Ask me first'.
 * **Additional Notes**: Enter any additional notes or observations about the species.

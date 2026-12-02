@@ -47,8 +47,8 @@ To complete this form, follow the instructions below:
 * **What is your phone number? (id: 12)**
 	+ Enter your phone number.
 * **Should we follow up with you via email? (id: 13)**
-	+ Select one of the options: "Not Now", "True", or "Later".
+	+ Select one of the options: "Not Now", Yes, or "Later".
 	+ This question helps us know when to follow up with you via email.
 * **Should we follow up with you via phone? (id: 14)**
-	+ Select one of the options: "Never", "Only Sometimes", or "True".
+	+ Select one of the options: "Never", "Only Sometimes", or Yes.
 	+ This question helps us know when to follow up with you via phone.

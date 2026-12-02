@@ -43,7 +43,7 @@ To complete this form, follow the instructions below:
 * **Emergency Contact Phone** (emergency_contact_phone, text, required): Enter the phone number of your emergency contact.
 * **I agree to the health and waiver form** (health_waiver, select_one, required): Confirm that you have read and agree to the health and waiver form:
 	+ Yes, I agree
-	+ False
+	+ No
 * **Registration Fee Paid** (registration_fee, number, required): Enter the amount you have paid as the registration fee.
 
 ## Tips

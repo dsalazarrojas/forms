@@ -39,7 +39,7 @@ To complete this survey, please follow these steps:
 		- Not Important
 * **Department Recognition** (`department_recognition`, select_one, required): Check if recognition is given in your department.
 	+ Choose one of the following options:
-		- True
+		- Yes
 		- False
 * **Frequency of Recognition by Department** (`frequency_of_recognition_by_department`, number, not required): This question is not required, but it will help us understand when recognition is given in your department. Please use the format: `###`.
 * **Employee Input** (`employee_input`, text, required): Share any additional information about recognition that you think is important.
@@ -54,7 +54,7 @@ To complete this survey, please follow these steps:
 * **Phone Number** (`phone_number_input`, text, not required): Share your phone number for any follow-up questions or discussions.
 * **Comments** (`comments`, select_multiple, not required): Check if you have any comments about the recognition process.
 	+ Select all that apply:
-		- True
+		- Yes
 		- False
 		- Unsure
 * **Comments** (`comments`, text, not required): Share any additional comments about recognition.

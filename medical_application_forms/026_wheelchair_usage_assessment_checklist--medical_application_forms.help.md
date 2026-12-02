@@ -19,12 +19,12 @@ This form is designed to assess the usage of wheelchairs for individuals with mo
 * **Mobility** (`mobility`, text, required): This section collects information about the individual's mobility level. Please describe their current mobility level.
 * **Independence** (`independence`, number, required): This section collects information about the individual's level of independence. Please enter a numerical value between 0 and 10, where 0 means fully dependent and 10 means fully independent.
 * **Self-care** (`selfcare`, select_one, required): This section assesses the individual's self-care needs. Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Self-care frequency** (`selfcare_frequency`, number, required): This section collects information about how often the individual requires self-care. Please enter a numerical value.
 * **Caregiver support** (`caregiver_support`, select_one, required): This section assesses the level of caregiver support the individual receives. Select one of the following:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Caregiver support frequency** (`caregiver_support_frequency`, number, required): This section collects information about how often the individual receives caregiver support. Please enter a numerical value.
@@ -74,7 +74,7 @@ This form is designed to assess the usage of wheelchairs for individuals with mo
 	+ Other
 * **Medical procedures aids frequency** (`medical_procedures_aids_frequency`, number, required): This section collects information about how often the individual uses medical procedures aids. Please enter a numerical value.
 * **Medication** (`medication`, select_multiple, required): This section assesses the individual's medication needs. Select all that apply:
-	+ True
+	+ Yes
 	+ False
 	+ Not Applicable
 * **Medication frequency** (`medication_frequency`, number, required): This section collects information about how often the individual takes medication. Please enter a numerical value.

@@ -78,7 +78,7 @@ This form is designed to collect information for the supply of anti-slip mats, p
 	+ Net 30 account
 * **Purchase Order Number** (`po_number`, text, optional): PO number if applicable.
 * **Billing Address Same** (`billing_address_same`, select_one, required): Is billing address the same as shipping:
-	+ 'True'
+	+ Yes
 	+ 'False'
 * **Special Requests or Notes** (`special_requests`, text, optional): Any additional requirements.
 * **Terms and Conditions** (`terms_accepted`, select_one, required): Do you agree to terms:
