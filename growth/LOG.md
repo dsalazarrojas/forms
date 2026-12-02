@@ -25,8 +25,12 @@ Track every twice-weekly growth cycle here so the agent never repeats work, pres
     - **GA4 / Firebase (`giccollect`, 28d):** **7,008 MAU**, 36,679 sessions, 27,376 `NewInstances`, 17,527 `SendInstances`. **Smoking gun:** `GicOfferNoShowIntroductoryEmpty` fired **13,645 times across 5,590 users (80% of MAU!)**.
     - **GIC Collect Website (`gic.mx`, 28d):** 1,025 active users, 1,119 sessions (90 from Google Organic).
     - **App Store Subscriptions (Vendor `85006654`, Nov 30):** **99 active paid subscribers** (60 Monthly, 22 Quarterly, 15 Yearly, 2 XmlIns), **only 5 active free trials**, **58 stuck in Billing Retry**, **0 in Grace Period**. Paid units grew +17% MoM (65 Sep → 76 Oct). **Top paying countries:** Nigeria (`NG`: 44 subs / 44%), Brazil (`BR`: 10), USA (`US`: 10), Ghana (`GH`: 4), Uganda (`UG`: 3), Colombia (`CO`: 3).
+    - **RevenueCat (4 projects, Dec 2):** GIC Collect: **107 active subs**, **17 active trials**, **$312.14 MRR**, **$321.96 28d revenue**, **3,174 new customers**, **8,026 active users**. Companion apps: XLSForm Recovery (45 MAU, $0), XLSForm Creation (25 MAU, $0), Photo AI (1 MAU, $0).
     - **AdMob (90d, Sep 3–Dec 1):** MX$4,265.35 (~MX$1,422/mo; 68.8% Interstitial, 31.2% Banner). **91% comes from Africa/RoW**; all 10 Tier-1 countries combined earn only **MX$129/mo (~$6.50 USD/mo)**.
     - **App Store Reviews (`1485932698`):** 54 reviews, avg **2.91★** (20/54 cite ads, including Tier-1 evaluators in `GBR`, `AUS`, `CAN`, `CHE`).
+    - **Live changes shipped Dec 2:**
+      - Enabled **16-day Billing Grace Period** in App Store Connect (target: recover part of the 58 Billing Retry subs; re-measure Dec 9 & Dec 16).
+      - Pushed `dsalazarrojas.github.io` (`4cb7c45`): added SEO front matter + GIC XLSForm Suite + Team Licenses to `gic.mx/` home, and added EN/ES/FR cross-promo cards (`XLSForm Creation`, `XLSForm Recovery`, `forms.gic.mx`) into `bannerFS.html` & `banner.html`.
 
 ### Bottleneck Chosen
 - **Conversion to `gic.mx` / GicCollect:** All 400 guide pages pitched offline XLSForm collection using *KoboCollect or ODK Collect* (Android-only) and **never mentioned GicCollect (iOS) or `gic.mx`**.
