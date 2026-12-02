@@ -6,13 +6,14 @@ Automated twice-weekly SEO & conversion growth loop for the `sc-domain:gic.mx` p
 
 ## 1. Sites Targeted
 
-| Site | Primary Goal | Local Repo |
-|---|---|---|
-| **`forms.gic.mx`** | Grow organic search traffic & convert field/XLSForm visitors to `gic.mx` / GicCollect | `/Volumes/2tb Mac Pro M2/GitHub/forms` |
-| **`gic.mx`** | Capture ODK Collect for iOS / iPhone / XLSForm demand → App Store installs | `/Volumes/2tb Mac Pro M2/GitHub/Odk-Collect-for-IOS` |
-| **`onepageapps.gic.mx`** | Convert ranking embeddable widget queries into clicks (static landing pages) | `/Volumes/2tb Mac Pro M2/GitHub/onePageApps` |
-| **`photofilters.gic.mx`** | Grow seasonal & style-based photo filter discovery | `/Volumes/2tb Mac Pro M2/GitHub/gicPhotoFilters` |
-| **`excel.gic.mx`** | Showcase & grow SQLForge-generated Excel business apps (toward self-serve app builder) | `/Volumes/2tb Mac Pro M2/GitHub/IS` |
+| Site | Mode | Primary Goal | Local Repo / Data |
+|---|---|---|---|
+| **`forms.gic.mx`** | Auto-execute safe SEO/CTA fixes | Grow organic search traffic & convert field/XLSForm visitors to `gic.mx` / GicCollect | `/Volumes/2tb Mac Pro M2/GitHub/forms` |
+| **`gic.mx`** | Auto-execute safe SEO/CTA fixes | Capture ODK Collect for iOS / iPhone / XLSForm demand → App Store installs | `/Volumes/2tb Mac Pro M2/GitHub/Odk-Collect-for-IOS` |
+| **`onepageapps.gic.mx`** | Auto-execute safe SEO/CTA fixes | Convert ranking embeddable widget queries into clicks (static landing pages) | `/Volumes/2tb Mac Pro M2/GitHub/onePageApps` |
+| **`photofilters.gic.mx`** | Auto-execute safe SEO/CTA fixes | Grow seasonal & style-based photo filter discovery | `/Volumes/2tb Mac Pro M2/GitHub/gicPhotoFilters` |
+| **`excel.gic.mx`** | Auto-execute safe SEO/CTA fixes | Showcase & grow SQLForge-generated Excel business apps (toward self-serve app builder) | `/Volumes/2tb Mac Pro M2/GitHub/IS` |
+| **`cazaremates.mx`** | **Propose-only (`- [ ]` checkboxes)** | Grow deals/SEO/Twitter reach using GSC + X extension metrics + `../fbManagement` wholesaler data | `/Volumes/2tb Mac Pro M2/GitHub/cazaRemates` + `/Volumes/2tb Mac Pro M2/GitHub/fbManagement` |
 
 ---
 
