@@ -20,7 +20,8 @@ except ImportError:  # pragma: no cover - PyYAML is required for question lists
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DOCS_INDEX = ROOT / "docs" / "forms-index.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from forms_index_io import load_index  # noqa: E402
 GUIDES_DIR = ROOT / "guides"
 CATEGORIES_DIR = ROOT / "categories"
 SITE_URL = "https://forms.gic.mx"
@@ -1151,7 +1152,7 @@ def main() -> None:
     parser.add_argument("--no-sitemap", action="store_true", help="Leave the submitted sitemap files byte-for-byte unchanged.")
     parser.add_argument("--indexes-only", action="store_true", help="Refresh guide/category indexes without rewriting individual guide pages.")
     args = parser.parse_args()
-    data = json.loads(DOCS_INDEX.read_text(encoding="utf-8"))
+    data = load_index()
     forms = data["forms"]
     selected, by_category = build_guides(forms, write_guides=not args.indexes_only)
     build_guide_index(selected)

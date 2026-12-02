@@ -28,7 +28,9 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "docs" / "top-20-canonical.json"
-FORMS_INDEX = ROOT / "docs" / "forms-index.json"
+sys.path.insert(0, str(ROOT / "scripts"))
+from forms_index_io import load_index, write_index  # noqa: E402
+import build_catalog  # noqa: E402
 UPSTREAM = ROOT.parent / "jotformExtract" / "tools" / "generate_xlsform_from_inputschema.py"
 XLS2XFORM = ROOT.parent / "jotformExtract" / ".xlsform_venv" / "bin" / "xls2xform"
 DISCLAIMER = "# Curated GIC Forms template. Review requirements, consent, and local compliance before publishing.\n"
@@ -747,7 +749,7 @@ def validate_parity_and_layout() -> None:
 
 
 def update_index_and_guides(manifest: dict[str, Any]) -> None:
-    index_data = json.loads(FORMS_INDEX.read_text(encoding="utf-8"))
+    index_data = load_index(ROOT)
     index_by_path = {item["filePath"]: item for item in index_data["forms"]}
     selected_records = []
     for definition in FORMS:
@@ -762,7 +764,8 @@ def update_index_and_guides(manifest: dict[str, Any]) -> None:
         record["hasHelp"] = True
         record["helpSnippet"] = definition["purpose"]
         selected_records.append(dict(record))
-    FORMS_INDEX.write_text(json.dumps(index_data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    write_index(index_data, ROOT)
+    build_catalog.write_outputs(index_data)
 
     seo_path = ROOT / "scripts" / "generate_static_seo.py"
     spec = importlib.util.spec_from_file_location("gic_static_seo", seo_path)
