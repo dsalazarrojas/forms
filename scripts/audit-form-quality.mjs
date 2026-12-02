@@ -3,9 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadFormsIndex } from './forms-index-io.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const INDEX_PATH = path.join(ROOT, 'docs/forms-index.json');
 const TOP_PATH = path.join(ROOT, 'docs/top-20-canonical.json');
 const OUTPUT_PATH = path.join(ROOT, 'docs/forms-quality.json');
 const FEATURED_OUTPUT_PATH = path.join(ROOT, 'docs/forms-featured.json');
@@ -171,7 +171,7 @@ function inspectForm(form, yaml, duplicateCount, canonicalRecord, submittedGuide
 }
 
 export function buildAudit() {
-  const index = JSON.parse(fs.readFileSync(INDEX_PATH, 'utf8'));
+  const index = loadFormsIndex(ROOT);
   const top = JSON.parse(fs.readFileSync(TOP_PATH, 'utf8'));
   const canonicalByPath = new Map(top.forms.map(item => [item.filePath, item]));
   const submittedGuidePaths = loadSubmittedGuidePaths();
@@ -264,7 +264,7 @@ export function serializeAudit(audit) {
 }
 
 export function buildFeaturedCatalog(audit) {
-  const index = JSON.parse(fs.readFileSync(INDEX_PATH, 'utf8'));
+  const index = loadFormsIndex(ROOT);
   const byPath = new Map(index.forms.map((form, sourceIndex) => [form.filePath, { form, sourceIndex }]));
   const forms = audit.recommendations.map(recommendation => {
     const indexed = byPath.get(recommendation.filePath);

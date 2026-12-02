@@ -3,12 +3,15 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INDEX_PATH = ROOT / "docs" / "forms-index.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from forms_index_io import load_index, write_index  # noqa: E402
+import build_catalog  # noqa: E402
 
 
 def strip_thinking_blocks(text: str) -> str:
@@ -70,7 +73,7 @@ def make_help_snippet(help_path: Path, max_chars: int = 220) -> str:
 
 
 def main() -> None:
-    data = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
+    data = load_index(ROOT)
     forms = data.get("forms", [])
 
     help_count = 0
@@ -100,13 +103,14 @@ def main() -> None:
             form.pop("helpSnippet", None)
 
     data["generatedAt"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    INDEX_PATH.write_text(json.dumps(data, ensure_ascii=True, separators=(",", ":")), encoding="utf-8")
+    index_path = write_index(data, ROOT)
+    build_catalog.write_outputs(data)
 
     print(json.dumps({
         "totalForms": len(forms),
         "hasHelp": help_count,
         "helpSnippets": snippet_count,
-        "indexPath": str(INDEX_PATH),
+        "indexPath": str(index_path),
     }))
 
 

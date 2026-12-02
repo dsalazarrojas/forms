@@ -7,7 +7,7 @@ Empty means one of:
 - missing `inputSchema.properties.pages`
 - `pages` is present but empty
 
-When `docs/forms-index.json` is present, the script uses its `questionCount`
+When `data/forms-index.json.gz` is present, the script uses its `questionCount`
 metadata as a fast path and only falls back to YAML parsing for files that are
 not covered by the index or look suspicious.
 """
@@ -18,6 +18,9 @@ import argparse
 import json
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from forms_index_io import index_path as _index_path, load_index as _load_index  # noqa: E402
 
 try:
     import yaml
@@ -68,12 +71,11 @@ def classify_yaml(path: Path) -> str | None:
 
 
 def load_index(root: Path) -> dict[str, dict]:
-    index_path = root / "docs" / "forms-index.json"
-    if not index_path.exists():
+    if _index_path(root) is None:
         return {}
 
     try:
-        payload = json.loads(index_path.read_text(encoding="utf-8"))
+        payload = _load_index(root)
     except Exception:
         return {}
 
@@ -131,7 +133,7 @@ def main() -> int:
 
     print(f"Scanned {len(yaml_files)} YAML files under {root}")
     if indexed_forms:
-        print(f"Used docs/forms-index.json fast path for {len(indexed_forms)} files")
+        print(f"Used forms index (data/forms-index.json.gz) fast path for {len(indexed_forms)} files")
     print(f"Empty YAML forms: {len(empty_forms)}")
 
     if args.list:
