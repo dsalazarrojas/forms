@@ -22,8 +22,8 @@ Automated twice-weekly SEO & conversion growth loop for the `sc-domain:gic.mx` p
 - **Human Guide (this file):** `growth/README.md`
 - **Agent Playbook & Rules:** `growth/AGENT_PROMPT.md` (what the agent checks, Cloudflare `<60%` free-tier guardrail, sitemap freeze rule, and how it picks 1–2 improvements per cycle)
 - **Running Log & Results:** `growth/LOG.md` (chronological record of every baseline, hypothesis, exact change shipped, and 7–14 day review result)
-- **Live GSC & App Store Snapshots:** `growth/snapshots/YYYY-MM-DD/gsc-portfolio.json` (all 5 web properties) and `asc-portfolio.json` (`GIC Collect`, `GIC XLSForm Creation`, `GIC XLSForm Recovery`, `GIC Photo AI`, `PriceChecker` — reviews, ratings, IAPs, subscriptions, and Xcode performance overview)
-- **Snapshot Scripts:** `scripts/fetch_gsc_snapshot.mjs` (GSC via `../cazaRemates/private/gsc-service-account.json`) and `scripts/fetch_asc_snapshot.mjs` (App Store Connect via `asc` CLI)
+- **Live Snapshots:** `growth/snapshots/YYYY-MM-DD/gsc-portfolio.json` (all 5 web properties), `asc-portfolio.json` (App Store Connect reviews/IAPs/subscriptions/performance), and `ga4-portfolio.json` (GA4 web + GIC Collect Firebase Analytics events)
+- **Snapshot Scripts:** `scripts/fetch_gsc_snapshot.mjs`, `scripts/fetch_asc_snapshot.mjs`, and `scripts/fetch_ga4_snapshot.mjs`
 
 ---
 
