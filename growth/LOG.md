@@ -29,8 +29,13 @@ Track every twice-weekly growth cycle here so the agent never repeats work, pres
 - Adding explicit **GicCollect (iOS)** and **`gic.mx`** mentions with UTM-tagged, GA4-tracked CTAs (`cta="giccollect"` and `cta="gic_mx"`) in every guide's "Other ways to use it" list, "How to publish it" offline paragraph, FAQ, and footer will start driving qualified iOS/XLSForm traffic from `forms.gic.mx` to `gic.mx` and the GicCollect App Store listing at $0 server cost.
 
 ### Changes Made
-- Created growth operating system: `growth/AGENT_PROMPT.md`, `growth/LOG.md`, `growth/snapshots/README.md`.
+- Created growth operating system: `growth/AGENT_PROMPT.md`, `growth/LOG.md`, `growth/snapshots/README.md`, and automated zero-dep GSC fetcher `scripts/fetch_gsc_snapshot.mjs` (pulling `forms.gic.mx`, `gic.mx`, `onepageapps.gic.mx`, `photofilters.gic.mx`).
 - Updated `scripts/generate_static_seo.py` to include GicCollect (iOS) + `gic.mx` UTM links and `data-cta` attributes across all 400 generated guide pages (regenerated with `--no-sitemap` to preserve the sitemap freeze).
+- Updated `index.html` Featured Template Guides to link directly to top GSC striking-distance pages (`035-chemist-job-application-form`, `007-alumni-reunion-registration-form`, alongside `033-chemical-spill-report-form`, `007-cargo-security-inspection-form`, `017-amazon-order-return-form`).
+- Fixed `../Odk-Collect-for-IOS/docs/` (`gic.mx/Odk-Collect-for-IOS/`):
+  - Added Jekyll SEO `title`/`description` front matter + `forms.gic.mx` cross-links to `GIC Collect features.md` (486 impr, pos 7.5) and `README.md`.
+  - Added `canonical_url` + SEO front matter to `ManualGICCollectEnglish.md` and `ManualGICCollectEspanol.md` to eliminate duplicate-URL cannibalization against `gic.mx/GICCollectManual...`.
+  - Created French landing page `telecharger-odk-collect-iphone.md` targeting `télécharger odk collect pour iphone` (71 impr, pos 6.2).
 - Documented `giccollect` and `gic_mx` CTA values in `docs/ANALYTICS_EVENTS.md` and added test coverage in `tests/seo-guides.test.js`.
 - Scheduled recurring twice-weekly growth review (Mon & Thu mornings).
 
