@@ -21,6 +21,12 @@ Track every twice-weekly growth cycle here so the agent never repeats work, pres
     2. `guides/035-chemist-job-application-form-job-application-forms.html` — **88 impressions, 0 clicks**
     3. `guides/007-alumni-reunion-registration-form-event-registration-forms.html` — **65 impressions, 0 clicks**
   - **Cloudflare Free Tier (`f.gic.mx`):** Hosted responses moved from KV to D1 (0 KV writes, 3 D1 rows/submit → ~33,000 submits/day capacity on Free tier). 12 published forms, 20 total responses migrated.
+  - **GIC Collect iOS Real Telemetry & Monetization Baseline (2026-12-02):**
+    - **GA4 / Firebase (`giccollect`, 28d):** **7,008 MAU**, 36,679 sessions, 27,376 `NewInstances`, 17,527 `SendInstances`. **Smoking gun:** `GicOfferNoShowIntroductoryEmpty` fired **13,645 times across 5,590 users (80% of MAU!)**.
+    - **GIC Collect Website (`gic.mx`, 28d):** 1,025 active users, 1,119 sessions (90 from Google Organic).
+    - **App Store Subscriptions (Vendor `85006654`, Nov 30):** **99 active paid subscribers** (60 Monthly, 22 Quarterly, 15 Yearly, 2 XmlIns), **only 5 active free trials**, **58 stuck in Billing Retry**, **0 in Grace Period**. Paid units grew +17% MoM (65 Sep → 76 Oct). **Top paying countries:** Nigeria (`NG`: 44 subs / 44%), Brazil (`BR`: 10), USA (`US`: 10), Ghana (`GH`: 4), Uganda (`UG`: 3), Colombia (`CO`: 3).
+    - **AdMob (90d, Sep 3–Dec 1):** MX$4,265.35 (~MX$1,422/mo; 68.8% Interstitial, 31.2% Banner). **91% comes from Africa/RoW**; all 10 Tier-1 countries combined earn only **MX$129/mo (~$6.50 USD/mo)**.
+    - **App Store Reviews (`1485932698`):** 54 reviews, avg **2.91★** (20/54 cite ads, including Tier-1 evaluators in `GBR`, `AUS`, `CAN`, `CHE`).
 
 ### Bottleneck Chosen
 - **Conversion to `gic.mx` / GicCollect:** All 400 guide pages pitched offline XLSForm collection using *KoboCollect or ODK Collect* (Android-only) and **never mentioned GicCollect (iOS) or `gic.mx`**.
