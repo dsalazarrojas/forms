@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Animal Sponsorship Application Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Animal Sponsorship Application Form: a free sponsorship form templates form template with 32 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Animal Sponsorship Application Form Template</title>
+  <meta name="description" content="Free Animal Sponsorship Application Form with 32 questions: ZIP or postal code, type of sponsorship, animal name or ID. Publish online or use offline.">
   <link rel="canonical" href="https://forms.gic.mx/guides/033-animal-sponsorship-application-form-sponsorship-form-templates.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Animal Sponsorship Application Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Animal Sponsorship Application Form: a free sponsorship form templates form template with 32 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Animal Sponsorship Application Form Template">
+  <meta property="og:description" content="Free Animal Sponsorship Application Form with 32 questions: ZIP or postal code, type of sponsorship, animal name or ID. Publish online or use offline.">
   <meta property="og:url" content="https://forms.gic.mx/guides/033-animal-sponsorship-application-form-sponsorship-form-templates.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Animal Sponsorship Application Form Template">
+  <meta name="twitter:description" content="Free Animal Sponsorship Application Form with 32 questions: ZIP or postal code, type of sponsorship, animal name or ID. Publish online or use offline.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Animal Sponsorship Application Form", "item": "https://forms.gic.mx/guides/033-animal-sponsorship-application-form-sponsorship-form-templates.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Animal Sponsorship Application Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Animal Sponsorship Application Form", "description": "Free Animal Sponsorship Application Form with 32 questions: ZIP or postal code, type of sponsorship, animal name or ID. Publish online or use offline.", "url": "https://forms.gic.mx/guides/033-animal-sponsorship-application-form-sponsorship-form-templates.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Sponsorship Form Templates"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Animal Sponsorship Application Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Animal Sponsorship Application Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,90 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Sponsorship Form Templates Guide</span>
+      <span class="eyebrow">Sponsorship Form Templates template</span>
       <h1>Animal Sponsorship Application Form</h1>
-      <p class="lede">&lt;thinking&gt; This guide is intended for animal lovers who want to sponsor an animal in need through our organization&#x27;s sponsorship program. This form is used to collect information from potential sponsors to help us understand their preferences and needs.</p>
+      <p class="lede">The Animal Sponsorship Application Form is for animal lovers who want to sponsor a shelter animal or support one of our general programs with a recurring or one-time gift.</p>
+      <p class="meta"><span class="pill">32 questions</span> <span class="pill">about 9 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>Please note that this guide is subject to change based on the actual fields and options available in the form.</p>
-        <ul class="list">
-          <li>32 fields in the current schema</li>
-          <li>Common input types: date, email, number, select multiple, select one</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Sponsorship Form Templates</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">32 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">Full Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">First and last name</p></li>
+<li><div class="q-head"><span class="q-label">Email Address</span> <span class="q-type">Email address</span> <span class="req">Required</span></div><p class="q-hint">Contact email</p></li>
+<li><div class="q-head"><span class="q-label">Phone Number</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Contact phone</p></li>
+<li><div class="q-head"><span class="q-label">Street Address</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Street address where you can receive mail</p></li>
+<li><div class="q-head"><span class="q-label">City</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">City where you live</p></li>
+<li><div class="q-head"><span class="q-label">State or Province</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">State or province where you live</p></li>
+<li><div class="q-head"><span class="q-label">ZIP or Postal Code</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">ZIP or postal code for your address</p></li>
+<li><div class="q-head"><span class="q-label">Type of Sponsorship</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Choose the option that best matches how you&#x27;d like to help</p><p class="q-opts"><span class="q-opts-label">Options:</span> Individual Animal Sponsorship &middot; General Program Sponsorship &middot; Emergency Fund Sponsorship &middot; Medical Care Sponsorship &middot; Food and Supplies Sponsorship &middot; Facility Support &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Would You Like to Sponsor a Specific Animal</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Let us know if you have a particular animal in mind</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - I Have a Specific Animal in Mind &middot; No - Please Assign Based on Need &middot; No Preference</p></li>
+<li><div class="q-head"><span class="q-label">Animal Name or ID</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">If sponsoring specific animal</p></li>
+<li><div class="q-head"><span class="q-label">Preferred Animal Type</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">If no specific animal</p><p class="q-opts"><span class="q-opts-label">Options:</span> Dog &middot; Cat &middot; Rabbit &middot; Bird &middot; Small Mammal &middot; Any Animal in Need</p></li>
+<li><div class="q-head"><span class="q-label">Monthly Sponsorship Amount</span> <span class="q-type">Number</span> <span class="req">Required</span></div><p class="q-hint">Amount in dollars</p></li>
+<li><div class="q-head"><span class="q-label">Sponsorship Duration</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How long you&#x27;d like your sponsorship to run</p><p class="q-opts"><span class="q-opts-label">Options:</span> One Month &middot; 3 Months &middot; 6 Months &middot; 12 Months &middot; Ongoing Until Further Notice &middot; One-Time Gift</p></li>
+<li><div class="q-head"><span class="q-label">Payment Method</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How you&#x27;ll make your sponsorship payments</p><p class="q-opts"><span class="q-opts-label">Options:</span> Credit Card - Monthly &middot; Debit Card - Monthly &middot; Bank Transfer - Monthly &middot; PayPal - Monthly &middot; One-Time Payment &middot; Check by Mail</p></li>
+<li><div class="q-head"><span class="q-label">Card Type</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">If paying by card</p><p class="q-opts"><span class="q-opts-label">Options:</span> Visa &middot; MasterCard &middot; American Express &middot; Discover</p></li>
+<li><div class="q-head"><span class="q-label">Card Number</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Enter the number printed on your card, digits only</p></li>
+<li><div class="q-head"><span class="q-label">Expiration Date</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">MM-YYYY</p></li>
+<li><div class="q-head"><span class="q-label">Security Code</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">CVV on back of card</p></li>
+<li><div class="q-head"><span class="q-label">How Would You Like to Receive Updates</span> <span class="q-type">Pick several</span> <span class="req">Required</span></div><p class="q-hint">Select all that apply</p><p class="q-opts"><span class="q-opts-label">Options:</span> Email Updates &middot; Monthly Newsletter &middot; Photos and Letters &middot; Social Media Updates &middot; Phone Calls &middot; No Updates Needed</p></li>
+<li><div class="q-head"><span class="q-label">Would You Like to Visit Your Sponsored Animal</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Let us know if you&#x27;d like to arrange an in-person visit</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - Interested in Visiting &middot; Maybe - Will Consider &middot; No - Prefer Remote Sponsorship</p></li>
+<li><div class="q-head"><span class="q-label">Is This Sponsorship a Gift</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Choose yes if this sponsorship is a gift for someone else</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes &middot; No</p></li>
+<li><div class="q-head"><span class="q-label">Gift Recipient Name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">If gift sponsorship</p></li>
+<li><div class="q-head"><span class="q-label">Gift Message</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Optional message to recipient</p></li>
+<li><div class="q-head"><span class="q-label">Is This Sponsorship In Honor or Memory</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Tell us if this sponsorship honors or remembers someone</p><p class="q-opts"><span class="q-opts-label">Options:</span> In Honor Of &middot; In Memory Of &middot; Not Applicable</p></li>
+<li><div class="q-head"><span class="q-label">Honoree Name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Name of person being honored</p></li>
+<li><div class="q-head"><span class="q-label">Tax Receipt Preference</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Choose how you&#x27;d like your donation receipt delivered</p><p class="q-opts"><span class="q-opts-label">Options:</span> Email Receipt &middot; Mail Receipt &middot; No Receipt Needed</p></li>
+<li><div class="q-head"><span class="q-label">Will You Request Employer Matching</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Some employers match charitable gifts, so let us know if yours will</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes &middot; No &middot; Not Eligible</p></li>
+<li><div class="q-head"><span class="q-label">How Did You Hear About Our Sponsorship Program</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Helps us understand what brings new sponsors to us</p><p class="q-opts"><span class="q-opts-label">Options:</span> Website &middot; Social Media &middot; Email &middot; Friend or Family &middot; Event &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Additional Comments or Questions</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Optional</p></li>
+<li><div class="q-head"><span class="q-label">I Accept the Sponsorship Terms and Conditions</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">You must accept the terms to submit your application</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes I Accept &middot; No I Do Not Accept</p></li>
+<li><div class="q-head"><span class="q-label">Electronic Signature</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Type your full name</p></li>
+<li><div class="q-head"><span class="q-label">Application Date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Today&#x27;s date, when you&#x27;re submitting this application</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
       <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=sponsorship_form_templates/033_animal_sponsorship_application_form--sponsorship_form_templates.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/sponsorship-form-templates.html">Sponsorship Form Templates</a></p>
+        <h2>Related sponsorship form templates templates</h2>
+        <ul class="list"><li><a href="/guides/041-conservation-fundraiser-sponsorship-form-sponsorship-form-templates.html">Conservation Fundraiser Sponsorship Form</a> <span class="muted small">30 fields</span></li><li><a href="/guides/2016-council-for-life-fort-worth-beneficiary-application-sponsorship-form-templates.html">2016 Council For Life Fort Worth Beneficiary Application</a> <span class="muted small">33 fields</span></li><li><a href="/guides/012-aerospace-conference-sponsorship-form-sponsorship-form-templates.html">Aerospace Conference Sponsorship Form</a> <span class="muted small">31 fields</span></li></ul>
+        <p class="small"><a href="/categories/sponsorship-form-templates.html">All sponsorship form templates</a></p>
       </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Animal Sponsorship Application Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Animal Sponsorship Application Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +248,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>

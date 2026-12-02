@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Animal Chiropractic Intake Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Animal Chiropractic Intake Form: a free chiropractic forms form template with 36 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Animal Chiropractic Intake Form Template | GIC Forms</title>
+  <meta name="description" content="Free Animal Chiropractic Intake Form with 34 questions: pet owner full name, species, sex. Share online, deploy to Cloudflare, or use offline.">
   <link rel="canonical" href="https://forms.gic.mx/guides/029-animal-chiropractic-intake-form-chiropractic-forms.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Animal Chiropractic Intake Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Animal Chiropractic Intake Form: a free chiropractic forms form template with 36 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Animal Chiropractic Intake Form Template | GIC Forms">
+  <meta property="og:description" content="Free Animal Chiropractic Intake Form with 34 questions: pet owner full name, species, sex. Share online, deploy to Cloudflare, or use offline.">
   <meta property="og:url" content="https://forms.gic.mx/guides/029-animal-chiropractic-intake-form-chiropractic-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Animal Chiropractic Intake Form Template | GIC Forms">
+  <meta name="twitter:description" content="Free Animal Chiropractic Intake Form with 34 questions: pet owner full name, species, sex. Share online, deploy to Cloudflare, or use offline.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Animal Chiropractic Intake Form", "item": "https://forms.gic.mx/guides/029-animal-chiropractic-intake-form-chiropractic-forms.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Animal Chiropractic Intake Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Animal Chiropractic Intake Form", "description": "Free Animal Chiropractic Intake Form with 34 questions: pet owner full name, species, sex. Share online, deploy to Cloudflare, or use offline.", "url": "https://forms.gic.mx/guides/029-animal-chiropractic-intake-form-chiropractic-forms.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Chiropractic Forms"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Animal Chiropractic Intake Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Animal Chiropractic Intake Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,100 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Chiropractic Forms Guide</span>
+      <span class="eyebrow">Chiropractic Forms template</span>
       <h1>Animal Chiropractic Intake Form</h1>
-      <p class="lede">Animal Chiropractic Intake Form is a reusable chiropractic forms template with 36 fields. Use it as a starting point when you need a structured workflow rather than building a form from scratch.</p>
+      <p class="lede">Animal Chiropractic Intake Form is a reusable chiropractic forms template with 36 fields.</p>
+      <p class="meta"><span class="pill">34 questions</span> <span class="pill">about 10 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>The current schema includes field types such as date, email, select multiple, select one, text. Review labels, required fields, and any organization-specific wording before publishing.</p>
-        <ul class="list">
-          <li>36 fields in the current schema</li>
-          <li>Common input types: date, email, select multiple, select one, text</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Chiropractic Forms</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">34 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">Pet Owner Full Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your full name</p></li>
+<li><div class="q-head"><span class="q-label">Email Address</span> <span class="q-type">Email address</span> <span class="req">Required</span></div><p class="q-hint">Contact email</p></li>
+<li><div class="q-head"><span class="q-label">Phone Number</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Contact phone</p></li>
+<li><div class="q-head"><span class="q-label">Address</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Street, city, state, zip</p></li>
+</ol>
+<h3 class="q-section">Animal Chiropractic Care Intake Form</h3>
+<p class="q-hint">This form collects information for chiropractic evaluation and treatment</p>
+<ol class="qlist" start="5">
+<li><div class="q-head"><span class="q-label">Were You Referred by a Veterinarian</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Referral status</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - veterinarian referral &middot; Yes - other practitioner &middot; No - self-referred</p></li>
+<li><div class="q-head"><span class="q-label">Primary Veterinarian Name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Vet name and clinic</p></li>
+<li><div class="q-head"><span class="q-label">Veterinarian Phone</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Clinic phone</p></li>
+</ol>
+<h3 class="q-section">Pet Information</h3>
+<p class="q-hint">Patient details</p>
+<ol class="qlist" start="8">
+<li><div class="q-head"><span class="q-label">Pet&#x27;s Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">What do you call your pet</p></li>
+<li><div class="q-head"><span class="q-label">Species</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Type of animal</p><p class="q-opts"><span class="q-opts-label">Options:</span> Dog &middot; Cat &middot; Horse &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Breed</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Breed or mix</p></li>
+<li><div class="q-head"><span class="q-label">Age</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Years and months</p></li>
+<li><div class="q-head"><span class="q-label">Sex</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Male or female</p><p class="q-opts"><span class="q-opts-label">Options:</span> Male &middot; Female</p></li>
+<li><div class="q-head"><span class="q-label">Weight</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">In pounds</p></li>
+<li><div class="q-head"><span class="q-label">Primary Reason for Seeking Chiropractic Care</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Main complaint</p></li>
+<li><div class="q-head"><span class="q-label">How Long Has This Been an Issue</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Duration</p><p class="q-opts"><span class="q-opts-label">Options:</span> Less than 1 week &middot; 1-4 weeks &middot; 1-3 months &middot; 3-6 months &middot; More than 6 months &middot; Chronic</p></li>
+<li><div class="q-head"><span class="q-label">Current Symptoms</span> <span class="q-type">Pick several</span> <span class="req">Required</span></div><p class="q-hint">Select all that apply</p><details class="opts"><summary>10 options</summary><ul class="opt-list"><li>Lameness</li><li>Stiffness</li><li>Decreased activity</li><li>Pain when touched</li><li>Behavioral changes</li><li>Performance issues</li><li>Posture problems</li><li>Gait abnormalities</li><li>Muscle spasms</li><li>None visible</li></ul></details></li>
+<li><div class="q-head"><span class="q-label">How Severe Are the Symptoms</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Severity level</p><p class="q-opts"><span class="q-opts-label">Options:</span> Mild - barely noticeable &middot; Moderate - affects activity &middot; Severe - significant limitation &middot; Very severe - constant discomfort</p></li>
+<li><div class="q-head"><span class="q-label">What Makes the Symptoms Worse</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Aggravating factors</p></li>
+<li><div class="q-head"><span class="q-label">What Provides Relief</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Alleviating factors</p></li>
+<li><div class="q-head"><span class="q-label">Relevant Medical History</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Past injuries, surgeries, conditions</p></li>
+<li><div class="q-head"><span class="q-label">Current Medications or Supplements</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">List all</p></li>
+<li><div class="q-head"><span class="q-label">Has Your Pet Received Chiropractic Care Before</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Previous care</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - multiple times &middot; Yes - once or twice &middot; No - first time</p></li>
+<li><div class="q-head"><span class="q-label">How Did Your Pet Respond to Previous Care</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">If applicable</p></li>
+<li><div class="q-head"><span class="q-label">Current Activity Level</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Exercise routine</p><p class="q-opts"><span class="q-opts-label">Options:</span> Very active - working or competing &middot; Active - regular exercise &middot; Moderately active &middot; Sedentary</p></li>
+<li><div class="q-head"><span class="q-label">Type of Activities</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Sports, work, etc.</p></li>
+<li><div class="q-head"><span class="q-label">Living Environment</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Home setup</p><p class="q-opts"><span class="q-opts-label">Options:</span> House with yard &middot; House without yard &middot; Apartment &middot; Barn or stable &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Primary Flooring in Home</span> <span class="q-type">Pick several</span> <span class="opt">Optional</span></div><p class="q-hint">Surface types</p><p class="q-opts"><span class="q-opts-label">Options:</span> Carpet &middot; Hardwood &middot; Tile &middot; Laminate &middot; Concrete &middot; Grass or dirt</p></li>
+<li><div class="q-head"><span class="q-label">I Consent to Chiropractic Evaluation and Treatment</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Consent</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - I consent &middot; No - I do not consent</p></li>
+<li><div class="q-head"><span class="q-label">I Understand There Are Risks Associated with Chiropractic Care</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Risk acknowledgment</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - I understand &middot; No - I do not understand</p></li>
+<li><div class="q-head"><span class="q-label">I Authorize Communication with My Veterinarian</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Release of information</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - full authorization &middot; Yes - for specific issues only &middot; No - I do not authorize</p></li>
+<li><div class="q-head"><span class="q-label">What Are Your Goals for Chiropractic Care</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Expected outcomes</p></li>
+<li><div class="q-head"><span class="q-label">Additional Comments</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Anything else</p></li>
+<li><div class="q-head"><span class="q-label">Owner Signature</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Type full name</p></li>
+<li><div class="q-head"><span class="q-label">Date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Today&#x27;s date</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
       <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=chiropractic_forms/029_animal_chiropractic_intake_form--chiropractic_forms.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/">Chiropractic Forms</a></p>
+        <h2>Related chiropractic forms templates</h2>
+        <ul class="list"><li><a href="/guides/029-chiropractic-wellness-talk-registration-form-chiropractic-forms.html">Chiropractic Wellness Talk Registration Form</a> <span class="muted small">39 fields</span></li></ul>
+        <p class="small"><a href="/categories/">All chiropractic forms</a></p>
       </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Animal Chiropractic Intake Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Animal Chiropractic Intake Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +258,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>

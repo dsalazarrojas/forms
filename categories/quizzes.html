@@ -10,7 +10,10 @@
   <meta property="og:title" content="Quizzes Templates | GIC Forms">
   <meta property="og:description" content="Browse curated quizzes templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.">
   <meta property="og:url" content="https://forms.gic.mx/categories/quizzes.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quizzes Templates | GIC Forms">
+  <meta name="twitter:description" content="Browse curated quizzes templates from the GIC Forms library. This page highlights 3 stronger examples with clearer titles, help content, and deployment guidance.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +21,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +33,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,6 +94,34 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
@@ -111,7 +145,7 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
       <span class="eyebrow">Category Landing Page</span>
@@ -125,21 +159,21 @@
     <section class="cards">
       
         <article class="card">
-          <h3>Automated Quiz Score Calculator</h3>
-          <p>This form is designed to allow participants to complete a quiz and receive their score automatically. It is used for assessing knowledge in various fields such as general knowledge, science, and mathe</p>
-          <p><a href="/guides/029-automated-quiz-score-calculator-quizzes.html">Open guide</a></p>
+          <h3>Programming Variables Quiz</h3>
+          <p>The form is designed to test the user&#x27;s understanding of programming variables and their properties, such as data types and scopes. The form consists of multiple pages with questions that aim to gauge the user&#x27;s...</p>
+          <p><a href="/guides/010-programming-variables-quiz-quizzes.html">Open guide</a></p>
         </article>
 
         <article class="card">
           <h3>Contracts Knowledge Quiz</h3>
-          <p>This form is designed to test your knowledge of contract law, covering various aspects such as contract formation, types, remedies, and advanced concepts.</p>
+          <p>Note: Some questions are more challenging than others, so be sure to use the provided hints and your knowledge to answer them correctly.</p>
           <p><a href="/guides/020-contracts-knowledge-quiz-quizzes.html">Open guide</a></p>
         </article>
 
         <article class="card">
-          <h3>Programming Variables Quiz</h3>
-          <p>The Programming Variables Quiz is designed to test your knowledge of programming variables and their properties. The quiz consists of multiple pages with questions that aim to gauge your understanding</p>
-          <p><a href="/guides/010-programming-variables-quiz-quizzes.html">Open guide</a></p>
+          <h3>Automated Quiz Score Calculator</h3>
+          <p>Automated Quiz Score Calculator - Help Guide Purpose This form is designed to allow participants to complete a quiz and receive their score automatically. It is used for assessing knowledge in various fields such as...</p>
+          <p><a href="/guides/029-automated-quiz-score-calculator-quizzes.html">Open guide</a></p>
         </article>
 
     </section>

@@ -10,7 +10,10 @@
   <meta property="og:title" content="Payment Forms Templates | GIC Forms">
   <meta property="og:description" content="Browse curated payment forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.">
   <meta property="og:url" content="https://forms.gic.mx/categories/payment-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Payment Forms Templates | GIC Forms">
+  <meta name="twitter:description" content="Browse curated payment forms templates from the GIC Forms library. This page highlights 8 stronger examples with clearer titles, help content, and deployment guidance.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +21,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +33,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,6 +94,34 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
@@ -111,7 +145,7 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
       <span class="eyebrow">Category Landing Page</span>
@@ -125,51 +159,51 @@
     <section class="cards">
       
         <article class="card">
-          <h3>Collections Management Form</h3>
-          <p>This form is used to manage and track collections data for customers with outstanding invoices. It provides a structured and organized way to gather information about a customer&#x27;s account, including t</p>
-          <p><a href="/guides/028-collections-management-form-payment-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Canvas Print Order Form</h3>
-          <p>The Canvas Print Order Form is a critical step in creating a custom canvas print order. This form collects essential information about the user, canvas specifications, and image details to ensure accu</p>
-          <p><a href="/guides/026-canvas-print-order-form-payment-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Art Piece Delivery Form</h3>
-          <p>The Art Piece Delivery Form is designed to collect information for delivering art pieces. This includes details about the sender, recipient, artwork, and delivery instructions. This form will help ens</p>
-          <p><a href="/guides/034-art-piece-delivery-form-payment-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Beverage Service Subscription Form</h3>
-          <p>This form is used to collect information from potential customers who want to subscribe to a beverage service. It will help us provide you with a quote or initiate a subscription process.</p>
-          <p><a href="/guides/023-beverage-service-subscription-form-payment-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Cheque Requisition Form</h3>
-          <p>The purpose of this form is to request a cheque payment for a specific amount to a payee for a particular purpose.</p>
-          <p><a href="/guides/040-cheque-requisition-form-payment-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Construction Services Payment Form</h3>
-          <p>This form is designed for submitting payment information for construction services. It ensures accuracy and completeness in payment details, making it easier for both payers and contractors to manage </p>
-          <p><a href="/guides/031-construction-services-payment-form-payment-forms.html">Open guide</a></p>
-        </article>
-
-        <article class="card">
           <h3>Cold Storage Container Order Form</h3>
-          <p>This form is designed to guide customers through the process of placing an order for cold storage containers, which are specialized containers used for the safe transport and storage of goods that req</p>
+          <p>Note: This guide assumes that all fields are filled out as accurately and completely as possible. If you have any questions or concerns, contact the customer support team for assistance.</p>
           <p><a href="/guides/008-cold-storage-container-order-form-payment-forms.html">Open guide</a></p>
         </article>
 
         <article class="card">
           <h3>Dish Pricing Setup Form</h3>
-          <p>The Dish Pricing Setup Form is a crucial tool for managing menu pricing and updates. This form collects and processes essential information for setting up and maintaining accurate menu prices.</p>
+          <p>Dish Pricing Setup Form - Help Guide Purpose The Dish Pricing Setup Form is a crucial tool for managing menu pricing and updates. This form collects and processes essential information for setting up and maintaining...</p>
           <p><a href="/guides/012-dish-pricing-setup-form-payment-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Beverage Service Subscription Form</h3>
+          <p>Note: Please fill out all required fields accurately and thoroughly to ensure a smooth subscription process.</p>
+          <p><a href="/guides/023-beverage-service-subscription-form-payment-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Canvas Print Order Form</h3>
+          <p>Canvas Print Order Form - Help Guide Purpose The Canvas Print Order Form is a critical step in creating a custom canvas print order. This form collects essential information about the user, canvas specifications, and...</p>
+          <p><a href="/guides/026-canvas-print-order-form-payment-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Collections Management Form</h3>
+          <p>Collections Management Form - Help Guide Purpose This form is used to manage and track collections data for customers with outstanding invoices. It provides a structured and organized way to gather information about a...</p>
+          <p><a href="/guides/028-collections-management-form-payment-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Construction Services Payment Form</h3>
+          <p>Note: Ensure all fields that are marked as required are filled out before submission.</p>
+          <p><a href="/guides/031-construction-services-payment-form-payment-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Art Piece Delivery Form</h3>
+          <p>Art Piece Delivery Form - Help Guide Purpose The Art Piece Delivery Form is designed to collect information for delivering art pieces. This includes details about the sender, recipient, artwork, and delivery...</p>
+          <p><a href="/guides/034-art-piece-delivery-form-payment-forms.html">Open guide</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Cheque Requisition Form</h3>
+          <p>Cheque Requisition Form - Help Guide Purpose The purpose of this form is to request a cheque payment for a specific amount to a payee for a particular purpose. How To Complete This Form To complete this form, please...</p>
+          <p><a href="/guides/040-cheque-requisition-form-payment-forms.html">Open guide</a></p>
         </article>
 
     </section>

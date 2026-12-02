@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Building Inspection Entry Consent Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Building Inspection Entry Consent Form: a free inspection forms form template with 39 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Building Inspection Entry Consent Form Template</title>
+  <meta name="description" content="Free Building Inspection Entry Consent Form with 31 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.">
   <link rel="canonical" href="https://forms.gic.mx/guides/033-building-inspection-entry-consent-form-inspection-forms.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Building Inspection Entry Consent Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Building Inspection Entry Consent Form: a free inspection forms form template with 39 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Building Inspection Entry Consent Form Template">
+  <meta property="og:description" content="Free Building Inspection Entry Consent Form with 31 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.">
   <meta property="og:url" content="https://forms.gic.mx/guides/033-building-inspection-entry-consent-form-inspection-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Building Inspection Entry Consent Form Template">
+  <meta name="twitter:description" content="Free Building Inspection Entry Consent Form with 31 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Building Inspection Entry Consent Form", "item": "https://forms.gic.mx/guides/033-building-inspection-entry-consent-form-inspection-forms.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Building Inspection Entry Consent Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Building Inspection Entry Consent Form", "description": "Free Building Inspection Entry Consent Form with 31 questions. Publish a shareable link, deploy to Cloudflare, or download XLSForm for offline use.", "url": "https://forms.gic.mx/guides/033-building-inspection-entry-consent-form-inspection-forms.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Inspection Forms"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Building Inspection Entry Consent Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Building Inspection Entry Consent Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,119 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Inspection Forms Guide</span>
+      <span class="eyebrow">Inspection Forms template</span>
       <h1>Building Inspection Entry Consent Form</h1>
-      <p class="lede">Building Inspection Entry Consent Form is a reusable inspection forms template with 39 fields. Use it as a starting point when you need a structured workflow rather than building a form from scratch.</p>
+      <p class="lede">This form records authorization from a property owner or landlord for an inspector to enter a property and perform a scheduled building inspection.</p>
+      <p class="meta"><span class="pill">31 questions</span> <span class="pill">about 8 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>Note: The following fields are only required if they are relevant to the specific inspection: Unit number or apartment, Tenant name, Tenant contact information, Tenant phone number, Inspection purpose, Inspector license or credentials, Security system present, Hazardous materials or special hazards, Inspector liability insurance, and Additional information or special requests.</p>
-        <ul class="list">
-          <li>39 fields in the current schema</li>
-          <li>Common input types: date, email, select one, text, time</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Inspection Forms</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">31 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <h3 class="q-section">Building Inspection Entry Consent</h3>
+<p class="q-hint">Use this form to authorize access to a property for a scheduled building inspection.</p>
+<ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">Property owner or landlord name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">The name of the property owner or landlord granting access.</p></li>
+<li><div class="q-head"><span class="q-label">Property address</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">The full address of the property to be inspected.</p></li>
+<li><div class="q-head"><span class="q-label">Unit number or apartment (if applicable)</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">The unit or apartment number, if the property is a multi-unit building.</p></li>
+<li><div class="q-head"><span class="q-label">Email address</span> <span class="q-type">Email address</span> <span class="req">Required</span></div><p class="q-hint">The property owner or landlord&#x27;s email for inspection correspondence.</p></li>
+<li><div class="q-head"><span class="q-label">Phone number</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">The property owner or landlord&#x27;s phone number.</p></li>
+</ol>
+<h3 class="q-section">Tenant Information (if applicable)</h3>
+<p class="q-hint">Details about a tenant if one occupies the property.</p>
+<ol class="qlist" start="6">
+<li><div class="q-head"><span class="q-label">Tenant name</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">The name of the tenant occupying the property, if applicable.</p></li>
+<li><div class="q-head"><span class="q-label">Tenant contact information</span> <span class="q-type">Email address</span> <span class="opt">Optional</span></div><p class="q-hint">The tenant&#x27;s email address, if applicable.</p></li>
+<li><div class="q-head"><span class="q-label">Tenant phone number</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">The tenant&#x27;s phone number, if applicable.</p></li>
+</ol>
+<h3 class="q-section">Inspection Details</h3>
+<p class="q-hint">What type of inspection is being performed and why.</p>
+<ol class="qlist" start="9">
+<li><div class="q-head"><span class="q-label">Type of inspection</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Select the kind of inspection that will take place.</p><details class="opts"><summary>10 options</summary><ul class="opt-list"><li>Routine maintenance inspection</li><li>Annual inspection</li><li>Pre-lease inspection</li><li>Move-out inspection</li><li>Safety inspection</li><li>Pest control inspection</li><li>Damage assessment</li><li>Insurance required</li><li>Code compliance</li><li>Other</li></ul></details></li>
+<li><div class="q-head"><span class="q-label">Purpose of inspection</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Describe why this inspection is being conducted.</p></li>
+</ol>
+<h3 class="q-section">Inspector Information</h3>
+<p class="q-hint">Details about the person or company performing the inspection.</p>
+<ol class="qlist" start="11">
+<li><div class="q-head"><span class="q-label">Inspector or inspection company name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">The name of the inspector or the company performing the inspection.</p></li>
+<li><div class="q-head"><span class="q-label">Inspector email</span> <span class="q-type">Email address</span> <span class="req">Required</span></div><p class="q-hint">The inspector&#x27;s email address.</p></li>
+<li><div class="q-head"><span class="q-label">Inspector phone number</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">The inspector&#x27;s phone number.</p></li>
+<li><div class="q-head"><span class="q-label">Inspection company (if applicable)</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">The name of the inspection company, if different from the inspector.</p></li>
+<li><div class="q-head"><span class="q-label">Inspector license or credentials</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">The inspector&#x27;s license number or credentials, if applicable.</p></li>
+</ol>
+<h3 class="q-section">Inspection Scheduling</h3>
+<p class="q-hint">When the inspection is requested to take place.</p>
+<ol class="qlist" start="16">
+<li><div class="q-head"><span class="q-label">Requested inspection date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">The date the inspection is requested.</p></li>
+<li><div class="q-head"><span class="q-label">Requested inspection time</span> <span class="q-type">Time</span> <span class="req">Required</span></div><p class="q-hint">The time the inspection is requested.</p></li>
+<li><div class="q-head"><span class="q-label">Preferred time window</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">The time of day that works best for the inspection.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Early morning (6am-9am) &middot; Late morning (9am-12pm) &middot; Afternoon (12pm-5pm) &middot; Evening (5pm-8pm) &middot; Flexible</p></li>
+<li><div class="q-head"><span class="q-label">Estimated inspection duration</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">How long the inspection is expected to take.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Under 30 minutes &middot; 30 minutes - 1 hour &middot; 1-2 hours &middot; 2-3 hours &middot; Over 3 hours &middot; Unknown</p></li>
+</ol>
+<h3 class="q-section">Access Arrangements</h3>
+<p class="q-hint">How the inspector will get into the property.</p>
+<ol class="qlist" start="20">
+<li><div class="q-head"><span class="q-label">How will inspector access the property?</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Select the arrangement for the inspector to gain entry.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Key provided &middot; Property owner will be present &middot; Lockbox code &middot; Electronic lock access &middot; Other arrangement</p></li>
+<li><div class="q-head"><span class="q-label">Property owner/tenant presence required</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Whether the owner or tenant needs to be present during the inspection.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes, owner/tenant must be present &middot; Not required &middot; Preferred but not required &middot; Tenants must not be present</p></li>
+<li><div class="q-head"><span class="q-label">Restricted areas or access limitations</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Note any off-limits areas, locked rooms, or access limitations.</p></li>
+<li><div class="q-head"><span class="q-label">Pets present on property</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Whether pets are on the property and how they will be handled.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - Pets present &middot; Yes - Pets will be secured &middot; No pets</p></li>
+</ol>
+<h3 class="q-section">Security and Safety</h3>
+<p class="q-hint">Security systems and hazards the inspector should know about.</p>
+<ol class="qlist" start="24">
+<li><div class="q-head"><span class="q-label">Security system present</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Whether a security system is present and how it will be handled.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - Code will be provided &middot; Yes - Owner will disarm &middot; No security system</p></li>
+<li><div class="q-head"><span class="q-label">Hazardous materials or special hazards</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Note any known hazards, such as mold or asbestos.</p><p class="q-opts"><span class="q-opts-label">Options:</span> None known &middot; Possible mold &middot; Known mold &middot; Asbestos suspected &middot; Other hazards &middot; Unknown</p></li>
+<li><div class="q-head"><span class="q-label">Inspector liability insurance</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Whether the inspector has liability insurance coverage.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes, proof provided &middot; Yes, on file &middot; No &middot; Unknown</p></li>
+</ol>
+<h3 class="q-section">Consent and Authorization</h3>
+<p class="q-hint">Confirm your authorization for the inspection and related documentation.</p>
+<ol class="qlist" start="27">
+<li><div class="q-head"><span class="q-label">I authorize the inspection to proceed</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Select whether you authorize the inspection to proceed.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes, authorized &middot; Yes, with conditions &middot; No, not authorized</p></li>
+<li><div class="q-head"><span class="q-label">Photo/video documentation authorization</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Select whether photos or video may be taken during the inspection.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes, authorized &middot; No, photography prohibited &middot; Yes, specific areas only</p></li>
+<li><div class="q-head"><span class="q-label">Report distribution consent</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">Select who is authorized to receive the inspection report.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Authorized to share with stated parties &middot; Report for owner/landlord only &middot; Report for multiple parties</p></li>
+<li><div class="q-head"><span class="q-label">I acknowledge property access and assume responsibility</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Confirm you acknowledge the property access and any associated responsibilities.</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes, acknowledged &middot; No</p></li>
+<li><div class="q-head"><span class="q-label">Additional information or special requests</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Any other information or special requests for the inspection.</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
       <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=inspection_forms/033_building_inspection_entry_consent_form--inspection_forms.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/inspection-forms.html">Inspection Forms</a></p>
+        <h2>Related inspection forms templates</h2>
+        <ul class="list"><li><a href="/guides/044-building-occupancy-audit-registration-inspection-forms.html">Building Occupancy Audit Registration</a> <span class="muted small">39 fields</span></li><li><a href="/guides/021-cleaning-checklist-form-inspection-forms.html">Cleaning Checklist Form</a> <span class="muted small">36 fields</span></li><li><a href="/guides/032-building-inspection-checklist-inspection-forms.html">Building Inspection Checklist</a> <span class="muted small">38 fields</span></li></ul>
+        <p class="small"><a href="/categories/inspection-forms.html">All inspection forms</a></p>
       </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Building Inspection Entry Consent Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Building Inspection Entry Consent Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +277,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>

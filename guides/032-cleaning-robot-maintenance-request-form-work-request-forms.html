@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cleaning Robot Maintenance Request Form Template Guide | GIC Forms</title>
-  <meta name="description" content="Cleaning Robot Maintenance Request Form: a free work request forms form template with 38 fields, completion guidance, downloads, and a live preview.">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://www.googletagmanager.com https://www.google-analytics.com; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src &#x27;self&#x27; https://fonts.gstatic.com; img-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <script>window.GIC_ANALYTICS_ID='G-KE41D4D58D';</script>
+  <script src="/docs/assets/consent.js"></script>
+  <title>Free Cleaning Robot Maintenance Request Form Template</title>
+  <meta name="description" content="Free Cleaning Robot Maintenance Request Form with 33 questions: ZIP or postal code, robot brand, robot model. Publish online or use offline.">
   <link rel="canonical" href="https://forms.gic.mx/guides/032-cleaning-robot-maintenance-request-form-work-request-forms.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Cleaning Robot Maintenance Request Form Template Guide | GIC Forms">
-  <meta property="og:description" content="Cleaning Robot Maintenance Request Form: a free work request forms form template with 38 fields, completion guidance, downloads, and a live preview.">
+  <meta property="og:title" content="Free Cleaning Robot Maintenance Request Form Template">
+  <meta property="og:description" content="Free Cleaning Robot Maintenance Request Form with 33 questions: ZIP or postal code, robot brand, robot model. Publish online or use offline.">
   <meta property="og:url" content="https://forms.gic.mx/guides/032-cleaning-robot-maintenance-request-form-work-request-forms.html">
+  <meta property="og:site_name" content="GIC Forms">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Cleaning Robot Maintenance Request Form Template">
+  <meta name="twitter:description" content="Free Cleaning Robot Maintenance Request Form with 33 questions: ZIP or postal code, robot brand, robot model. Publish online or use offline.">
   <style>
     :root {
       --bg: #f8fafc;
@@ -18,8 +24,11 @@
       --text: #0f172a;
       --muted: #475569;
       --line: #e2e8f0;
-      --brand: #2563eb;
-      --brand-soft: #eef2ff;
+      --brand: #ff6b47;
+      --navy-dark: #0f1f3d;
+      --navy-light: #1e3a6e;
+      --navy-light2: #2a4a8a;
+      --brand-soft: #fff1e9;
     }
     * { box-sizing: border-box; }
     body {
@@ -27,7 +36,7 @@
       font-family: "Public Sans", "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top, rgba(37,99,235,.08), transparent 32rem),
+        radial-gradient(circle at top, rgba(255,107,71,.08), transparent 32rem),
         linear-gradient(180deg, #fff, var(--bg));
       line-height: 1.6;
     }
@@ -88,15 +97,44 @@
     .section { margin-top: 1.5rem; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
     .small { font-size: .92rem; }
+    .pager { display: flex; flex-wrap: wrap; gap: .5rem; margin: 2rem 0; }
+    .pager a, .pager span {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 2.25rem; height: 2.25rem; padding: 0 .6rem; border-radius: .6rem;
+      border: 1px solid var(--line); font-weight: 700;
+    }
+    .pager .current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: .5rem 0 0; }
+    .other-ways { margin-top: 1.25rem; }
+    .other-ways p { margin: 0 0 .35rem; }
+    .other-list { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+    .qlist { margin: 0 0 1rem; padding-left: 1.6rem; }
+    .qlist > li { padding: .55rem 0; border-top: 1px solid var(--line); }
+    .qlist > li:first-child { border-top: 0; }
+    .q-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; }
+    .q-label { font-weight: 700; color: var(--text); }
+    .q-type { font-size: .8rem; color: var(--muted); background: #f1f5f9; border-radius: 999px; padding: .05rem .5rem; }
+    .req { font-size: .78rem; font-weight: 700; color: var(--brand); }
+    .opt { font-size: .78rem; color: #94a3b8; }
+    .q-hint { margin: .15rem 0 0; font-size: .9rem; color: #64748b; }
+    .q-opts { margin: .25rem 0 0; font-size: .9rem; }
+    .q-opts-label { font-weight: 600; }
+    .opts { margin-top: .25rem; font-size: .9rem; }
+    .opts summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+    .opt-list { columns: 2 14rem; margin: .4rem 0 0; padding-left: 1.1rem; }
+    .q-section { margin: 1.25rem 0 .25rem; font-size: 1.05rem; color: var(--text); }
+    .steps { padding-left: 1.3rem; }
+    .steps li { margin-bottom: .35rem; }
     @media (max-width: 720px) {
       .topbar-inner { align-items: flex-start; padding: .8rem 0; flex-direction: column; }
       .hero { padding-top: 2.5rem; }
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://forms.gic.mx/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://forms.gic.mx/guides/"}, {"@type": "ListItem", "position": 3, "name": "Cleaning Robot Maintenance Request Form", "item": "https://forms.gic.mx/guides/032-cleaning-robot-maintenance-request-form-work-request-forms.html"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I adapt the Cleaning Robot Maintenance Request Form template?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Review every question, label, and help note before publishing. Most teams should customize branding, contact details, and required fields."}}, {"@type": "Question", "name": "Which formats are available?", "acceptedAnswer": {"@type": "Answer", "text": "This guide links to the YAML source and, when available, the XLSForm file. You can also open the live preview to test the template before download."}}, {"@type": "Question", "name": "Is this the final version I should deploy?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as a starting point. Validate wording, compliance requirements, option lists, and field logic for your actual workflow."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Cleaning Robot Maintenance Request Form", "description": "Free Cleaning Robot Maintenance Request Form with 33 questions: ZIP or postal code, robot brand, robot model. Publish online or use offline.", "url": "https://forms.gic.mx/guides/032-cleaning-robot-maintenance-request-form-work-request-forms.html", "inLanguage": "en", "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "genre": "Work Request Forms"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the Cleaning Robot Maintenance Request Form template free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use."}}, {"@type": "Question", "name": "Can I use the Cleaning Robot Maintenance Request Form offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection."}}, {"@type": "Question", "name": "Where are the responses stored?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform."}}]}</script>
 </head>
-<body>
+<body data-form-path="work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml">
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="https://forms.gic.mx/">
@@ -112,50 +150,104 @@
       </nav>
     </div>
   </header>
-  
+
   <main class="wrap">
     <section class="hero">
-      <span class="eyebrow">Work Request Forms Guide</span>
+      <span class="eyebrow">Work Request Forms template</span>
       <h1>Cleaning Robot Maintenance Request Form</h1>
-      <p class="lede">Cleaning Robot Maintenance Request Form is a reusable work request forms template with 38 fields. Use it as a starting point when you need a structured workflow rather than building a form from scratch.</p>
+      <p class="lede">Cleaning Robot Maintenance Request Form is a reusable work request forms template with 38 fields.</p>
+      <p class="meta"><span class="pill">33 questions</span> <span class="pill">about 9 minutes to complete</span> <span class="pill">Free</span></p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="/preview.html?form=work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml">Open Live Preview</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml">Download YAML</a>
-        <a class="btn btn-secondary" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.xlsx">Download XLSForm</a>
+        <a class="btn btn-primary" data-cta="use_free" href="/preview.html?form=work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml&amp;open=publish&amp;src=guide">Use this template free</a>
+        <a class="btn btn-secondary" data-cta="preview" href="/preview.html?form=work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml&amp;src=guide">Preview the form</a>
+      </div>
+      <div class="other-ways">
+        <p class="small"><strong>Other ways to use it</strong></p>
+        <ul class="other-list"><li><a data-cta="cloudflare" href="/preview.html?form=work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml&amp;open=cloudflare&amp;src=guide">Deploy to your own Cloudflare (free)</a></li><li><a data-cta="export" href="/preview.html?form=work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml&amp;open=export&amp;src=guide">Export to Tally, Google Forms or Formbricks</a></li><li><a data-cta="download_xlsform" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.xlsx">Download XLSForm</a> <span class="muted">(offline: KoboCollect, ODK Collect)</span></li><li><a data-cta="download_yaml" href="https://raw.githubusercontent.com/dsalazarrojas/forms/main/work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml">Download YAML</a></li></ul>
       </div>
     </section>
-    <section class="grid grid-2">
-      <article class="card">
-        <h2>What This Template Includes</h2>
-        <p>The current schema includes field types such as date, email, select multiple, select one, text. Review labels, required fields, and any organization-specific wording before publishing.</p>
-        <ul class="list">
-          <li>38 fields in the current schema</li>
-          <li>Common input types: date, email, select multiple, select one, text</li>
-          <li>Language metadata: EN</li>
-          <li>Category: Work Request Forms</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h2>Recommended Review Before Publishing</h2>
-        <ul class="list">
-          <li>Replace placeholder organization names, legal language, and contact details.</li>
-          <li>Confirm required fields, validation rules, and any consent language for your use case.</li>
-          <li>Test the form in the live preview before downloading or deploying it.</li>
-          <li>Adapt labels and hints for your audience instead of publishing the template unchanged.</li>
-        </ul>
-      </article>
+    <section class="card section" id="questions">
+      <h2>Questions in this form</h2>
+      <p class="small">33 questions, in the order respondents see them. Edit, remove or add any of them in the editor.</p>
+      <h3 class="q-section">Customer Information</h3>
+<p class="q-hint">Your contact details so we can reach you about the service request.</p>
+<ol class="qlist" start="1">
+<li><div class="q-head"><span class="q-label">First Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your first name</p></li>
+<li><div class="q-head"><span class="q-label">Last Name</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your last name</p></li>
+<li><div class="q-head"><span class="q-label">Email Address</span> <span class="q-type">Email address</span> <span class="req">Required</span></div><p class="q-hint">Contact email address</p></li>
+<li><div class="q-head"><span class="q-label">Phone Number</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Contact phone number</p></li>
+<li><div class="q-head"><span class="q-label">Street Address</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your mailing address</p></li>
+<li><div class="q-head"><span class="q-label">City</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">City or town</p></li>
+<li><div class="q-head"><span class="q-label">State or Province</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">State or province</p></li>
+<li><div class="q-head"><span class="q-label">ZIP or Postal Code</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Postal code</p></li>
+</ol>
+<h3 class="q-section">Robot Information</h3>
+<p class="q-hint">Details about your cleaning robot so we can identify the right parts and service.</p>
+<ol class="qlist" start="9">
+<li><div class="q-head"><span class="q-label">Robot Brand</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Manufacturer of your cleaning robot</p><details class="opts"><summary>10 options</summary><ul class="opt-list"><li>iRobot Roomba</li><li>Roborock</li><li>Ecovacs Deebot</li><li>Neato Robotics</li><li>Eufy</li><li>Shark</li><li>Bissell</li><li>Samsung</li><li>LG</li><li>Other</li></ul></details></li>
+<li><div class="q-head"><span class="q-label">Robot Model</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Specific model number or name</p></li>
+<li><div class="q-head"><span class="q-label">Serial Number</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Robot serial number</p></li>
+<li><div class="q-head"><span class="q-label">Purchase Date</span> <span class="q-type">Date</span> <span class="opt">Optional</span></div><p class="q-hint">When did you purchase the robot</p></li>
+<li><div class="q-head"><span class="q-label">Warranty Status</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Is your robot still under warranty</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - Under Warranty &middot; No - Warranty Expired &middot; Unsure</p></li>
+<li><div class="q-head"><span class="q-label">How Long Have You Owned the Robot</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Approximate age</p><p class="q-opts"><span class="q-opts-label">Options:</span> Less than 6 months &middot; 6 months to 1 year &middot; 1-2 years &middot; 2-3 years &middot; Over 3 years</p></li>
+</ol>
+<h3 class="q-section">Problem Description</h3>
+<p class="q-hint">Tell us exactly what is wrong so we can diagnose the issue efficiently.</p>
+<ol class="qlist" start="15">
+<li><div class="q-head"><span class="q-label">Issue Category</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">What type of problem are you experiencing</p><details class="opts"><summary>11 options</summary><ul class="opt-list"><li>Power or Charging Issue</li><li>Navigation or Mapping Problem</li><li>Suction or Cleaning Performance</li><li>Brush or Roller Problem</li><li>Wheel or Movement Issue</li><li>Sensor Malfunction</li><li>WiFi or Connectivity Issue</li><li>App or Software Problem</li><li>Noise or Unusual Sounds</li><li>Physical Damage</li><li>Other</li></ul></details></li>
+<li><div class="q-head"><span class="q-label">Detailed Problem Description</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Please describe the issue in detail</p></li>
+<li><div class="q-head"><span class="q-label">When Did the Issue Start</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Date when problem began</p></li>
+<li><div class="q-head"><span class="q-label">How Often Does the Issue Occur</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Frequency of the problem</p><p class="q-opts"><span class="q-opts-label">Options:</span> Constant - Happens every time &middot; Frequent - Happens most of the time &middot; Occasional - Happens sometimes &middot; Rare - Happens rarely &middot; Intermittent - Comes and goes</p></li>
+<li><div class="q-head"><span class="q-label">Error Messages or Codes</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Any error messages displayed</p></li>
+<li><div class="q-head"><span class="q-label">Troubleshooting Steps Attempted</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">What have you tried to fix the issue</p></li>
+</ol>
+<h3 class="q-section">Service Preferences</h3>
+<p class="q-hint">How you would like the service handled.</p>
+<ol class="qlist" start="21">
+<li><div class="q-head"><span class="q-label">Service Type Needed</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">What type of service do you need</p><p class="q-opts"><span class="q-opts-label">Options:</span> Diagnostic Only &middot; Repair Service &middot; Parts Replacement &middot; Routine Maintenance &middot; Software Update &middot; Battery Replacement &middot; Full Service</p></li>
+<li><div class="q-head"><span class="q-label">Preferred Appointment Date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">When would you like service</p></li>
+<li><div class="q-head"><span class="q-label">Preferred Appointment Time</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">What time works best</p><p class="q-opts"><span class="q-opts-label">Options:</span> Morning (9am - 12pm) &middot; Afternoon (12pm - 4pm) &middot; Evening (4pm - 7pm) &middot; Flexible</p></li>
+<li><div class="q-head"><span class="q-label">Service Location Preference</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Where should service be performed</p><p class="q-opts"><span class="q-opts-label">Options:</span> Mail-In Service &middot; In-Person Drop-Off &middot; On-Site Service at My Home &middot; Pick-Up and Delivery Service</p></li>
+<li><div class="q-head"><span class="q-label">Urgency Level</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">How urgently do you need service</p><p class="q-opts"><span class="q-opts-label">Options:</span> Not Urgent - Can wait &middot; Somewhat Urgent - Within 2 weeks &middot; Urgent - Within 1 week &middot; Very Urgent - As soon as possible</p></li>
+</ol>
+<h3 class="q-section">Additional Information</h3>
+<p class="q-hint">Any extra details that help us prepare for service.</p>
+<ol class="qlist" start="26">
+<li><div class="q-head"><span class="q-label">Accessories Included for Service</span> <span class="q-type">Pick several</span> <span class="req">Required</span></div><p class="q-hint">What are you sending in for service</p><p class="q-opts"><span class="q-opts-label">Options:</span> Robot Unit Only &middot; Robot with Charging Base &middot; Robot with Remote Control &middot; Extra Brushes or Filters &middot; All Accessories &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Has the Robot Been Repaired Before</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Any previous repair history</p><p class="q-opts"><span class="q-opts-label">Options:</span> No - First Time Repair &middot; Yes - Same Issue &middot; Yes - Different Issue</p></li>
+<li><div class="q-head"><span class="q-label">Previous Repair Details</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Describe previous repairs</p></li>
+<li><div class="q-head"><span class="q-label">How Did You Hear About Our Service</span> <span class="q-type">Pick one</span> <span class="opt">Optional</span></div><p class="q-hint">How did you find us</p><p class="q-opts"><span class="q-opts-label">Options:</span> Website &middot; Search Engine &middot; Social Media &middot; Friend or Family Referral &middot; Manufacturer Recommendation &middot; Advertisement &middot; Other</p></li>
+<li><div class="q-head"><span class="q-label">Additional Comments or Questions</span> <span class="q-type">Short text</span> <span class="opt">Optional</span></div><p class="q-hint">Anything else you would like to share</p></li>
+<li><div class="q-head"><span class="q-label">Do You Need a Cost Estimate</span> <span class="q-type">Pick one</span> <span class="req">Required</span></div><p class="q-hint">Would you like a quote before service</p><p class="q-opts"><span class="q-opts-label">Options:</span> Yes - Please provide estimate first &middot; No - Proceed with diagnostic &middot; Yes - Call me with estimate</p></li>
+<li><div class="q-head"><span class="q-label">Customer Signature (Type Full Name)</span> <span class="q-type">Short text</span> <span class="req">Required</span></div><p class="q-hint">Your electronic signature</p></li>
+<li><div class="q-head"><span class="q-label">Request Date</span> <span class="q-type">Date</span> <span class="req">Required</span></div><p class="q-hint">Date of this request</p></li>
+</ol>
+    </section>
+    <section class="card section" id="publish">
+      <h2>How to publish it</h2>
+      <ol class="steps">
+        <li>Click <strong>Use this template free</strong>. The editor opens with the Publish panel ready.</li>
+        <li>Change any wording, questions or required fields you want. You can also skip this and publish as is.</li>
+        <li>Click <strong>Publish form</strong> to get a shareable link and QR code. No account is needed.</li>
+        <li>Open <strong>Responses</strong> in the editor to see submissions and export them as CSV.</li>
+      </ol>
+      <p><strong>Host it yourself on Cloudflare.</strong> The editor can deploy this form to your own Cloudflare account on the free tier. Responses are stored in a D1 database that you own and are shown on a password-protected /responses page, with CSV export. You need your Cloudflare account ID and an API token with Workers and D1 edit permissions; the token is kept in your browser session only.</p>
+      <p><strong>Collect offline.</strong> Download the XLSForm (.xlsx), load it into KoboToolbox or ODK Central, and collect on a phone with KoboCollect or ODK Collect. Responses sync when you are back online.</p>
     </section>
     <section class="section grid grid-2">
       <article class="card">
-        <h2>When To Use This Form</h2>
-        <p>This template is most useful when you need a draft that can be adapted quickly, tested in the live preview, and exported to your preferred collection workflow.</p>
+        <h2>Before you publish</h2>
+        <ul class="list">
+          <li>Replace placeholder organization names, legal wording and contact details.</li>
+          <li>Check which questions really need to be required.</li>
+          <li>Preview the form and submit a test answer before you share the link.</li>
+          <li>Only collect the personal data you need, and tell people how it will be used.</li>
+        </ul>
       </article>
-      <article class="card">
-        <h2>Related Paths</h2>
-        <p><span class="pill">YAML</span> work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml</p>
-        <p><span class="pill">Preview</span> /preview.html?form=work_request_forms/032_cleaning_robot_maintenance_request_form--work_request_forms.yaml</p>
-        <p><span class="pill">Category</span> <a href="/categories/">Work Request Forms</a></p>
-      </article>
+    </section>
+    <section class="card section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>Is the Cleaning Robot Maintenance Request Form template free?</h3><p>Yes. You can open, edit and use the template for free, and publishing a shareable link needs no account. Templates are licensed CC BY 4.0, so you can adapt them for your own use.</p><h3>Can I use the Cleaning Robot Maintenance Request Form offline?</h3><p>Yes. Download the XLSForm (.xlsx), import it into KoboToolbox or ODK Central, and collect data offline on a phone with KoboCollect or ODK Collect, then sync when you are back online. The shareable link and Cloudflare options need an internet connection.</p><h3>Where are the responses stored?</h3><p>It depends on how you publish. A shareable link hosted by GIC stores responses with GIC, and the form owner views them from the editor. If you deploy to your own Cloudflare account, responses are stored in a D1 database in your account and shown on a password-protected /responses page with CSV export. If you export to Tally, Google Forms or Formbricks, responses are stored by that platform.</p>
     </section>
   </main>
 
@@ -170,5 +262,16 @@
       </p>
     </div>
   </footer>
+  <script>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('[data-cta]');
+    if (!link || typeof window.gicTrack !== 'function') return;
+    window.gicTrack('guide_cta_click', {
+      cta: link.getAttribute('data-cta'),
+      form_path: document.body.getAttribute('data-form-path') || '',
+      transport_type: 'beacon'
+    });
+  });
+  </script>
 </body>
 </html>
